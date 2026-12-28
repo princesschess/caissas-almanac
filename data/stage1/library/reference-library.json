@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.0",
+  "generated_date": "2026-12-25",
+  "policy": "Catalog metadata only. No copyrighted text, diagrams, covers, or annotations are reproduced.",
+  "count": 4,
+  "books": [
+    {
+      "slug": "bk-01-polgar-trilogy",
+      "record_type": "series_collection",
+      "title": "Judit Polgar Teaches Chess (Trilogy)",
+      "aliases": [
+        "Judit Polgár Teaches Chess",
+        "Judit Polgar Trilogy",
+        "How I Beat Fischer's Record",
+        "From GM to Top Ten",
+        "A Game of Queens"
+      ],
+      "author": "Judit Polgár",
+      "author_slugs": [
+        "judit-polgar"
+      ],
+      "publisher": "Quality Chess UK Ltd (distributed by Simon & Schuster)",
+      "publication_date": {
+        "start_iso": "2012-11-20",
+        "end_iso": "2014-12-07",
+        "precision": "day",
+        "display_label": "2012–2014"
+      },
+      "language": "en",
+      "availability_label": "Copyrighted — catalog metadata & external publisher links only",
+      "rights_status": "Copyrighted; no book text, diagrams, covers, or annotations included.",
+      "volumes": [
+        {
+          "volume": 1,
+          "title": "How I Beat Fischer's Record",
+          "publication_date": {
+            "start_iso": "2012-11-20",
+            "end_iso": "2012-11-20",
+            "precision": "day",
+            "display_label": "November 20, 2012"
+          },
+          "pages": 384,
+          "format": "1st Edition Hardcover",
+          "isbn13": "978-1-907982-19-4",
+          "awards": [
+            "2013 ECF Book of the Year"
+          ],
+          "url": "https://www.simonandschuster.com/books/How-I-Beat-Fischers-Record/Judit-Polgar/Judit-Polgar-Teaches-Chess/9781907982194",
+          "citation_id": "BK-06"
+        },
+        {
+          "volume": 2,
+          "title": "From GM to Top Ten",
+          "publication_date": {
+            "start_iso": "2014-02-18",
+            "end_iso": "2014-02-18",
+            "precision": "day",
+            "display_label": "February 18, 2014"
+          },
+          "pages": 392,
+          "format": "1st Edition Hardcover",
+          "isbn13": "978-1-907982-51-4",
+          "awards": [
+            "2014 ACP Book of the Year"
+          ],
+          "url": "https://www.simonandschuster.com/books/From-GM-to-Top-Ten/Judit-Polgar/9781907982514",
+          "citation_id": "BK-07"
+        },
+        {
+          "volume": 3,
+          "title": "A Game of Queens",
+          "publication_date": {
+            "start_iso": "2014-12-07",
+            "end_iso": "2014-12-07",
+            "precision": "day",
+            "display_label": "December 7, 2014"
+          },
+          "pages": 392,
+          "format": "Hardcover",
+          "isbn13": "978-1-907982-52-1",
+          "awards": [],
+          "url": "https://www.simonandschuster.com/books/A-Game-of-Queens/Judit-Polgar/9781907982521",
+          "citation_id": "BK-08"
+        }
+      ],
+      "external_url": "https://webshop.juditpolgar.com/judit-polgar-trilogy-610",
+      "citations": [
+        "BK-01",
+        "BK-06",
+        "BK-07",
+        "BK-08"
+      ],
+      "linked_entities": [
+        "judit-polgar"
+      ],
+      "summary": "Three-volume autobiographical and instructional series by Judit Polgár published by Quality Chess UK Ltd between 2012 and 2014, tracing her path from youth prodigy and record-breaking grandmaster to top-ten contender."
+    },
+    {
+      "slug": "bk-02-ny1924",
+      "record_type": "monograph",
+      "title": "The Book of the New York International Chess Tournament 1924: Containing the Authorized Account of the 110 Games Played March–April, 1924",
+      "aliases": [
+        "New York 1924 Tournament Book",
+        "Book of the New York International Chess Tournament 1924",
+        "Alekhine New York 1924"
+      ],
+      "author": "Alexander Alekhine (original annotations); Hermann Helms (editor)",
+      "author_slugs": [
+        "alexander-alekhine"
+      ],
+      "publisher": "American Chess Bulletin (New York, 1925 original edition)",
+      "publication_date": {
+        "start_iso": "1925",
+        "end_iso": "1925",
+        "precision": "year",
+        "display_label": "1925"
+      },
+      "language": "en",
+      "identifiers": {
+        "doi": "10.1515/9783112601549"
+      },
+      "availability_label": "US Public Domain (1925 original) — Stage 1 catalog metadata & reference links only",
+      "rights_status": "1925 original edition is public domain in the US; modern introductions, typesetting, and added annotations remain copyrighted. Metadata only in Stage 1.",
+      "external_url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112601549/html",
+      "transcription_reference_url": "https://www.chessage.com/books/new-york-1924",
+      "citations": [
+        "BK-02",
+        "CH-01",
+        "GM-02"
+      ],
+      "linked_entities": [
+        "new-york-1924",
+        "alexander-alekhine",
+        "emanuel-lasker",
+        "jose-raul-capablanca",
+        "reti-opening"
+      ],
+      "summary": "Authorized tournament book of the 1924 New York International Chess Tournament at the Hotel Alamac, containing all 110 games annotated by Alexander Alekhine, round reports edited by Hermann Helms, and Alekhine's closing survey of the openings."
+    },
+    {
+      "slug": "bk-03-chess-fundamentals",
+      "record_type": "monograph",
+      "title": "Chess Fundamentals",
+      "aliases": [
+        "Capablanca Chess Fundamentals"
+      ],
+      "author": "José Raúl Capablanca",
+      "author_slugs": [
+        "jose-raul-capablanca"
+      ],
+      "publisher": "Originally published 1921; digital edition by Project Gutenberg (eBook #33870)",
+      "publication_date": {
+        "start_iso": "1921",
+        "end_iso": "1921",
+        "precision": "year",
+        "display_label": "1921 (Project Gutenberg release October 18, 2010)"
+      },
+      "language": "en",
+      "identifiers": {
+        "gutenberg_id": "33870",
+        "isbn_html": "979-8-238-33870-5",
+        "loc_class": "GV"
+      },
+      "availability_label": "Public domain in the USA (Project Gutenberg external link; metadata only in Stage 1)",
+      "rights_status": "Project Gutenberg catalog lists public domain in the USA; check territorial status and edition notices before any future local text bundling.",
+      "external_url": "https://www.gutenberg.org/ebooks/33870",
+      "citations": [
+        "BK-03"
+      ],
+      "linked_entities": [
+        "jose-raul-capablanca"
+      ],
+      "summary": "Classic instructional treatise by World Champion José Raúl Capablanca first published in 1921, presenting fundamental endgame, opening, and middlegame principles together with illustrative games."
+    },
+    {
+      "slug": "bk-04-chess-strategy",
+      "record_type": "monograph",
+      "title": "Chess Strategy",
+      "aliases": [
+        "Edward Lasker Chess Strategy"
+      ],
+      "author": "Edward Lasker (translated by J. [Jules] Du Mont)",
+      "author_slugs": [
+        "edward-lasker"
+      ],
+      "publisher": "Digital edition by Project Gutenberg (eBook #5614); original English edition year pending direct edition inspection",
+      "publication_date": {
+        "start_iso": "2004-05-01",
+        "end_iso": "2004-05-01",
+        "precision": "day",
+        "display_label": "Project Gutenberg release May 1, 2004 (original print edition date UNVERIFIED / INCOMPLETE)"
+      },
+      "language": "en",
+      "identifiers": {
+        "gutenberg_id": "5614",
+        "isbn_html": "979-8-238-05614-2",
+        "loc_class": "GV"
+      },
+      "availability_label": "Public domain in the USA (Project Gutenberg external link; metadata only in Stage 1)",
+      "rights_status": "Project Gutenberg catalog lists public domain in the USA; metadata and external link only in Stage 1. Note: author is Edward Lasker (1885–1981), not World Champion Emanuel Lasker.",
+      "external_url": "https://www.gutenberg.org/ebooks/5614",
+      "citations": [
+        "BK-04"
+      ],
+      "linked_entities": [
+        "edward-lasker",
+        "new-york-1924"
+      ],
+      "summary": "Instructional work on chess strategy and positional judgment by master Edward Lasker (a participant in New York 1924), translated into English by Jules Du Mont."
+    }
+  ]
+}

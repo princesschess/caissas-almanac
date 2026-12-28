@@ -1,0 +1,47 @@
+{
+  "id": "col.bundled.nottingham-1936",
+  "import_id": "pgn-nottingham1936-pgnmentor",
+  "import_track": "bundled_vetted_archive",
+  "collection_kind": "tournament",
+  "filename": "Nottingham1936.pgn",
+  "title": "Nottingham 1936 International Chess Tournament",
+  "tournament_id": "catalog.nottingham-1936-international-chess-tournament",
+  "catalog_id": "catalog.nottingham-1936-international-chess-tournament",
+  "catalog_slug": "nottingham-1936-international-chess-tournament",
+  "article_slug": null,
+  "source_name": "PGN Mentor",
+  "source_url": "https://www.pgnmentor.com/events/Nottingham1936.pgn",
+  "source_archive": "events/Nottingham1936.pgn",
+  "access_verified_date": "2026-12-26",
+  "retrieved": "2026-12-26",
+  "source_license_or_terms": "No explicit license stated; files page says 'available for download, completely free' (checked 2026-12-26); footer 'Copyright © 2025 64 Squares.'",
+  "source_sha256": "ed97a10af1646238d35b3e0291ce5cb4b6febfe04ff782fcc62ab8f4dff0ad15",
+  "source_bytes": 69008,
+  "cleaned_archive_sha256": "5e744b46f5fa6f3742a4450e1d6fe91082b5ea95261962e641997e4e06bfd9f2",
+  "cleaning_policy_applied": "clean_room_v1",
+  "game_count": 105,
+  "main_event_labels": [
+    "Nottingham"
+  ],
+  "main_event_games": null,
+  "rights_note": "Moves and factual headers only; annotations removed.",
+  "rights_status": "facts_only",
+  "annotations_cleared": 0,
+  "bundle_tier": "safe_to_bundle_offline",
+  "attribution_credit_line": "Game scores: Nottingham 1936 International Chess Tournament tournament file, PGN Mentor (pgnmentor.com), accessed December 26, 2026. Moves and factual headers only.",
+  "provenance": "PGN Mentor (pgnmentor.com); source archive events/Nottingham1936.pgn; retrieved 2026-12-26. Raw PGN preserved verbatim.",
+  "notes": [
+    "Round is ? for all games."
+  ],
+  "stripped_elements_summary": {
+    "stripped_comment_count": 0,
+    "stripped_variation_count": 0,
+    "stripped_nag_count": 0,
+    "stripped_glyph_count": 0,
+    "stripped_tag_count": 0,
+    "replayable": 105,
+    "unreplayable": 0
+  },
+  "encoding": "utf-8",
+  "line_endings": "crlf"
+}

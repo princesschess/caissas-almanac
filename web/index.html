@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" data-text="normal" data-board-theme="slate" data-piece-set="classic">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'" />
+    <title>Caïssa’s Almanac — The Multimedia Encyclopedia of Chess (TEST 0.7.2-wave12)</title>
+    <link rel="icon" href="img/crest.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/app.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div id="app" class="app-shell">
+      <header class="masthead">
+        <div class="brand-row">
+          <div class="brand">
+            <img class="crest" src="img/crest.svg" width="36" height="36" alt="" />
+            <div>
+              <div class="brand-name">CAÏSSA’S ALMANAC</div>
+              <div class="brand-sub">THE MULTIMEDIA ENCYCLOPEDIA OF CHESS</div>
+            </div>
+          </div>
+          <div class="brand-meta" id="volume-label">VOL. 01 • START HERE</div>
+        </div>
+        <nav class="toolbar" aria-label="Encyclopedia navigation">
+          <button type="button" class="tb-btn" data-nav="home" id="btn-home" title="Gatehouse — Home (Alt+H)" aria-label="Home — Gatehouse">
+            <span class="tb-ico" aria-hidden="true">⌂</span> Home
+          </button>
+          <button type="button" class="tb-btn" data-nav="back" id="btn-back" title="Back (Alt+Left)">
+            &lt; Back
+          </button>
+          <button type="button" class="tb-btn" data-nav="forward" id="btn-forward" title="Forward (Alt+Right)">
+            Forward &gt;
+          </button>
+          <div class="history-combo">
+            <button
+              type="button"
+              class="tb-btn"
+              id="btn-history"
+              data-testid="btn-history"
+              aria-haspopup="dialog"
+              aria-expanded="false"
+              aria-controls="history-menu"
+              title="Reading history"
+            >
+              History
+            </button>
+            <div
+              id="history-menu"
+              class="history-menu"
+              role="dialog"
+              aria-label="Reading history"
+              data-testid="history-menu"
+              hidden
+            ></div>
+          </div>
+          <button type="button" class="tb-btn" data-nav="index" id="btn-index" title="Grand Register — A–Z Index (Alt+1)" aria-label="Grand Register — A–Z Index">Grand Register</button>
+          <button type="button" class="tb-btn" data-nav="atlas" id="btn-atlas" title="Long Diagonal — Interactive Map &amp; Atlas (Alt+2)" aria-label="Long Diagonal — Atlas">Long Diagonal</button>
+          <button type="button" class="tb-btn" data-nav="timeline" id="btn-timeline" title="Tempo &amp; Time — History &amp; World Events (Alt+3)" aria-label="Tempo &amp; Time — Time Machine">Tempo &amp; Time</button>
+          <button type="button" class="tb-btn" data-nav="games" id="btn-games" title="Open File — Playable Games (Alt+4)" aria-label="Open File — Games">Open File</button>
+          <button type="button" class="tb-btn" data-nav="library" id="btn-library" title="Rook &amp; Quill — Library, Books &amp; Press (Alt+5)" aria-label="Rook &amp; Quill — Library">Rook &amp; Quill</button>
+          <div class="more-combo">
+            <button
+              type="button"
+              class="tb-btn"
+              id="btn-more"
+              data-nav="more"
+              data-testid="btn-more"
+              aria-haspopup="menu"
+              aria-expanded="false"
+              aria-controls="more-menu"
+              title="More sections"
+            >
+              More
+            </button>
+            <div id="more-menu" class="more-menu" role="menu" aria-label="Rook Tower rooms and sections" data-testid="more-menu" hidden>
+              <div class="more-group-label" role="presentation">Battlements</div>
+              <a role="menuitem" href="#/timeline" data-testid="more-tempo">Tempo &amp; Time</a>
+              <div class="more-group-label" role="presentation">Level 4 · Treasury &amp; Galleries</div>
+              <a role="menuitem" href="#/cabinet" data-testid="more-cabinet">Caïssa’s Cabinet</a>
+              <a role="menuitem" href="#/atlas" data-testid="more-gallery">The Portrait Gallery</a>
+              <a role="menuitem" href="#/achievements" data-testid="more-achievements">Brilliancy</a>
+              <div class="more-group-label" role="presentation">Level 3 · The Scriptorium</div>
+              <a role="menuitem" href="#/books" data-testid="more-books">The Reading Room (Books)</a>
+              <a role="menuitem" href="#/newspapers" data-testid="more-newspapers">The Clippings Desk (Newspapers)</a>
+              <a role="menuitem" href="#/magazines" data-testid="more-magazines">The Clippings Desk (Magazines)</a>
+              <div class="more-group-label" role="presentation">Level 2 · The Great Hall</div>
+              <a role="menuitem" href="#/games" data-testid="more-open-file">The Open File (Games)</a>
+              <a role="menuitem" href="#/catalog" data-testid="more-catalog">The Tournament Hall (Catalog)</a>
+              <a role="menuitem" href="#/achievements" data-testid="more-roll">The Roll of Honor</a>
+              <div class="more-group-label" role="presentation">Level 1 · The Study</div>
+              <a role="menuitem" href="#/atlas" data-testid="more-variation-atlas">The Variation Atlas</a>
+              <div class="more-group-label" role="presentation">Ground Floor</div>
+              <a role="menuitem" href="#/home" data-testid="more-home">Home (Gatehouse)</a>
+              <a role="menuitem" href="#/index" data-testid="more-register">The Grand Register (A–Z)</a>
+              <a role="menuitem" href="#/article/legends-and-origins-of-chess" data-testid="more-origins">The Origins Vault</a>
+              <div class="more-group-label" role="presentation">Maintenance</div>
+              <a role="menuitem" href="#/backups" data-testid="more-backups">Backups &amp; Settings</a>
+            </div>
+          </div>
+          <form class="search-form" id="search-form" role="search">
+            <label class="visually-hidden" for="search-field">Search the encyclopedia</label>
+            <div class="search-combo">
+              <input
+                id="search-field"
+                name="q"
+                type="search"
+                placeholder="Search…"
+                autocomplete="off"
+                spellcheck="false"
+                role="combobox"
+                aria-autocomplete="list"
+                aria-expanded="false"
+                aria-controls="search-typeahead"
+                aria-haspopup="listbox"
+              />
+              <div
+                id="search-typeahead"
+                class="typeahead"
+                role="listbox"
+                aria-label="Search suggestions"
+                data-testid="search-typeahead"
+                hidden
+              ></div>
+            </div>
+            <button type="submit" class="tb-btn find-btn">Find</button>
+          </form>
+          <div class="text-toggle" role="group" aria-label="Text size">
+            <button type="button" class="tb-btn" id="btn-text-normal" aria-pressed="true">Normal</button>
+            <button type="button" class="tb-btn" id="btn-text-large" aria-pressed="false">Large</button>
+          </div>
+        </nav>
+      </header>
+      <div id="recovery-banner" class="recovery-banner" data-testid="recovery-banner" role="alert" hidden>
+        <strong>Library recovery needed.</strong>
+        <span data-testid="recovery-banner-copy">The local encyclopedia database failed its integrity check. Restore a verified backup from Reference Library.</span>
+        <a href="#/library" data-testid="recovery-library-link">Open Reference Library</a>
+      </div>
+      <main id="main" class="stage" tabindex="-1"></main>
+      <footer class="status-bar">
+        <div id="status-left">Welcome to Caïssa’s Almanac &nbsp;|&nbsp; Browse freely, or search for a subject.</div>
+        <div class="status-right">LOCAL EDITION • TEST 0.7.2-wave12</div>
+      </footer>
+    </div>
+    <div id="shortcut-help" class="help-panel" hidden>
+      <div class="help-card" role="dialog" aria-labelledby="help-title" aria-modal="true">
+        <h2 id="help-title">Keyboard shortcuts</h2>
+        <ul>
+          <li><kbd>Alt</kbd>+<kbd>H</kbd> Home</li>
+          <li><kbd>Alt</kbd>+<kbd>←</kbd> / <kbd>→</kbd> Back / Forward</li>
+          <li>History lists recent stops and restores the saved place</li>
+          <li><kbd>Alt</kbd>+<kbd>1</kbd>…<kbd>5</kbd> Index, Atlas, Time Machine, Games, Library</li>
+          <li><kbd>/</kbd> or <kbd>Ctrl</kbd>+<kbd>K</kbd> Search</li>
+          <li><kbd>Alt</kbd>+<kbd>+</kbd> / <kbd>−</kbd> Text size</li>
+          <li>On a game: <kbd>←</kbd>/<kbd>→</kbd> step, <kbd>Home</kbd>/<kbd>End</kbd> start/finish, <kbd>F</kbd> flip</li>
+          <li>In a tournament or player playlist: <kbd>Shift</kbd>+<kbd>←</kbd>/<kbd>→</kbd> or <kbd>[</kbd>/<kbd>]</kbd> previous / next game</li>
+          <li><kbd>?</kbd> This help</li>
+          <li><kbd>Esc</kbd> Close help</li>
+        </ul>
+        <button type="button" class="tb-btn" id="help-close">Close</button>
+      </div>
+    </div>
+    <div
+      id="citation-popover"
+      class="citation-popover"
+      role="dialog"
+      aria-modal="false"
+      aria-labelledby="citation-popover-title"
+      data-testid="citation-popover"
+      hidden
+    ></div>
+    <div id="restore-confirm" class="restore-confirm" data-testid="restore-confirm" hidden>
+      <div
+        class="restore-confirm-card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="restore-confirm-title"
+        aria-describedby="restore-confirm-copy"
+      >
+        <h2 id="restore-confirm-title">Restore from Backup</h2>
+        <p id="restore-confirm-copy" data-testid="restore-confirm-copy">Restore this local backup? The current library store will be replaced.</p>
+        <div class="restore-confirm-actions">
+          <button type="button" class="tb-btn" data-testid="restore-confirm-accept">Restore backup</button>
+          <button type="button" class="tb-btn" data-testid="restore-confirm-cancel">Cancel</button>
+        </div>
+      </div>
+    </div>
+    <div id="archival-lightbox" class="archival-lightbox" hidden>
+      <div
+        class="lightbox-card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="lightbox-title"
+        data-testid="archival-lightbox"
+      ></div>
+    </div>
+    <script src="js/app.js"></script>
+  </body>
+</html>

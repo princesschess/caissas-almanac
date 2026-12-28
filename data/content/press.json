@@ -1,0 +1,2140 @@
+{
+  "newspaper_coverage": [
+    {
+      "id": "news-times-london-1922-07-29-capablanca-on-reti",
+      "category": "newspaper",
+      "publication": "The Times (London)",
+      "headline": "London International Chess Tournament Report (Capablanca on Richard Réti)",
+      "author": "José Raúl Capablanca",
+      "date": "1922-07-29",
+      "source_url": "https://www.chesshistory.com/winter/extra/reti1.html",
+      "archive_reference": "Page 10; cited and excerpted in Edward Winter, Chess Notes (feature article 'Richard Réti')",
+      "related_subjects": [
+        {
+          "slug": "jose-raul-capablanca",
+          "name": "José Raúl Capablanca"
+        },
+        {
+          "slug": "richard-reti",
+          "name": "Richard Réti"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Writing for The Times of London during the 1922 London International Chess Tournament, World Champion José Raúl Capablanca assessed Richard Réti's play, praising the Czechoslovak master's well-balanced style ahead of their later landmark encounter at New York 1924.",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified via Edward Winter's archival feature 'Richard Réti' (chesshistory.com/winter/extra/reti1.html). Marked copyrighted_citation_and_summary_only because it is a UK publication rather than a pre-1931 US publication; archive section title used because the original column extract is untitled in the archive."
+    },
+    {
+      "id": "news-nyt-1924-03-23-capablanca-reti",
+      "category": "newspaper",
+      "publication": "The New York Times",
+      "headline": "CAPABLANCA LOSES / 1ST GAME SINCE 1914",
+      "author": "Staff / Uncredited",
+      "date": "1924-03-23",
+      "source_url": "https://www.chesshistory.com/winter/extra/front.html",
+      "archive_reference": "Sports Section, Front Page; documented in Edward Winter, Chess Notes C.N. 8205 and C.N. 8217",
+      "related_subjects": [
+        {
+          "slug": "new-york-1924",
+          "name": "New York 1924 International Chess Tournament"
+        },
+        {
+          "slug": "jose-raul-capablanca",
+          "name": "José Raúl Capablanca"
+        },
+        {
+          "slug": "richard-reti",
+          "name": "Richard Réti"
+        }
+      ],
+      "rights_status": "public_domain_us",
+      "original_summary": "Reporting on Round 5 of the New York 1924 International Chess Tournament, The New York Times highlighted World Champion José Raúl Capablanca's shocking defeat to Richard Réti on the front page of its Sports section. As chess historian Edward Winter later documented in C.N. 8205 and C.N. 8217, the story did not appear on page 1 of the main newspaper, and the Times misstated the length of Capablanca's unbeaten streak (overlooking his 1916 loss to Oscar Chajes and misattributing his 1914 St. Petersburg defeat).",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified via Edward Winter's 'Chess as Front-Page News' (C.N. 8205 & C.N. 8217) and 'New York, 1924' archival pages. Headline verified as quoted in C.N. 8217; body text excerpt left null because only the clipping image and headline reference were directly inspected."
+    },
+    {
+      "id": "news-bde-1924-03-28-nunnally-johnson-ny1924",
+      "category": "newspaper",
+      "publication": "Brooklyn Daily Eagle",
+      "headline": "One Word after Another: A Tournament of Chess Masters Is Very Much Like a Six-Day Bicycle Race Without Bicycles",
+      "author": "Nunnally Johnson",
+      "date": "1924-03-28",
+      "source_url": "https://chesshistory.com/winter/extra/newyork1924.html",
+      "archive_reference": "Page 24; transcribed in Edward Winter, Chess Notes ('New York, 1924', C.N. 6881)",
+      "related_subjects": [
+        {
+          "slug": "new-york-1924",
+          "name": "New York 1924 International Chess Tournament"
+        },
+        {
+          "slug": "jose-raul-capablanca",
+          "name": "José Raúl Capablanca"
+        },
+        {
+          "slug": "emanuel-lasker",
+          "name": "Emanuel Lasker"
+        },
+        {
+          "slug": "alexander-alekhine",
+          "name": "Alexander Alekhine"
+        },
+        {
+          "slug": "richard-reti",
+          "name": "Richard Réti"
+        }
+      ],
+      "rights_status": "public_domain_us",
+      "original_summary": "Humorist and future screenwriter Nunnally Johnson wrote a lively feature column on the eleven international chess masters competing at Manhattan's Hotel Alamac during New York 1924. Naming Capablanca, Frank Marshall, Efim Bogoljubow, and Edward Lasker among the field, Johnson wryly compared the grueling pace and stamina of master tournament chess to a six-day bicycle race.",
+      "public_domain_excerpt": "Hand to hand, at such close grips that their fierce, hot breaths intermingle furiously, 11 giants are battling for world supremacy up at the Alamac Hotel in Manhattan.",
+      "access_date": "2026-12-25",
+      "verification_notes": "Headline, byline, date, page number, and verbatim public-domain excerpt verified directly from Edward Winter's transcription on chesshistory.com/winter/extra/newyork1924.html."
+    },
+    {
+      "id": "news-nyt-1929-09-08-alekhine-wch-article-1",
+      "category": "newspaper",
+      "publication": "The New York Times",
+      "headline": "Wiesbaden World Championship Dispatch (Article 1 of 7, Sports Section)",
+      "author": "Alexander Alekhine",
+      "date": "1929-09-08",
+      "source_url": "https://www.chesshistory.com/winter/extra/seven.html",
+      "archive_reference": "Sports Section, Pages 1–2 (dateline Wiesbaden, Sept. 7); transcribed in Edward Winter, 'Seven Alekhine Articles'",
+      "related_subjects": [
+        {
+          "slug": "alexander-alekhine",
+          "name": "Alexander Alekhine"
+        },
+        {
+          "slug": "jose-raul-capablanca",
+          "name": "José Raúl Capablanca"
+        },
+        {
+          "slug": "emanuel-lasker",
+          "name": "Emanuel Lasker"
+        }
+      ],
+      "rights_status": "public_domain_us",
+      "original_summary": "In the first of seven dispatches written for The New York Times during his 1929 World Chess Championship match against Efim Bogoljubow in Wiesbaden, defending champion Alexander Alekhine emphasized the significance of returning a world title match to European soil for the first time since the 1910 Lasker–Schlechter contest. He also reflected on the previous two world championship matches in Havana (1921, Lasker vs. Capablanca) and Buenos Aires (1927, Capablanca vs. Alekhine).",
+      "public_domain_excerpt": "For the first time in 20 years – the match between Dr Emanuel Lasker and [Carl] Schlechter was fought in Vienna and Berlin in 1910 – European chess circles have organized a world championship match on European soil.",
+      "access_date": "2026-12-25",
+      "verification_notes": "Full text, date, and sports-section page locator verified via Edward Winter's 'Seven Alekhine Articles' (chesshistory.com/winter/extra/seven.html). Archive dispatch title used because the original NYT print headline is not transcribed separately on the archive page."
+    },
+    {
+      "id": "news-latimes-1986-11-16-polgar-sisters",
+      "category": "newspaper",
+      "publication": "Los Angeles Times",
+      "headline": "Three Budapest Sisters May Get Rooked Attempting to Challenge Male Chess World",
+      "author": "Patricia Koza (United Press International)",
+      "date": "1986-11-16",
+      "source_url": "https://www.latimes.com/archives/la-xpm-1986-11-16-mn-7684-story.html",
+      "archive_reference": "Los Angeles Times Archives, Main News (la-xpm-1986-11-16-mn-7684-story)",
+      "related_subjects": [
+        {
+          "slug": "susan-polgar",
+          "name": "Susan Polgár"
+        },
+        {
+          "slug": "sofia-polgar",
+          "name": "Sofia Polgár"
+        },
+        {
+          "slug": "judit-polgar",
+          "name": "Judit Polgár"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Reporting from Budapest, this 1986 UPI wire feature introduced American newspaper readers to Zsuzsa (Susan, 17), Zsofi (Sofia, 12), and Judit (10) Polgár as they challenged male dominance in international chess. The article noted their early start at age three, international wins including Judit's seven-game winning streak in her section at the 1986 New York Open, British Chess Federation official Stewart Reuben's praise for Susan's strength, and father László Polgár's bold comparison of young Judit to Bobby Fischer.",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified live on latimes.com archives (exact headline, byline Patricia Koza / UPI, and date Nov. 16, 1986)."
+    },
+    {
+      "id": "news-wapo-1992-03-11-home-grown-grandmasters",
+      "category": "newspaper",
+      "publication": "The Washington Post",
+      "headline": "HOME-GROWN GRANDMASTERS",
+      "author": "Peter Maass",
+      "date": "1992-03-11",
+      "source_url": "https://www.washingtonpost.com/archive/lifestyle/1992/03/11/home-grown-grandmasters/82928ac3-a934-4d0d-929b-d89ba020fa25/",
+      "archive_reference": "Lifestyle Section (archive URL dated 1992-03-11; web timestamp March 10, 1992)",
+      "related_subjects": [
+        {
+          "slug": "susan-polgar",
+          "name": "Susan Polgár"
+        },
+        {
+          "slug": "sofia-polgar",
+          "name": "Sofia Polgár"
+        },
+        {
+          "slug": "judit-polgar",
+          "name": "Judit Polgár"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "In a Budapest feature written shortly after Judit Polgár broke Bobby Fischer's age record for the grandmaster title, Washington Post correspondent Peter Maass profiled László Polgár's unconventional home-schooling experiment with daughters Zsuzsa (Susan), Sofia, and Judit. The piece recounted the family's early clashes with Hungary's communist authorities over keeping four-year-old Zsuzsa out of conventional grammar school to study chess at home.",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified live on washingtonpost.com archive (exact headline, subheadline, author Peter Maass, and March 1992 publication date)."
+    },
+    {
+      "id": "news-chitrib-1996-01-21-judit-polgar-top-10",
+      "category": "newspaper",
+      "publication": "Chicago Tribune",
+      "headline": "REMARKABLE RUN BY JUDIT POLGAR IN ’95 LANDS HER IN THE TOP 10",
+      "author": "Staff / Uncredited",
+      "date": "1996-01-21",
+      "source_url": "https://www.chicagotribune.com/1996/01/21/remarkable-run-by-judit-polgar-in-95-lands-her-in-the-top-10/",
+      "archive_reference": "Chicago Tribune Archives, published January 21, 1996",
+      "related_subjects": [
+        {
+          "slug": "judit-polgar",
+          "name": "Judit Polgár"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "This 1996 Chicago Tribune chess column chronicled 19-year-old Judit Polgár's surge from 30th to 10th on the FIDE world rating list during 1995. It highlighted her 5–1 victory in a four-player tournament in Scotland—including two wins over former world title challenger Nigel Short—her 6–2 match win over Dutch grandmaster Jeroen Piket in Aruba, and her reputation as a fearless attacking tactician.",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified live on chicagotribune.com (exact headline, date Jan. 21, 1996, and staff byline)."
+    },
+    {
+      "id": "news-chitrib-1997-09-21-polgar-sisters-prodigies",
+      "category": "newspaper",
+      "publication": "Chicago Tribune",
+      "headline": "CHILD PRODIGIES: THE REMARKABLE AND WINNING POLGAR SISTERS",
+      "author": "Staff / Uncredited",
+      "date": "1997-09-21",
+      "source_url": "https://www.chicagotribune.com/1997/09/21/child-prodigies-the-remarkable-and-winning-polgar-sisters/",
+      "archive_reference": "Chicago Tribune Archives, published September 21, 1997",
+      "related_subjects": [
+        {
+          "slug": "susan-polgar",
+          "name": "Susan Polgár"
+        },
+        {
+          "slug": "sofia-polgar",
+          "name": "Sofia Polgár"
+        },
+        {
+          "slug": "judit-polgar",
+          "name": "Judit Polgár"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Reviewing Susan (Zsuzsa) Polgár and Jacob Shutzman's 1997 memoir 'Queen of the King's Game', the Chicago Tribune traced how parents László and Klára Polgár defied Hungarian chess bureaucracy to raise three world-class players. The column noted Susan's early Budapest under-11 victory at age four and the three sisters' landmark gold-medal triumph at the 1988 Women's Chess Olympiad.",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified live on chicagotribune.com (exact headline, date Sept. 21, 1997, and staff byline)."
+    },
+    {
+      "id": "news-guardian-2002-09-11-polgar-kasparov-moscow",
+      "category": "newspaper",
+      "publication": "The Guardian",
+      "headline": "Sweet revenge for Kasparov's opponent",
+      "author": "Leonard Barden",
+      "date": "2002-09-11",
+      "source_url": "https://www.theguardian.com/world/2002/sep/11/3",
+      "archive_reference": "World News (print date 11 September 2002; web timestamp 10 September 2002 21:09 EDT)",
+      "related_subjects": [
+        {
+          "slug": "judit-polgar",
+          "name": "Judit Polgár"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Guardian chess correspondent Leonard Barden reported Judit Polgár's historic 42-move victory over Garry Kasparov in Moscow at the September 2002 Russia vs. Rest of the World 'Match of the New Century'. The report underscored the significance of the win—making Polgár the first woman to defeat the world's top-rated player in serious competition—and noted its personal resonance given Kasparov's earlier dismissive remarks about women in chess.",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified live on theguardian.com (exact headline, author Leonard Barden, and Sept. 2002 publication date)."
+    },
+    {
+      "id": "news-guardian-2002-09-12-polgar-eye-for-tactics",
+      "category": "newspaper",
+      "publication": "The Guardian",
+      "headline": "'She has a phenomenal eye for tactics'",
+      "author": "Leonard Barden",
+      "date": "2002-09-12",
+      "source_url": "https://www.theguardian.com/theguardian/2002/sep/12/features11.g2",
+      "archive_reference": "G2 Features, 12 September 2002",
+      "related_subjects": [
+        {
+          "slug": "judit-polgar",
+          "name": "Judit Polgár"
+        },
+        {
+          "slug": "susan-polgar",
+          "name": "Susan Polgár"
+        },
+        {
+          "slug": "sofia-polgar",
+          "name": "Sofia Polgár"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Following up on Judit Polgár's Moscow victory over Garry Kasparov, Leonard Barden profiled the Polgár family's educational philosophy and Judit's rapid rise from a seven-year-old defeating grandmasters at blitz to an elite tactical force. The piece contextualized Judit as the youngest of three world-class sisters raised by László and Klára Polgár to test whether genius can be nurtured.",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified live on theguardian.com (exact headline, author Leonard Barden, and date Sept. 12, 2002)."
+    },
+    {
+      "id": "news-guardian-2012-11-12-everything-was-about-chess",
+      "category": "newspaper",
+      "publication": "The Guardian",
+      "headline": "Judit Polgar: 'Everything was about chess'",
+      "author": "Stephen Moss",
+      "date": "2012-11-12",
+      "source_url": "https://www.theguardian.com/sport/2012/nov/12/judit-polgar-everything-chess",
+      "archive_reference": "Sport / Chess, 12 November 2012",
+      "related_subjects": [
+        {
+          "slug": "judit-polgar",
+          "name": "Judit Polgár"
+        },
+        {
+          "slug": "susan-polgar",
+          "name": "Susan Polgár"
+        },
+        {
+          "slug": "sofia-polgar",
+          "name": "Sofia Polgár"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "In an in-depth Guardian interview, Stephen Moss spoke with Judit Polgár about growing up in the intensely chess-focused Polgár household, becoming the youngest grandmaster in history at age 15, and remaining the sole woman to break into the world's top ten. Polgár reflected on her upbringing and discussed why more women had not yet joined her at the very summit of open-section chess.",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified live on theguardian.com (exact headline, author Stephen Moss, and date Nov. 12, 2012)."
+    },
+    {
+      "id": "news-independent-2012-11-22-judit-polgar-profile",
+      "category": "newspaper",
+      "publication": "The Independent",
+      "headline": "'I never wanted men's pity': Chess child prodigy Judit Polgar on the game's inherent sexism",
+      "author": "Dominic Lawson",
+      "date": "2012-11-22",
+      "source_url": "https://www.independent.co.uk/news/people/profiles/i-never-wanted-men-s-pity-chess-child-prodigy-judit-polgar-on-the-game-s-inherent-sexism-8340951.html",
+      "archive_reference": "News / People / Profiles, 22 November 2012",
+      "related_subjects": [
+        {
+          "slug": "judit-polgar",
+          "name": "Judit Polgár"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Revisiting Judit Polgár 24 years after first encountering her as a child prodigy, journalist Dominic Lawson profiled her career-long refusal to compete in women-only events and her candid perspective on sexism in professional chess. The feature reviewed her record-breaking grandmaster title at age 15 and her enduring standing among the game's elite.",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified live on independent.co.uk (exact headline, author Dominic Lawson, and date Nov. 22, 2012)."
+    },
+    {
+      "id": "news-guardian-2023-07-21-judit-polgar-icon",
+      "category": "newspaper",
+      "publication": "The Guardian",
+      "headline": "Chess: Judit Polgar still an icon nearly a decade after retirement",
+      "author": "Leonard Barden",
+      "date": "2023-07-21",
+      "source_url": "https://www.theguardian.com/sport/2023/jul/21/chess-judit-polgar-still-an-icon-nearly-a-decade-after-retirement",
+      "archive_reference": "Sport / Chess, 21 July 2023",
+      "related_subjects": [
+        {
+          "slug": "judit-polgar",
+          "name": "Judit Polgár"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Nearly ten years after Judit Polgár's 2014 retirement from competitive chess, Leonard Barden assessed her unmatched legacy as the strongest female player in chess history and noted how her sharp online commentary and public ambassadorship continue to influence a new generation of players.",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified live on theguardian.com (exact headline, author Leonard Barden, and date July 21, 2023)."
+    },
+    {
+      "id": "news-bells-life-1835-01-labourdonnais-mcdonnell",
+      "category": "newspaper",
+      "publication": "Bell's Life in London",
+      "headline": "[exact headline pending direct fetch]",
+      "author": "George Walker",
+      "date": "1835-01-04",
+      "source_url": null,
+      "archive_reference": "Bell's Life in London, January 4, 1835 issue (reporting November 1834 Westminster Chess Club tally: 88 games, 44–30 with 14 draws) [column/page pending direct scan inspection]",
+      "related_subjects": [
+        {
+          "slug": "louis-charles-mahe-de-la-bourdonnais",
+          "name": "Louis-Charles Mahé de La Bourdonnais"
+        },
+        {
+          "slug": "alexander-mcdonnell",
+          "name": "Alexander McDonnell"
+        }
+      ],
+      "rights_status": "HOLD_non_us_pre_1931_pending_scan",
+      "original_summary": "London sporting weekly Bell's Life in London, in its chess coverage linked to promoter George Walker, published an early tally of the 1834 Westminster Chess Club match series between Louis-Charles Mahé de La Bourdonnais and Alexander McDonnell—notably cited in later research as reporting 88 games (44–30 with 14 draws), diverging from the commonly aggregated 85-game count.",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Non-US (UK) 1835 periodical — underlying original print is likely out of copyright by age, but third-party transcription sites remain copyright/ToS checked separately. Keep public_domain_excerpt null and HOLD until original 1835 issue scan is directly inspected."
+    },
+    {
+      "id": "news-nyt-1969-06-18-spassky-wins-title",
+      "category": "newspaper",
+      "publication": "The New York Times",
+      "headline": "[exact headline pending direct fetch]",
+      "author": null,
+      "date": "1969-06-18",
+      "source_url": null,
+      "archive_reference": "June 18, 1969 issue reporting on Boris Spassky's June 17, 1969 Moscow victory over Tigran Petrosian [section & page pending direct fetch]",
+      "related_subjects": [
+        {
+          "slug": "boris-spassky",
+          "name": "Boris Spassky"
+        },
+        {
+          "slug": "tigran-petrosian",
+          "name": "Tigran Petrosian"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Following Boris Spassky's victory over defending champion Tigran Petrosian in Moscow on June 17, 1969, The New York Times reported Spassky's capture of the tenth World Chess Championship crown.",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Date inferred from event conclusion (1969-06-17); exact headline, byline, page, and canonical archive URL pending open/authorized lookup (do not bypass paywall)."
+    },
+    {
+      "id": "news-nyt-1976-07-28-korchnoi-defection",
+      "category": "newspaper",
+      "publication": "The New York Times",
+      "headline": "[exact headline pending direct fetch]",
+      "author": null,
+      "date": "1976-07-28",
+      "source_url": null,
+      "archive_reference": "Late July 1976 issue reporting Viktor Korchnoi's request for political asylum in Amsterdam after the IBM tournament [exact issue date, section & page pending direct fetch]",
+      "related_subjects": [
+        {
+          "slug": "viktor-korchnoi",
+          "name": "Viktor Korchnoi"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Contemporary Western press coverage in late July 1976 reported Soviet grandmaster Viktor Korchnoi's defection in the Netherlands following the IBM International Chess Tournament in Amsterdam, making him the first leading Soviet chess master to seek asylum in the West.",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Confirm exact Amsterdam defection date (July 26 vs. July 27, 1976) and exact NYT issue date/headline/byline/URL without bypassing paywalls."
+    },
+    {
+      "id": "news-nyt-1978-10-19-karpov-korchnoi-baguio",
+      "category": "newspaper",
+      "publication": "The New York Times",
+      "headline": "[exact headline pending direct fetch]",
+      "author": null,
+      "date": "1978-10-19",
+      "source_url": null,
+      "archive_reference": "October 18–19, 1978 issue reporting conclusion of the 1978 World Chess Championship in Baguio City, Philippines [exact date, headline, byline & page pending direct fetch]",
+      "related_subjects": [
+        {
+          "slug": "anatoly-karpov",
+          "name": "Anatoly Karpov"
+        },
+        {
+          "slug": "viktor-korchnoi",
+          "name": "Viktor Korchnoi"
+        },
+        {
+          "slug": "world-chess-championship-1978",
+          "name": "World Chess Championship 1978"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "International press reports in October 1978 covered Anatoly Karpov's retention of the World Chess Championship in Baguio City, Philippines, after Viktor Korchnoi resigned Game 32 on October 18, 1978, ending the match 6–5 in wins (21 draws).",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Post-1930 copyrighted newspaper — metadata & original summary only; exact issue date, headline, byline, and canonical URL pending direct inspection."
+    },
+    {
+      "id": "news-press-1978-gaprindashvili-chiburdanidze",
+      "category": "newspaper",
+      "publication": "[The New York Times / The Guardian — exact contemporary issue pending direct fetch]",
+      "headline": "[exact headline pending direct fetch]",
+      "author": null,
+      "date": "1978",
+      "source_url": null,
+      "archive_reference": "1978 press reporting on Nona Gaprindashvili's FIDE open Grandmaster title award and Maia Chiburdanidze's 8½–6½ Women's World Championship victory in Pitsunda (Aug–Oct 1978) [exact publication issue & page pending]",
+      "related_subjects": [
+        {
+          "slug": "nona-gaprindashvili",
+          "name": "Nona Gaprindashvili"
+        },
+        {
+          "slug": "maia-chiburdanidze",
+          "name": "Maia Chiburdanidze"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Placeholder bibliographic slot for contemporary 1978 press coverage documenting two linked Georgian milestones: Nona Gaprindashvili becoming the first woman awarded FIDE's open Grandmaster title and 17-year-old Maia Chiburdanidze defeating Gaprindashvili in Pitsunda to become the sixth and then-youngest Women's World Chess Champion.",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Honest placeholder — do NOT display as verified press citation until a specific 1978 newspaper/magazine article, exact date, headline, author, and canonical URL are located and verified."
+    },
+    {
+      "id": "news-latimes-1985-02-karpov-kasparov-halted",
+      "category": "newspaper",
+      "publication": "Los Angeles Times",
+      "headline": "[exact headline pending direct fetch]",
+      "author": null,
+      "date": "1985-02-17",
+      "source_url": null,
+      "archive_reference": "Los Angeles Times, February 17, 1985 (Campomanes halts Moscow match at 48 games, Karpov 5–3 with 40 draws); companion follow-up February 19, 1985 (Karpov urges immediate resumption) [exact headlines, bylines & URLs still pending direct fetch]",
+      "related_subjects": [
+        {
+          "slug": "anatoly-karpov",
+          "name": "Anatoly Karpov"
+        },
+        {
+          "slug": "garry-kasparov",
+          "name": "Garry Kasparov"
+        },
+        {
+          "slug": "world-chess-championship-19841985",
+          "name": "World Chess Championship 1984–1985"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "The Los Angeles Times reported on FIDE President Florencio Campomanes's February 15, 1985 decision to halt the marathon 48-game World Chess Championship match in Moscow between Anatoly Karpov (leading 5–3 in wins with 40 draws) and Garry Kasparov, citing player exhaustion amid loud public protest from Kasparov.",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Search returned latimes.com archive hits; exact article URL, issue date, headline, and author pending direct authorized check."
+    },
+    {
+      "id": "news-nyt-1985-11-10-kasparov-wins-title",
+      "category": "newspaper",
+      "publication": "The New York Times",
+      "headline": "[exact headline pending direct fetch]",
+      "author": null,
+      "date": "1985-11-10",
+      "source_url": null,
+      "archive_reference": "November 10, 1985 print edition reporting Garry Kasparov's November 9, 1985 victory over Anatoly Karpov in Moscow [exact headline, byline & page pending direct fetch]",
+      "related_subjects": [
+        {
+          "slug": "garry-kasparov",
+          "name": "Garry Kasparov"
+        },
+        {
+          "slug": "anatoly-karpov",
+          "name": "Anatoly Karpov"
+        },
+        {
+          "slug": "world-chess-championship-1985",
+          "name": "World Chess Championship 1985"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Following Garry Kasparov's 13–11 victory over Anatoly Karpov in Moscow on November 9, 1985, The New York Times covered the 22-year-old challenger becoming the youngest World Chess Champion in history.",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Date inferred from Nov 9, 1985 match conclusion; confirm exact NYT headline, author, section/page, and canonical URL without bypassing paywalls."
+    },
+    {
+      "id": "news-nyt-1992-11-06-fischer-spassky-rematch",
+      "category": "newspaper",
+      "publication": "The New York Times",
+      "headline": "Fischer Beats Spassky and Carves a New Niche for Himself in Chess",
+      "author": null,
+      "date": "1992-11-06",
+      "source_url": null,
+      "archive_reference": "November 6, 1992 print edition reporting conclusion of the unofficial 1992 Fischer–Spassky rematch in Yugoslavia [byline, page & canonical URL pending direct fetch]",
+      "related_subjects": [
+        {
+          "slug": "bobby-fischer",
+          "name": "Bobby Fischer"
+        },
+        {
+          "slug": "boris-spassky",
+          "name": "Boris Spassky"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "The New York Times reported the conclusion of the unofficial 1992 rematch between Bobby Fischer and Boris Spassky in Yugoslavia, in which Fischer won 10 games to 5 (with 15 draws, 17½–12½ total points) despite international sanctions.",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Headline surfaced in secondary summary; confirm exact wording, byline, section/page, and canonical URL directly before clearing HOLD."
+    },
+    {
+      "id": "news-nyt-1997-05-12-deep-blue-kasparov",
+      "category": "newspaper",
+      "publication": "The New York Times",
+      "headline": "Swift and Slashing, Computer Topples Kasparov",
+      "author": "Bruce Weber",
+      "date": "1997-05-12",
+      "source_url": null,
+      "archive_reference": "The New York Times, May 12, 1997, front page (reporting May 11, 1997 Game 6, Deep Blue def. Kasparov 3½–2½) [section/page & canonical URL still pending direct fetch]",
+      "related_subjects": [
+        {
+          "slug": "garry-kasparov",
+          "name": "Garry Kasparov"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Reporting on the decisive sixth game played May 11, 1997 in New York, Bruce Weber documented IBM's Deep Blue defeating reigning World Champion Garry Kasparov 3½–2½, marking the first match victory by a computer against a reigning champion under classical time controls.",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. IBM / Deep Blue materials & press photography remain strictly excluded / LINK_ONLY. Confirm exact NYT page and canonical URL."
+    },
+    {
+      "id": "news-guardian-2008-01-19-fischer-obituary",
+      "category": "newspaper",
+      "publication": "The Guardian",
+      "headline": "Bobby Fischer: Brilliant but controversial chess world champion responsible for a global boom in the game",
+      "author": "Leonard Barden",
+      "date": "2008-01-19",
+      "source_url": "https://www.theguardian.com/news/2008/jan/19/obituaries.chess",
+      "archive_reference": "The Guardian Obituaries, January 19, 2008 (online/print note: some indexes cite Jan 18, 2008)",
+      "related_subjects": [
+        {
+          "slug": "bobby-fischer",
+          "name": "Bobby Fischer"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Veteran chess columnist Leonard Barden reviewed Bobby Fischer's career following his death in Reykjavík on January 17, 2008, examining both his 1972 World Championship triumph's global impact on chess popularity and the controversies of his later years.",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Canonical URL & headline surfaced via search; verify exact print/online date and text independently (do not copy prose). Alternate US obituary lead: Bruce Weber, NYT 2008-01-19 (https://www.nytimes.com/2008/01/19/chess/19fischer.html, paywalled)."
+    },
+    {
+      "id": "news-guardian-2023-04-30-ding-liren-champion",
+      "category": "newspaper",
+      "publication": "The Guardian",
+      "headline": "Ding Liren succeeds Carlsen as world chess champion with gutsy playoff win",
+      "author": "Bryan Armen Graham",
+      "date": "2023-04-30",
+      "source_url": null,
+      "archive_reference": "The Guardian Sport, April 30, 2023 [exact canonical URL pending direct fetch]",
+      "related_subjects": [
+        {
+          "slug": "ding-liren",
+          "name": "Ding Liren"
+        },
+        {
+          "slug": "magnus-carlsen",
+          "name": "Magnus Carlsen"
+        },
+        {
+          "slug": "world-chess-championship-2023",
+          "name": "World Chess Championship 2023"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "The Guardian reported Ding Liren's victory over Ian Nepomniachtchi in Astana, Kazakhstan, on April 30, 2023, where Ding prevailed 2½–1½ in rapid tiebreaks after a 7–7 classical tie to become China's first male undisputed World Chess Champion.",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Headline & byline surfaced via search; record exact canonical theguardian.com URL during online pass."
+    },
+    {
+      "id": "news-guardian-2025-02-28-spassky-obituary",
+      "category": "newspaper",
+      "publication": "The Guardian",
+      "headline": "[exact headline pending direct fetch]",
+      "author": "Leonard Barden",
+      "date": "2025-02-28",
+      "source_url": "https://www.theguardian.com/sport/2025/feb/28/boris-spassky-obituary",
+      "archive_reference": "The Guardian Sport / Obituaries, February 28, 2025 (following Spassky's death in Moscow on February 27, 2025)",
+      "related_subjects": [
+        {
+          "slug": "boris-spassky",
+          "name": "Boris Spassky"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Published the day after Boris Spassky's death in Moscow on February 27, 2025 at age 88, Leonard Barden's Guardian obituary surveyed the tenth World Chess Champion's universal playing style, 1969 title victory, 1972 Reykjavík match against Bobby Fischer, and long career.",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Confirm exact headline wording and canonical URL directly; strictly no reproduction of obituary prose or photographs."
+    },
+    {
+      "id": "press-b2-news-iln-1851-london",
+      "kind": "newspaper",
+      "publication": "The Illustrated London News",
+      "date": "1851-06",
+      "headline_or_title": "[exact headline pending direct fetch — London 1851 International Chess Tournament column]",
+      "linked_entities": [
+        "london-1851-international-chess-tournament",
+        "adolf-anderssen",
+        "howard-staunton",
+        "early-chess-periodicals-and-clippings"
+      ],
+      "summary": "Howard Staunton's influential weekly chess column in The Illustrated London News carried contemporary announcements, reports, and selected games from the 1851 International Chess Tournament held alongside the Great Exhibition. The column helped frame the knockout event for a broad Victorian readership.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "newspaper",
+      "rights_status": "public_domain_us_candidate",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "london-1851-international-chess-tournament",
+          "name": "London 1851 International Chess Tournament"
+        },
+        {
+          "slug": "adolf-anderssen",
+          "name": "Adolf Anderssen"
+        },
+        {
+          "slug": "howard-staunton",
+          "name": "Howard Staunton"
+        },
+        {
+          "slug": "early-chess-periodicals-and-clippings",
+          "name": "Early Chess Periodicals and Clippings"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — London 1851 International Chess Tournament column]",
+      "original_summary": "Howard Staunton's influential weekly chess column in The Illustrated London News carried contemporary announcements, reports, and selected games from the 1851 International Chess Tournament held alongside the Great Exhibition. The column helped frame the knockout event for a broad Victorian readership."
+    },
+    {
+      "id": "press-b2-news-era-1851-london",
+      "kind": "newspaper",
+      "publication": "The Era",
+      "date": "1851-07",
+      "headline_or_title": "[exact headline pending direct fetch — London 1851 tournament concluding coverage]",
+      "linked_entities": [
+        "london-1851-international-chess-tournament",
+        "adolf-anderssen",
+        "howard-staunton",
+        "early-chess-periodicals-and-clippings"
+      ],
+      "summary": "The London weekly newspaper The Era featured regular chess reporting during the summer of 1851, documenting Adolf Anderssen's victory and the debates surrounding tournament organization and time limits. Exact issue date and column title require direct archive lookup.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "newspaper",
+      "rights_status": "public_domain_us_candidate",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "london-1851-international-chess-tournament",
+          "name": "London 1851 International Chess Tournament"
+        },
+        {
+          "slug": "adolf-anderssen",
+          "name": "Adolf Anderssen"
+        },
+        {
+          "slug": "howard-staunton",
+          "name": "Howard Staunton"
+        },
+        {
+          "slug": "early-chess-periodicals-and-clippings",
+          "name": "Early Chess Periodicals and Clippings"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — London 1851 tournament concluding coverage]",
+      "original_summary": "The London weekly newspaper The Era featured regular chess reporting during the summer of 1851, documenting Adolf Anderssen's victory and the debates surrounding tournament organization and time limits. Exact issue date and column title require direct archive lookup."
+    },
+    {
+      "id": "press-b2-news-nyt-1859-morphy-return",
+      "kind": "newspaper",
+      "publication": "The New York Times",
+      "date": "1859-05",
+      "headline_or_title": "[exact headline pending direct fetch — Paul Morphy's May 1859 return and New York testimonial]",
+      "linked_entities": [
+        "paul-morphy",
+        "adolf-anderssen"
+      ],
+      "summary": "Following Paul Morphy's triumphant 1858–1859 European tour, New York newspapers covered his return to the United States and the public testimonial honoring his matches against leading European masters. Direct verification of the exact May 1859 New York Times issue date and headline is pending.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "newspaper",
+      "rights_status": "public_domain_us_candidate",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "paul-morphy",
+          "name": "Paul Morphy"
+        },
+        {
+          "slug": "adolf-anderssen",
+          "name": "Adolf Anderssen"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — Paul Morphy's May 1859 return and New York testimonial]",
+      "original_summary": "Following Paul Morphy's triumphant 1858–1859 European tour, New York newspapers covered his return to the United States and the public testimonial honoring his matches against leading European masters. Direct verification of the exact May 1859 New York Times issue date and headline is pending."
+    },
+    {
+      "id": "press-b2-news-times-1895-hastings",
+      "kind": "newspaper",
+      "publication": "The Times (London)",
+      "date": "1895-09",
+      "headline_or_title": "[exact headline pending direct fetch — Hastings 1895 tournament conclusion]",
+      "linked_entities": [
+        "hastings-1895-international-chess-congress",
+        "harry-nelson-pillsbury",
+        "mikhail-chigorin",
+        "emanuel-lasker",
+        "wilhelm-steinitz"
+      ],
+      "summary": "British national press coverage of the 1895 Hastings International Chess Congress highlighted American newcomer Harry Nelson Pillsbury's narrow win ahead of Mikhail Chigorin and World Champion Emanuel Lasker. Exact September 1895 issue date and headline await direct archival check.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "newspaper",
+      "rights_status": "public_domain_us_candidate",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "hastings-1895-international-chess-congress",
+          "name": "Hastings 1895 International Chess Congress"
+        },
+        {
+          "slug": "harry-nelson-pillsbury",
+          "name": "Harry Nelson Pillsbury"
+        },
+        {
+          "slug": "mikhail-chigorin",
+          "name": "Mikhail Chigorin"
+        },
+        {
+          "slug": "emanuel-lasker",
+          "name": "Emanuel Lasker"
+        },
+        {
+          "slug": "wilhelm-steinitz",
+          "name": "Wilhelm Steinitz"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — Hastings 1895 tournament conclusion]",
+      "original_summary": "British national press coverage of the 1895 Hastings International Chess Congress highlighted American newcomer Harry Nelson Pillsbury's narrow win ahead of Mikhail Chigorin and World Champion Emanuel Lasker. Exact September 1895 issue date and headline await direct archival check."
+    },
+    {
+      "id": "press-b2-news-nyt-1924-04-ny1924-finish",
+      "kind": "newspaper",
+      "publication": "The New York Times",
+      "date": "1924-04-18",
+      "headline_or_title": "[exact headline pending direct fetch — Lasker wins New York 1924 International Tournament]",
+      "linked_entities": [
+        "new-york-1924",
+        "hotel-alamac",
+        "emanuel-lasker",
+        "jose-raul-capablanca",
+        "alexander-alekhine"
+      ],
+      "summary": "Distinct from the existing March 23, 1924 New York Times item on Capablanca and Réti, this entry targets the newspaper's reporting on the close of the New York 1924 tournament and Emanuel Lasker's first-place finish ahead of José Raúl Capablanca. Exact headline and final publication date (April 18 or 19, 1924) need verification.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "newspaper",
+      "rights_status": "public_domain_us_candidate",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "new-york-1924",
+          "name": "New York 1924 International Chess Tournament"
+        },
+        {
+          "slug": "hotel-alamac",
+          "name": "Hotel Alamac (New York)"
+        },
+        {
+          "slug": "emanuel-lasker",
+          "name": "Emanuel Lasker"
+        },
+        {
+          "slug": "jose-raul-capablanca",
+          "name": "José Raúl Capablanca"
+        },
+        {
+          "slug": "alexander-alekhine",
+          "name": "Alexander Alekhine"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — Lasker wins New York 1924 International Tournament]",
+      "original_summary": "Distinct from the existing March 23, 1924 New York Times item on Capablanca and Réti, this entry targets the newspaper's reporting on the close of the New York 1924 tournament and Emanuel Lasker's first-place finish ahead of José Raúl Capablanca. Exact headline and final publication date (April 18 or 19, 1924) need verification."
+    },
+    {
+      "id": "press-b2-news-handelsblad-1938-avro",
+      "kind": "newspaper",
+      "publication": "Algemeen Handelsblad",
+      "date": "1938-11",
+      "headline_or_title": "[exact headline pending direct fetch — AVRO 1938 concluding coverage in the Netherlands]",
+      "linked_entities": [
+        "avro-1938-chess-tournament",
+        "paul-keres",
+        "reuben-fine",
+        "max-euwe",
+        "mikhail-botvinnik"
+      ],
+      "summary": "Dutch daily newspapers followed the touring 1938 AVRO tournament across ten cities in the Netherlands, complementing the existing December 1938 British Chess Magazine stub. Exact issue date, page, and Dutch-language headline remain pending direct archive access.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "newspaper",
+      "rights_status": "metadata_and_summary_only",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "avro-1938-chess-tournament",
+          "name": "AVRO 1938 Chess Tournament"
+        },
+        {
+          "slug": "paul-keres",
+          "name": "Paul Keres"
+        },
+        {
+          "slug": "reuben-fine",
+          "name": "Reuben Fine"
+        },
+        {
+          "slug": "max-euwe",
+          "name": "Max Euwe"
+        },
+        {
+          "slug": "mikhail-botvinnik",
+          "name": "Mikhail Botvinnik"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — AVRO 1938 concluding coverage in the Netherlands]",
+      "original_summary": "Dutch daily newspapers followed the touring 1938 AVRO tournament across ten cities in the Netherlands, complementing the existing December 1938 British Chess Magazine stub. Exact issue date, page, and Dutch-language headline remain pending direct archive access."
+    },
+    {
+      "id": "press-b2-news-nzz-1953-zurich",
+      "kind": "newspaper",
+      "publication": "Neue Zürcher Zeitung",
+      "date": "1953-10",
+      "headline_or_title": "[exact headline pending direct fetch — Zürich 1953 Candidates Tournament conclusion]",
+      "linked_entities": [
+        "zurich-1953-candidates-tournament",
+        "vasily-smyslov",
+        "david-bronstein",
+        "paul-keres",
+        "samuel-reshevsky",
+        "miguel-najdorf"
+      ],
+      "summary": "Swiss newspaper reporting from Zürich tracked the fifteen-player double round-robin Candidates Tournament won by Vasily Smyslov in late 1953. Exact October 1953 issue date and German-language headline remain pending direct archive lookup.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "newspaper",
+      "rights_status": "metadata_and_summary_only",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "zurich-1953-candidates-tournament",
+          "name": "Zurich 1953 Candidates Tournament"
+        },
+        {
+          "slug": "vasily-smyslov",
+          "name": "Vasily Smyslov"
+        },
+        {
+          "slug": "david-bronstein",
+          "name": "David Bronstein"
+        },
+        {
+          "slug": "paul-keres",
+          "name": "Paul Keres"
+        },
+        {
+          "slug": "samuel-reshevsky",
+          "name": "Samuel Reshevsky"
+        },
+        {
+          "slug": "miguel-najdorf",
+          "name": "Miguel Najdorf"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — Zürich 1953 Candidates Tournament conclusion]",
+      "original_summary": "Swiss newspaper reporting from Zürich tracked the fifteen-player double round-robin Candidates Tournament won by Vasily Smyslov in late 1953. Exact October 1953 issue date and German-language headline remain pending direct archive lookup."
+    },
+    {
+      "id": "press-b2-news-times-1944-menchik",
+      "kind": "newspaper",
+      "publication": "The Times (London)",
+      "date": "1944-07",
+      "headline_or_title": "[exact headline pending direct fetch — Obituary/tribute for Vera Menchik]",
+      "linked_entities": [
+        "early-chess-periodicals-and-clippings"
+      ],
+      "summary": "Following Vera Menchik's death in a London air raid in June 1944, British newspapers recorded her unmatched 17-year reign as the first Women's World Chess Champion. Note: Vera Menchik is currently covered in achievements.json (vera-menchik-womens-world-champion-1927-1944) rather than as a standalone compiled article in articles.json; Izzy should link directly to that achievement slug when integrated.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "newspaper",
+      "rights_status": "metadata_and_summary_only",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending. Linked achievement: vera-menchik-womens-world-champion-1927-1944.",
+      "related_subjects": [
+        {
+          "slug": "early-chess-periodicals-and-clippings",
+          "name": "Early Chess Periodicals and Clippings"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — Obituary/tribute for Vera Menchik]",
+      "original_summary": "Following Vera Menchik's death in a London air raid in June 1944, British newspapers recorded her unmatched 17-year reign as the first Women's World Chess Champion. Note: Vera Menchik is currently covered in achievements.json (vera-menchik-womens-world-champion-1927-1944) rather than as a standalone compiled article in articles.json; Izzy should link directly to that achievement slug when integrated."
+    },
+    {
+      "id": "press-b2-news-nyt-1984-chiburdanidze",
+      "kind": "newspaper",
+      "publication": "The New York Times",
+      "date": "1984-10",
+      "headline_or_title": "[exact headline pending direct fetch — Maia Chiburdanidze defends Women's World title in Volgograd]",
+      "linked_entities": [
+        "maia-chiburdanidze",
+        "nona-gaprindashvili"
+      ],
+      "summary": "Maia Chiburdanidze's successful 1984 defense of the Women's World Chess Championship against Irina Levitina received international wire coverage during the same season as the Moscow Karpov–Kasparov match. Exact October 1984 issue date and headline require direct lookup.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "newspaper",
+      "rights_status": "metadata_and_summary_only",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "maia-chiburdanidze",
+          "name": "Maia Chiburdanidze"
+        },
+        {
+          "slug": "nona-gaprindashvili",
+          "name": "Nona Gaprindashvili"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — Maia Chiburdanidze defends Women's World title in Volgograd]",
+      "original_summary": "Maia Chiburdanidze's successful 1984 defense of the Women's World Chess Championship against Irina Levitina received international wire coverage during the same season as the Moscow Karpov–Kasparov match. Exact October 1984 issue date and headline require direct lookup."
+    },
+    {
+      "id": "press-b2-news-wapo-1991-xie-jun",
+      "kind": "newspaper",
+      "publication": "The Washington Post",
+      "date": "1991-11",
+      "headline_or_title": "[exact headline pending direct fetch — Xie Jun defeats Maia Chiburdanidze in Manila]",
+      "linked_entities": [
+        "xie-jun",
+        "maia-chiburdanidze"
+      ],
+      "summary": "International press reporting noted Xie Jun's October 1991 victory over Maia Chiburdanidze in Manila, ending decades of Soviet dominance in the Women's World Chess Championship. Exact newspaper date and headline remain pending direct fetch.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "newspaper",
+      "rights_status": "metadata_and_summary_only",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "xie-jun",
+          "name": "Xie Jun"
+        },
+        {
+          "slug": "maia-chiburdanidze",
+          "name": "Maia Chiburdanidze"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — Xie Jun defeats Maia Chiburdanidze in Manila]",
+      "original_summary": "International press reporting noted Xie Jun's October 1991 victory over Maia Chiburdanidze in Manila, ending decades of Soviet dominance in the Women's World Chess Championship. Exact newspaper date and headline remain pending direct fetch."
+    },
+    {
+      "id": "press-b2-news-wapo-1997-deep-blue",
+      "kind": "newspaper",
+      "publication": "The Washington Post",
+      "date": "1997-05-12",
+      "headline_or_title": "[exact headline pending direct fetch — Deep Blue defeats Garry Kasparov in NYC rematch]",
+      "linked_entities": [
+        "deep-blue-vs-kasparov-1997",
+        "garry-kasparov"
+      ],
+      "summary": "Distinct from the existing New York Times May 12, 1997 article by Bruce Weber, The Washington Post reported on the final-game collapse of Garry Kasparov's match against IBM's Deep Blue on May 11, 1997. Exact headline and byline await direct archival fetch.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "newspaper",
+      "rights_status": "metadata_and_summary_only",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "deep-blue-vs-kasparov-1997",
+          "name": "Deep Blue vs. Garry Kasparov (1997)"
+        },
+        {
+          "slug": "garry-kasparov",
+          "name": "Garry Kasparov"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — Deep Blue defeats Garry Kasparov in NYC rematch]",
+      "original_summary": "Distinct from the existing New York Times May 12, 1997 article by Bruce Weber, The Washington Post reported on the final-game collapse of Garry Kasparov's match against IBM's Deep Blue on May 11, 1997. Exact headline and byline await direct archival fetch."
+    },
+    {
+      "id": "press-b2-news-guardian-2017-alphazero",
+      "kind": "newspaper",
+      "publication": "The Guardian",
+      "date": "2017-12",
+      "headline_or_title": "[exact headline pending direct fetch — DeepMind's AlphaZero defeats Stockfish 8]",
+      "linked_entities": [
+        "alphazero-and-modern-chess-engines-2017"
+      ],
+      "summary": "Mainstream British reporting in December 2017 summarized DeepMind's preprint announcing that AlphaZero had defeated Stockfish 8 after only hours of self-play reinforcement learning, noting early reactions from grandmasters. Exact publication date and headline remain pending direct fetch.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "newspaper",
+      "rights_status": "metadata_and_summary_only",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "alphazero-and-modern-chess-engines-2017",
+          "name": "AlphaZero and Modern Chess Engines (2017)"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — DeepMind's AlphaZero defeats Stockfish 8]",
+      "original_summary": "Mainstream British reporting in December 2017 summarized DeepMind's preprint announcing that AlphaZero had defeated Stockfish 8 after only hours of self-play reinforcement learning, noting early reactions from grandmasters. Exact publication date and headline remain pending direct fetch."
+    },
+    {
+      "id": "press-b2-news-hindu-2024-gukesh",
+      "kind": "newspaper",
+      "publication": "The Hindu",
+      "date": "2024-12-13",
+      "headline_or_title": "[exact headline pending direct fetch — Dommaraju Gukesh becomes 18th World Chess Champion]",
+      "linked_entities": [
+        "world-chess-championship-2024",
+        "dommaraju-gukesh",
+        "ding-liren"
+      ],
+      "summary": "Major Indian daily coverage from Chennai celebrated eighteen-year-old Dommaraju Gukesh's 7½–6½ victory over Ding Liren in Singapore, making him the youngest undisputed World Chess Champion in history. Exact December 12–13, 2024 headline and byline await direct verification.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "newspaper",
+      "rights_status": "metadata_and_summary_only",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "world-chess-championship-2024",
+          "name": "World Chess Championship 2024 (Ding–Gukesh)"
+        },
+        {
+          "slug": "dommaraju-gukesh",
+          "name": "Dommaraju Gukesh"
+        },
+        {
+          "slug": "ding-liren",
+          "name": "Ding Liren"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — Dommaraju Gukesh becomes 18th World Chess Champion]",
+      "original_summary": "Major Indian daily coverage from Chennai celebrated eighteen-year-old Dommaraju Gukesh's 7½–6½ victory over Ding Liren in Singapore, making him the youngest undisputed World Chess Champion in history. Exact December 12–13, 2024 headline and byline await direct verification."
+    }
+  ],
+  "magazine_coverage": [
+    {
+      "id": "mag-acb-1924-01-ny1924-announcement",
+      "category": "magazine",
+      "publication": "American Chess Bulletin",
+      "headline": "New York International Chess Masters' Tournament Announcement (January 1924 issue)",
+      "author": "Hermann Helms (Editor)",
+      "date": "1924-01",
+      "source_url": "https://chesshistory.com/winter/extra/newyork1924.html",
+      "archive_reference": "Vol. 21, No. 1, January 1924, pp. 1–2; excerpted in Edward Winter, Chess Notes C.N. 6608",
+      "related_subjects": [
+        {
+          "slug": "new-york-1924",
+          "name": "New York 1924 International Chess Tournament"
+        }
+      ],
+      "rights_status": "public_domain_us",
+      "original_summary": "Published by tournament director Hermann Helms, the January 1924 issue of the American Chess Bulletin announced the initial January 18 New York organizing meeting aimed at assembling the world's leading chess masters by mid-March. It reported that nearly $10,000 would be needed for prizes and European travel expenses, with almost $4,000 pledged immediately.",
+      "public_domain_excerpt": "First steps were taken at a meeting in New York on 18 January, having in view a possible gathering of the world’s leading experts as early as 17 March.",
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified via Edward Winter's C.N. 6608 archival transcription on chesshistory.com/winter/extra/newyork1924.html. Issue section title used because the original untitled editorial opening is cited by page number."
+    },
+    {
+      "id": "mag-acb-1924-02-ny1924-rules-and-pairings",
+      "category": "magazine",
+      "publication": "American Chess Bulletin",
+      "headline": "New York International Chess Masters' Tournament Confirmation and Rules (February 1924 issue)",
+      "author": "Hermann Helms (Editor)",
+      "date": "1924-02",
+      "source_url": "https://chesshistory.com/winter/extra/newyork1924.html",
+      "archive_reference": "Vol. 21, No. 2, February 1924, pp. 25, 27–28; excerpted in Edward Winter, Chess Notes C.N. 6608",
+      "related_subjects": [
+        {
+          "slug": "new-york-1924",
+          "name": "New York 1924 International Chess Tournament"
+        }
+      ],
+      "rights_status": "public_domain_us",
+      "original_summary": "The February 1924 American Chess Bulletin confirmed that the New York International Chess Masters' Tournament was officially assured and published its formal rules. The regulations specified the Berger pairing system with daily round numbers drawn 15 minutes before play, as well as a time control of 30 moves in the first two hours and 15 moves per hour thereafter.",
+      "public_domain_excerpt": "The draw will be made according to the Berger system and the players will draw their own numbers before beginning of the tournament. The number of the round to be played each day will be decided by draw and announced 15 minutes before beginning of playing hours.",
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified via Edward Winter's C.N. 6608 archival transcription on chesshistory.com/winter/extra/newyork1924.html."
+    },
+    {
+      "id": "mag-time-1924-03-24-sport-chess",
+      "category": "magazine",
+      "publication": "TIME",
+      "headline": "Sport: Chess",
+      "author": "Staff / Uncredited",
+      "date": "1924-03-24",
+      "source_url": "https://time.com/archive/6651293/sport-chess/",
+      "archive_reference": "TIME Magazine Archive, March 24, 1924 issue (Sport section)",
+      "related_subjects": [
+        {
+          "slug": "new-york-1924",
+          "name": "New York 1924 International Chess Tournament"
+        },
+        {
+          "slug": "jose-raul-capablanca",
+          "name": "José Raúl Capablanca"
+        },
+        {
+          "slug": "emanuel-lasker",
+          "name": "Emanuel Lasker"
+        },
+        {
+          "slug": "alexander-alekhine",
+          "name": "Alexander Alekhine"
+        },
+        {
+          "slug": "richard-reti",
+          "name": "Richard Réti"
+        }
+      ],
+      "rights_status": "public_domain_us",
+      "original_summary": "TIME magazine's opening report on New York 1924 listed all eleven entrants—including World Champion José Raúl Capablanca, former champion Dr. Emanuel Lasker, Alexander Alekhine, and Richard Réti—and described a record crowd of more than 1,000 spectators filling the Japanese Room of Manhattan's Hotel Alamac. It also recounted Capablanca's opening-day 20-move draw against David Janowski.",
+      "public_domain_excerpt": "More than 1,000 persons (a record crowd) filled the Japanese Room of the Hotel Alamac in New York to see experts of ten nations compete in an International Chess Championship.",
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified directly from live TIME Archive page (time.com/archive/6651293/sport-chess/, published 1924-03-24)."
+    },
+    {
+      "id": "mag-time-1924-04-07-sport-chess",
+      "category": "magazine",
+      "publication": "TIME",
+      "headline": "Sport: Chess",
+      "author": "Staff / Uncredited",
+      "date": "1924-04-07",
+      "source_url": "https://time.com/archive/6896689/sport-chess-4/",
+      "archive_reference": "TIME Magazine Archive, April 7, 1924 issue (Sport section)",
+      "related_subjects": [
+        {
+          "slug": "new-york-1924",
+          "name": "New York 1924 International Chess Tournament"
+        },
+        {
+          "slug": "emanuel-lasker",
+          "name": "Emanuel Lasker"
+        },
+        {
+          "slug": "alexander-alekhine",
+          "name": "Alexander Alekhine"
+        },
+        {
+          "slug": "jose-raul-capablanca",
+          "name": "José Raúl Capablanca"
+        },
+        {
+          "slug": "richard-reti",
+          "name": "Richard Réti"
+        }
+      ],
+      "rights_status": "public_domain_us",
+      "original_summary": "At the halfway mark (after 11 rounds) of New York 1924, TIME reported that Dr. Emanuel Lasker remained the tournament's only undefeated player, with Alexander Alekhine matching his win count but having suffered one loss. The magazine identified Lasker, Alekhine, Richard Réti, and defending World Champion Capablanca as the four leading contenders for first place.",
+      "public_domain_excerpt": "As the first half (11 rounds) of the international chess tournament closed, Dr. Lasker, the German, was the only player who had not once been defeated. The Russian, Alekhine, had won in as many games but had lost one.",
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified directly from live TIME Archive page (time.com/archive/6896689/sport-chess-4/, published 1924-04-07)."
+    },
+    {
+      "id": "mag-time-1924-04-28-german-veteran",
+      "category": "magazine",
+      "publication": "TIME",
+      "headline": "German Veteran",
+      "author": "Staff / Uncredited",
+      "date": "1924-04-28",
+      "source_url": "https://time.com/archive/6651538/german-veteran/",
+      "archive_reference": "TIME Magazine Archive, April 28, 1924 issue (Sport section)",
+      "related_subjects": [
+        {
+          "slug": "new-york-1924",
+          "name": "New York 1924 International Chess Tournament"
+        },
+        {
+          "slug": "emanuel-lasker",
+          "name": "Emanuel Lasker"
+        },
+        {
+          "slug": "jose-raul-capablanca",
+          "name": "José Raúl Capablanca"
+        },
+        {
+          "slug": "alexander-alekhine",
+          "name": "Alexander Alekhine"
+        },
+        {
+          "slug": "richard-reti",
+          "name": "Richard Réti"
+        }
+      ],
+      "rights_status": "public_domain_us",
+      "original_summary": "Summarizing the conclusion of New York 1924, TIME celebrated 55-year-old former World Champion Emanuel Lasker's emphatic triumph with 13 wins, 1 loss (to Capablanca), and 6 draws. The article printed the complete final standings—showing Capablanca second (10–1–9, his sole defeat coming against Richard Réti), Alekhine third (6–2–12), Frank Marshall fourth, and Réti fifth.",
+      "public_domain_excerpt": "In 1921, Cuban Capablanca wrested the world’s chess championship from Dr. Emanuel Lasker, German. But in the international chess masters’ tournament which began in Manhattan on March 16 and was completed last week, Dr. Lasker triumphed—in the grand manner.",
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified directly from live TIME Archive page (time.com/archive/6651538/german-veteran/, published 1924-04-28)."
+    },
+    {
+      "id": "mag-acb-1924-05-alekhine-blindfold-record",
+      "category": "magazine",
+      "publication": "American Chess Bulletin",
+      "headline": "Alekhine's 26-Board Blindfold Record Exhibition at the Hotel Alamac (May-June 1924 issue)",
+      "author": "Hermann Helms (Editor)",
+      "date": "1924-05",
+      "source_url": "https://www.chesshistory.com/winter/extra/alekhineblindfold.html",
+      "archive_reference": "Vol. 21, May–June 1924, pp. 126–129; documented in Edward Winter, 'An Alekhine Blindfold Game' (C.N. 1394)",
+      "related_subjects": [
+        {
+          "slug": "alexander-alekhine",
+          "name": "Alexander Alekhine"
+        },
+        {
+          "slug": "new-york-1924",
+          "name": "New York 1924 International Chess Tournament"
+        }
+      ],
+      "rights_status": "public_domain_us",
+      "original_summary": "Following the New York 1924 tournament, the May–June 1924 American Chess Bulletin published extensive coverage of Alexander Alekhine's world-record 26-board blindfold simultaneous exhibition held at the Hotel Alamac from April 27 to April 28, 1924. As Edward Winter later demonstrated from these pages, the magazine's contemporary game score against A. Frieman proved that Alekhine's celebrated mate-in-four sequence (23 Re8+) was an unplayed side variation rather than the actual game finish.",
+      "public_domain_excerpt": "Alekhine announced that if 22...Qxf6, then mate in four, as follows: 23 Re8+ Nf8 24 Nh6+ Qxh6 25 Rxf8+ Kxf8 26 Qd8 mate.",
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified via Edward Winter's C.N. 1394 archival documentation on chesshistory.com/winter/extra/alekhineblindfold.html."
+    },
+    {
+      "id": "mag-time-1925-05-25-battle-in-baden-baden",
+      "category": "magazine",
+      "publication": "TIME",
+      "headline": "Sport: Battle in Baden-Baden",
+      "author": "Staff / Uncredited",
+      "date": "1925-05-25",
+      "source_url": "https://time.com/archive/6861030/sport-battle-in-baden-baden/",
+      "archive_reference": "TIME Magazine Archive, May 25, 1925 issue (Sport section)",
+      "related_subjects": [
+        {
+          "slug": "alexander-alekhine",
+          "name": "Alexander Alekhine"
+        },
+        {
+          "slug": "richard-reti",
+          "name": "Richard Réti"
+        }
+      ],
+      "rights_status": "public_domain_us",
+      "original_summary": "Covering the elite 1925 Baden-Baden International Chess Masters' Tournament, TIME spotlighted the clash of European and American masters including Alexander Alekhine, Richard Réti, Aron Nimzowitsch, and Frank Marshall. The report vividly described Réti's blindfold reputation alongside a costly tactical oversight and framed Alekhine's commanding play in Germany.",
+      "public_domain_excerpt": "Minds battled like searchlights fencing in a night sky. Reti of Czecho-Slovakia, who can play 25 games blindfolded, made an “oversight” which cost him a game in a few moves.",
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified directly from live TIME Archive page (time.com/archive/6861030/sport-battle-in-baden-baden/, published 1925-05-25)."
+    },
+    {
+      "id": "mag-time-1927-12-12-capablanca-bested",
+      "category": "magazine",
+      "publication": "TIME",
+      "headline": "Sport: Capablanca Bested",
+      "author": "Staff / Uncredited",
+      "date": "1927-12-12",
+      "source_url": "https://time.com/archive/6742656/sport-capablanca-bested/",
+      "archive_reference": "TIME Magazine Archive, December 12, 1927 issue (Sport section)",
+      "related_subjects": [
+        {
+          "slug": "jose-raul-capablanca",
+          "name": "José Raúl Capablanca"
+        },
+        {
+          "slug": "alexander-alekhine",
+          "name": "Alexander Alekhine"
+        }
+      ],
+      "rights_status": "public_domain_us",
+      "original_summary": "TIME reported Alexander Alekhine's historic World Chess Championship victory over defending champion José Raúl Capablanca in Buenos Aires in late 1927. Using dramatic prose to describe the tension before the Argentine crowd, the article marked the end of Capablanca's six-year reign and the beginning of Alekhine's championship era.",
+      "public_domain_excerpt": "In Buenos Aires 32 small statues stood upon a polished piece of wood. Sixteen of them were white; behind these sat a middle-aged Cuban, Jose Raul Capablanca, chess champion of the world. Behind the other 16, which were black, sat Alexander Alekhine, a Russian nobleman, who, for a prize of $10,000 offered by the Argentines, wished to beat the champion.",
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified directly from live TIME Archive page (time.com/archive/6742656/sport-capablanca-bested/, published 1927-12-12)."
+    },
+    {
+      "id": "mag-time-1986-04-21-polgars-ny-open",
+      "category": "magazine",
+      "publication": "TIME",
+      "headline": "Sport: Don't Play Around with the Polgars",
+      "author": "Jamie Murphy",
+      "date": "1986-04-21",
+      "source_url": "https://time.com/archive/6705973/sport-dont-play-around-with-the-polgars/",
+      "archive_reference": "TIME Magazine Archive, April 21, 1986 issue (Sport section)",
+      "related_subjects": [
+        {
+          "slug": "susan-polgar",
+          "name": "Susan Polgár"
+        },
+        {
+          "slug": "sofia-polgar",
+          "name": "Sofia Polgár"
+        },
+        {
+          "slug": "judit-polgar",
+          "name": "Judit Polgár"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "TIME profiled the three Polgár sisters of Budapest after their breakout performance at the 1986 New York Open. The piece highlighted 16-year-old Susan's victory over six-time U.S. Champion Walter Browne on her way to 25th place in the top section, 11-year-old Sofia's second-place finish in the Expert section, and nine-year-old Judit's commanding play in her international debut.",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified directly from live TIME Archive page (time.com/archive/6705973/sport-dont-play-around-with-the-polgars/, published 1986-04-21, author Jamie Murphy)."
+    },
+    {
+      "id": "mag-psychtoday-2005-07-01-grandmaster-experiment",
+      "category": "magazine",
+      "publication": "Psychology Today",
+      "headline": "The Grandmaster Experiment",
+      "author": "Carlin Flora",
+      "date": "2005-07-01",
+      "source_url": "https://www.psychologytoday.com/us/articles/200507/the-grandmaster-experiment",
+      "archive_reference": "Psychology Today, July/August 2005 issue (published online July 1, 2005)",
+      "related_subjects": [
+        {
+          "slug": "susan-polgar",
+          "name": "Susan Polgár"
+        },
+        {
+          "slug": "sofia-polgar",
+          "name": "Sofia Polgár"
+        },
+        {
+          "slug": "judit-polgar",
+          "name": "Judit Polgár"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Carlin Flora examined how László and Klára Polgár's deliberate pedagogical experiment produced three of the strongest female chess players in history: Susan, Sofia, and Judit Polgár. Opening with Susan Polgár teaching at her Queens, New York chess club, the feature explored the nurture-versus-nature debate in expertise, intensive early training, and the sisters' divergent paths in chess and life.",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified directly on psychologytoday.com (exact headline, author Carlin Flora, published July 1, 2005)."
+    },
+    {
+      "id": "mag-chessbase-2014-08-13-judit-polgar-retires",
+      "category": "magazine",
+      "publication": "ChessBase",
+      "headline": "Judit Polgar to retire from competitive chess",
+      "author": "Frederic Friedel",
+      "date": "2014-08-13",
+      "source_url": "https://en.chessbase.com/post/judit-polgar-to-retire-from-competitive-chess",
+      "archive_reference": "ChessBase News, 13 August 2014",
+      "related_subjects": [
+        {
+          "slug": "judit-polgar",
+          "name": "Judit Polgár"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Reporting on Judit Polgár's announcement in The Times of London that she was stepping away from competitive chess at age 38, ChessBase co-founder Frederic Friedel looked back on her career peak at world No. 8 overall and her growing focus on children's chess education and family life.",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified directly on en.chessbase.com (exact headline, author Frederic Friedel, date 2014-08-13)."
+    },
+    {
+      "id": "mag-time-2015-04-20-judit-polgar-gender-bias",
+      "category": "magazine",
+      "publication": "TIME",
+      "headline": "Female Chess Legend Judit Polger Says Gender Bias Claims False, Sexist",
+      "author": "Noah Rayman",
+      "date": "2015-04-20",
+      "source_url": "https://time.com/3828676/chess-judit-polgar-nigel-short-sexism/",
+      "archive_reference": "TIME, April 20, 2015",
+      "related_subjects": [
+        {
+          "slug": "judit-polgar",
+          "name": "Judit Polgár"
+        },
+        {
+          "slug": "susan-polgar",
+          "name": "Susan Polgár"
+        },
+        {
+          "slug": "sofia-polgar",
+          "name": "Sofia Polgár"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "In an interview with TIME, Judit Polgár forcefully rejected Grandmaster Nigel Short's widely criticized claim that men are naturally better suited to chess. Drawing on her own decades competing at the highest open level—and her 1991 record breaking Bobby Fischer's grandmaster age mark—Polgár argued that women are equally capable of fighting at the top of the game.",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified directly on time.com (author Noah Rayman, date 2015-04-20). Note: TIME's published headline spells Polgár as 'Polger'; preserved verbatim to avoid altering the source headline."
+    },
+    {
+      "id": "mag-chessbase-2020-05-18-ny1924-round-14",
+      "category": "magazine",
+      "publication": "ChessBase",
+      "headline": "New York 1924, Round 14: Capablanca wins against Dr. Lasker!",
+      "author": "Johannes Fischer",
+      "date": "2020-05-18",
+      "source_url": "https://en.chessbase.com/post/new-york-1924-round-14-capablanca-wins-against-dr-lasker",
+      "archive_reference": "ChessBase Historical Series, 18 May 2020",
+      "related_subjects": [
+        {
+          "slug": "new-york-1924",
+          "name": "New York 1924 International Chess Tournament"
+        },
+        {
+          "slug": "jose-raul-capablanca",
+          "name": "José Raúl Capablanca"
+        },
+        {
+          "slug": "emanuel-lasker",
+          "name": "Emanuel Lasker"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Johannes Fischer revisited the dramatic Round 14 clash at New York 1924 in which José Raúl Capablanca handed Emanuel Lasker his only defeat of the tournament. The retrospective also examined the ensuing clock controversy between Lasker and tournament director Norbert Lederer over whether Lasker's clock had malfunctioned or whether he had forgotten to press it.",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified directly on en.chessbase.com (exact headline, author Johannes Fischer, date 2020-05-18)."
+    },
+    {
+      "id": "mag-chessbase-2023-11-22-sofia-polgar",
+      "category": "magazine",
+      "publication": "ChessBase",
+      "headline": "Sofia Polgar – Amazing Artist, Dangerous Tactician – 1",
+      "author": "Frederic Friedel",
+      "date": "2023-11-22",
+      "source_url": "https://en.chessbase.com/post/sofia-polgar-amazing-artist-dangerous-tactician-1",
+      "archive_reference": "ChessBase Book Review & Profile, 22 November 2023",
+      "related_subjects": [
+        {
+          "slug": "sofia-polgar",
+          "name": "Sofia Polgár"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Reviewing Sofia Polgár's Russell Enterprises book combining her chess career with her acrylic-on-canvas artwork, Frederic Friedel highlighted the middle Polgár sister's legendary 1989 Rome tournament victory—where she scored 8.5 out of 9 against a grandmaster field—alongside her enduring reputation as a sharp tactician and visual artist.",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-25",
+      "verification_notes": "Verified directly on en.chessbase.com (exact headline, author Frederic Friedel, date 2023-11-22)."
+    },
+    {
+      "id": "mag-acb-1908-02-chigorin-tribute",
+      "category": "magazine",
+      "publication": "American Chess Bulletin",
+      "headline": "[exact headline pending direct fetch]",
+      "author": "Hermann Helms and Hartwig Cassel (editors) [verify specific tribute byline]",
+      "date": "1908-02",
+      "source_url": null,
+      "archive_reference": "American Chess Bulletin, Vol. 5 (1908), early-1908 issues covering Mikhail/Tchigorin memorial notices [Internet Archive / HathiTrust Vol. 5 scan, exact issue # & page still pending direct fetch]",
+      "related_subjects": [
+        {
+          "slug": "mikhail-chigorin",
+          "name": "Mikhail Chigorin"
+        }
+      ],
+      "rights_status": "public_domain_us_candidate",
+      "original_summary": "Following Mikhail Chigorin's death on January 25, 1908 (January 12 O.S.) in Lublin, the New York–published American Chess Bulletin carried early-1908 memorial notices and biographical tributes to the Russian master and two-time World Championship challenger.",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Pre-1931 US publication candidate (US PD eligible if first US publication verified), BUT editor Hermann Helms died in 1963 (non-US life+70 active through 2033!). Keep public_domain_excerpt null and HOLD until original Vol. 5 scan is inspected. Companion US newspaper lead: The New York Times, 1908-01-26 (death notice, exact headline/page pending)."
+    },
+    {
+      "id": "mag-time-1935-12-30-euwe-chess-champion",
+      "category": "magazine",
+      "publication": "TIME",
+      "headline": "Sport: Chess Champion",
+      "author": null,
+      "date": "1935-12-30",
+      "source_url": null,
+      "archive_reference": "TIME Magazine Archive, Vol. XXVI, No. 27, December 30, 1935 (Sport section) [exact canonical time.com/archive URL pending direct fetch]",
+      "related_subjects": [
+        {
+          "slug": "max-euwe",
+          "name": "Max Euwe"
+        },
+        {
+          "slug": "alexander-alekhine",
+          "name": "Alexander Alekhine"
+        },
+        {
+          "slug": "world-chess-championship-1935",
+          "name": "World Chess Championship 1935"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "TIME's year-end 1935 sports report covered Dutch mathematics teacher Dr. Max Euwe's upset victory over reigning World Chess Champion Alexander Alekhine across their 30-game match in the Netherlands, concluding December 15, 1935 with Euwe winning 15½–14½.",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Published 1935 (post-1930 cutoff — assume protected until formal renewal search). Record exact time.com archive URL directly during online pass."
+    },
+    {
+      "id": "mag-bcm-1938-12-avro-keres-fine",
+      "category": "magazine",
+      "publication": "British Chess Magazine",
+      "headline": "[exact headline pending direct fetch]",
+      "author": null,
+      "date": "1938-12",
+      "source_url": null,
+      "archive_reference": "Late 1938 / early 1939 issue coverage of the AVRO tournament in the Netherlands (Nov 6–27, 1938) [exact volume, issue & page pending direct fetch]",
+      "related_subjects": [
+        {
+          "slug": "paul-keres",
+          "name": "Paul Keres"
+        },
+        {
+          "slug": "reuben-fine",
+          "name": "Reuben Fine"
+        },
+        {
+          "slug": "avro-1938-chess-tournament",
+          "name": "AVRO 1938 Chess Tournament"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "The British Chess Magazine covered the elite eight-player AVRO double round-robin staged across Dutch cities from November 6 to November 27, 1938, where Paul Keres and Reuben Fine tied for first with 8½/14 and Keres prevailed on head-to-head tiebreak (1½–½).",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. UK post-1930 periodical — strictly metadata & original summary only. Confirm exact issue month (Dec 1938 vs. Jan 1939), headline, author, and page numbers directly."
+    },
+    {
+      "id": "mag-nytmag-1958-02-23-fischer-mozart",
+      "category": "magazine",
+      "publication": "The New York Times Magazine",
+      "headline": "Fourteen-Year-Old 'Mozart of Chess'",
+      "author": "Harold C. Schonberg",
+      "date": "1958-02-23",
+      "source_url": null,
+      "archive_reference": "The New York Times Magazine, February 23, 1958 [page number & canonical archive URL pending direct fetch]",
+      "related_subjects": [
+        {
+          "slug": "bobby-fischer",
+          "name": "Bobby Fischer"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Following 14-year-old Bobby Fischer's breakthrough victory in the 1957–1958 U.S. Chess Championship (concluding January 1958), Harold C. Schonberg profiled the young Brooklyn prodigy in The New York Times Magazine.",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Post-1930 copyrighted magazine feature — confirm exact headline punctuation, page, and canonical URL; companion lead: NYT 1958-02-15 ('Fischer Beats 24 In Chess')."
+    },
+    {
+      "id": "mag-time-1972-07-31-battle-of-the-brains",
+      "category": "magazine",
+      "publication": "TIME",
+      "headline": "The Battle of the Brains",
+      "author": "Ray Kennedy",
+      "date": "1972-07-31",
+      "source_url": null,
+      "archive_reference": "TIME Magazine cover story, July 31, 1972 (side-by-side Spassky/Fischer cover; exact canonical time.com URL pending direct fetch)",
+      "related_subjects": [
+        {
+          "slug": "boris-spassky",
+          "name": "Boris Spassky"
+        },
+        {
+          "slug": "bobby-fischer",
+          "name": "Bobby Fischer"
+        },
+        {
+          "slug": "world-chess-championship-1972",
+          "name": "World Chess Championship 1972"
+        }
+      ],
+      "rights_status": "metadata_and_summary_only",
+      "original_summary": "TIME's July 31, 1972 cover story captured global Cold War fascination with the Reykjavík World Chess Championship match between Boris Spassky and Bobby Fischer, chronicling the opening walkout disputes and diplomatic attention surrounding the contest.",
+      "public_domain_excerpt": null,
+      "access_date": "2026-12-28",
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Strictly no reproduction of TIME cover artwork, portraits, or article text. Confirm exact canonical URL and reporter credits directly."
+    },
+    {
+      "id": "mag-chessbase-2010-12-24-hou-yifan-youngest",
+      "category": "magazine",
+      "publication": "ChessBase",
+      "headline": "[exact headline pending direct fetch]",
+      "author": null,
+      "date": "2010-12-24",
+      "source_url": null,
+      "archive_reference": "ChessBase news report, December 2010, on the Women's World Chess Championship final in Antakya (Hatay), Turkey [exact headline, author & canonical en.chessbase.com URL pending direct fetch]",
+      "related_subjects": [
+        {
+          "slug": "hou-yifan",
+          "name": "Hou Yifan"
+        },
+        {
+          "slug": "maia-chiburdanidze",
+          "name": "Maia Chiburdanidze"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "ChessBase reported Hou Yifan's December 24, 2010 tiebreak victory over Ruan Lufei in Antakya (Hatay), Turkey, where at age 16 she broke Maia Chiburdanidze's 32-year-old record to become the youngest Women's World Chess Champion in history.",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Confirm exact ChessBase publication date (Dec 24 vs. Dec 25, 2010), headline, author, and URL; note age calc discrepancy (27 vs. 28 days) flagged in #16."
+    },
+    {
+      "id": "mag-chesscom-2024-12-31-koneru-humpy-rapid",
+      "category": "magazine",
+      "publication": "Chess.com",
+      "headline": "Murzin Wins Rapid World Championship, Humpy Earns 2nd Title In Women's",
+      "author": "Anthony Levin",
+      "date": "2024-12-31",
+      "source_url": null,
+      "archive_reference": "Chess.com News, December 28–31, 2024 [exact canonical chess.com/news/view/... URL & publish vs. update date pending direct fetch]",
+      "related_subjects": [
+        {
+          "slug": "koneru-humpy",
+          "name": "Koneru Humpy"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Covering the 2024 FIDE World Rapid Championships in New York, Chess.com reported Koneru Humpy capturing her second Women's World Rapid title (joining her 2019 Moscow victory) ahead of the final-round contenders.",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Verify exact published vs. updated date (Dec 28–31, 2024), headline, author, and URL directly; strictly no photos, PGN commentary, or prose copied."
+    },
+    {
+      "id": "mag-chessbase-2026-12-11-sindarov-gukesh",
+      "category": "magazine",
+      "publication": "ChessBase",
+      "headline": "[exact headline pending direct fetch]",
+      "author": null,
+      "date": "2026-12-11",
+      "source_url": null,
+      "archive_reference": "ChessBase news report covering conclusion of the 2026 FIDE World Chess Championship match in Geneva/Cologny, Switzerland (ended Dec 10, 2026) [exact headline, author & canonical en.chessbase.com URL pending direct fetch]",
+      "related_subjects": [
+        {
+          "slug": "dommaraju-gukesh",
+          "name": "Dommaraju Gukesh"
+        }
+      ],
+      "rights_status": "copyrighted_citation_and_summary_only",
+      "original_summary": "Reporting the conclusion of the 2026 World Chess Championship match near Geneva, Switzerland, ChessBase covered Uzbek challenger Javokhir Sindarov defeating defending champion Dommaraju Gukesh 7½–5½ after 13 games (Game 13 drawn December 10, 2026) to become the 19th undisputed World Chess Champion.",
+      "public_domain_excerpt": null,
+      "access_date": null,
+      "verification_notes": "search_web summary, direct-fetch pending, 2026-12-27. Note date nuance: match concluded Dec 10, 2026 while ChessBase index date shows Dec 11, 2026; javokhir-sindarov slug not yet in baseline catalog.json (do not auto-link). Exclude sponsor branding/logos ('Salesforce'), broadcast stills, and annotations. Companion headline lead: Chess.com 'Javokhir Sindarov Beats Gukesh to Become Chess World Champion'. Baseline CIT-DG-01 (BBC News, 2024-12-12) covers Gukesh's 2024 win."
+    },
+    {
+      "id": "press-b2-mag-chessmonthly-1858-morphy",
+      "kind": "magazine",
+      "publication": "The Chess Monthly",
+      "date": "1858",
+      "headline_or_title": "[exact headline pending direct fetch — European Tour reports, Vol. II]",
+      "linked_entities": [
+        "paul-morphy",
+        "adolf-anderssen",
+        "early-chess-periodicals-and-clippings"
+      ],
+      "summary": "Co-edited by Daniel Willard Fiske and Paul Morphy in New York, The Chess Monthly tracked Morphy's 1858 European campaign in contemporary dispatches and game notes. Volume and exact issue numbers covering the Anderssen match should be confirmed against scanned copies.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "magazine",
+      "rights_status": "public_domain_us_candidate",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "paul-morphy",
+          "name": "Paul Morphy"
+        },
+        {
+          "slug": "adolf-anderssen",
+          "name": "Adolf Anderssen"
+        },
+        {
+          "slug": "early-chess-periodicals-and-clippings",
+          "name": "Early Chess Periodicals and Clippings"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — European Tour reports, Vol. II]",
+      "original_summary": "Co-edited by Daniel Willard Fiske and Paul Morphy in New York, The Chess Monthly tracked Morphy's 1858 European campaign in contemporary dispatches and game notes. Volume and exact issue numbers covering the Anderssen match should be confirmed against scanned copies."
+    },
+    {
+      "id": "press-b2-mag-bcm-1895-hastings",
+      "kind": "magazine",
+      "publication": "British Chess Magazine",
+      "date": "1895-09",
+      "headline_or_title": "[exact headline pending direct fetch — The Hastings Congress report]",
+      "linked_entities": [
+        "hastings-1895-international-chess-congress",
+        "harry-nelson-pillsbury",
+        "mikhail-chigorin",
+        "siegbert-tarrasch",
+        "early-chess-periodicals-and-clippings"
+      ],
+      "summary": "British Chess Magazine published detailed contemporaneous reporting on the 1895 Hastings Congress, including round summaries, pairings, and player commentary. Exact issue page range and article title remain pending direct inspection.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "magazine",
+      "rights_status": "public_domain_us_candidate",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "hastings-1895-international-chess-congress",
+          "name": "Hastings 1895 International Chess Congress"
+        },
+        {
+          "slug": "harry-nelson-pillsbury",
+          "name": "Harry Nelson Pillsbury"
+        },
+        {
+          "slug": "mikhail-chigorin",
+          "name": "Mikhail Chigorin"
+        },
+        {
+          "slug": "siegbert-tarrasch",
+          "name": "Siegbert Tarrasch"
+        },
+        {
+          "slug": "early-chess-periodicals-and-clippings",
+          "name": "Early Chess Periodicals and Clippings"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — The Hastings Congress report]",
+      "original_summary": "British Chess Magazine published detailed contemporaneous reporting on the 1895 Hastings Congress, including round summaries, pairings, and player commentary. Exact issue page range and article title remain pending direct inspection."
+    },
+    {
+      "id": "press-b2-mag-bcm-1924-fide-founding",
+      "kind": "magazine",
+      "publication": "British Chess Magazine",
+      "date": "1924-08",
+      "headline_or_title": "[exact headline pending direct fetch — Paris Congress and founding of FIDE]",
+      "linked_entities": [
+        "founding-of-fide-1924",
+        "early-chess-periodicals-and-clippings"
+      ],
+      "summary": "Specialist European chess magazines documented the July 20, 1924 founding of the Fédération Internationale des Échecs (FIDE) in Paris alongside the inaugural amateur tournament held during the Summer Olympics. Exact August or September 1924 BCM issue details await direct check.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "magazine",
+      "rights_status": "public_domain_us_candidate",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "founding-of-fide-1924",
+          "name": "Founding of FIDE (1924)"
+        },
+        {
+          "slug": "early-chess-periodicals-and-clippings",
+          "name": "Early Chess Periodicals and Clippings"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — Paris Congress and founding of FIDE]",
+      "original_summary": "Specialist European chess magazines documented the July 20, 1924 founding of the Fédération Internationale des Échecs (FIDE) in Paris alongside the inaugural amateur tournament held during the Summer Olympics. Exact August or September 1924 BCM issue details await direct check."
+    },
+    {
+      "id": "press-b2-mag-dsz-1924-fide-paris",
+      "kind": "magazine",
+      "publication": "Deutsche Schachzeitung",
+      "date": "1924-08",
+      "headline_or_title": "[exact headline pending direct fetch — Paris 1924 and Weltschachbund report]",
+      "linked_entities": [
+        "founding-of-fide-1924",
+        "early-chess-periodicals-and-clippings"
+      ],
+      "summary": "As the longest-running German-language chess periodical, Deutsche Schachzeitung provides an essential continental perspective on early discussions surrounding the new international federation and its founding signatories. Exact issue number and title require direct verification.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "magazine",
+      "rights_status": "public_domain_us_candidate",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "founding-of-fide-1924",
+          "name": "Founding of FIDE (1924)"
+        },
+        {
+          "slug": "early-chess-periodicals-and-clippings",
+          "name": "Early Chess Periodicals and Clippings"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — Paris 1924 and Weltschachbund report]",
+      "original_summary": "As the longest-running German-language chess periodical, Deutsche Schachzeitung provides an essential continental perspective on early discussions surrounding the new international federation and its founding signatories. Exact issue number and title require direct verification."
+    },
+    {
+      "id": "press-b2-mag-bcm-1946-groningen",
+      "kind": "magazine",
+      "publication": "British Chess Magazine",
+      "date": "1946-10",
+      "headline_or_title": "[exact headline pending direct fetch — Groningen 1946 International Tournament report]",
+      "linked_entities": [
+        "groningen-1946-international-chess-tournament",
+        "mikhail-botvinnik",
+        "max-euwe",
+        "vasily-smyslov",
+        "miguel-najdorf"
+      ],
+      "summary": "Groningen 1946 marked the first major post-World War II international super-tournament, won narrowly by Mikhail Botvinnik ahead of Max Euwe. British Chess Magazine's contemporary report provides crucial context for the transition to FIDE's post-war championship cycle.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "magazine",
+      "rights_status": "metadata_and_summary_only",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "groningen-1946-international-chess-tournament",
+          "name": "Groningen 1946 International Chess Tournament"
+        },
+        {
+          "slug": "mikhail-botvinnik",
+          "name": "Mikhail Botvinnik"
+        },
+        {
+          "slug": "max-euwe",
+          "name": "Max Euwe"
+        },
+        {
+          "slug": "vasily-smyslov",
+          "name": "Vasily Smyslov"
+        },
+        {
+          "slug": "miguel-najdorf",
+          "name": "Miguel Najdorf"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — Groningen 1946 International Tournament report]",
+      "original_summary": "Groningen 1946 marked the first major post-World War II international super-tournament, won narrowly by Mikhail Botvinnik ahead of Max Euwe. British Chess Magazine's contemporary report provides crucial context for the transition to FIDE's post-war championship cycle."
+    },
+    {
+      "id": "press-b2-mag-64-1978-gaprindashvili",
+      "kind": "magazine",
+      "publication": "64",
+      "date": "1978",
+      "headline_or_title": "[exact headline pending direct fetch — Nona Gaprindashvili awarded open GM title and 1978 title match]",
+      "linked_entities": [
+        "nona-gaprindashvili",
+        "maia-chiburdanidze"
+      ],
+      "summary": "The Soviet weekly chess publication 64 covered both Nona Gaprindashvili's historic 1978 open Grandmaster title and her Women's World Championship match against Maia Chiburdanidze. Exact issue number, Russian title, and publication date await direct archival verification.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "magazine",
+      "rights_status": "metadata_and_summary_only",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "nona-gaprindashvili",
+          "name": "Nona Gaprindashvili"
+        },
+        {
+          "slug": "maia-chiburdanidze",
+          "name": "Maia Chiburdanidze"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — Nona Gaprindashvili awarded open GM title and 1978 title match]",
+      "original_summary": "The Soviet weekly chess publication 64 covered both Nona Gaprindashvili's historic 1978 open Grandmaster title and her Women's World Championship match against Maia Chiburdanidze. Exact issue number, Russian title, and publication date await direct archival verification."
+    },
+    {
+      "id": "press-b2-mag-chesslife-1992-judit-polgar",
+      "kind": "magazine",
+      "publication": "Chess Life",
+      "date": "1992",
+      "headline_or_title": "[exact headline pending direct fetch — Judit Polgár breaks Bobby Fischer's youngest GM record]",
+      "linked_entities": [
+        "judit-polgar",
+        "bobby-fischer",
+        "budapest"
+      ],
+      "summary": "USCF's flagship magazine Chess Life covered Judit Polgár's December 1991 grandmaster breakthrough at 15 years and 4 months, surpassing Bobby Fischer's 1958 mark. Exact 1992 issue month, author, and headline await direct verification.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "magazine",
+      "rights_status": "metadata_and_summary_only",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "judit-polgar",
+          "name": "Judit Polgár"
+        },
+        {
+          "slug": "bobby-fischer",
+          "name": "Bobby Fischer"
+        },
+        {
+          "slug": "budapest",
+          "name": "Budapest"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — Judit Polgár breaks Bobby Fischer's youngest GM record]",
+      "original_summary": "USCF's flagship magazine Chess Life covered Judit Polgár's December 1991 grandmaster breakthrough at 15 years and 4 months, surpassing Bobby Fischer's 1958 mark. Exact 1992 issue month, author, and headline await direct verification."
+    },
+    {
+      "id": "press-b2-mag-nic-2011-hou-yifan",
+      "kind": "magazine",
+      "publication": "New In Chess",
+      "date": "2011",
+      "headline_or_title": "[exact headline pending direct fetch — Hou Yifan's early Women's World Championship reign]",
+      "linked_entities": [
+        "hou-yifan",
+        "koneru-humpy"
+      ],
+      "summary": "Complementing the existing December 2010 ChessBase stub on Hou Yifan's first title, New In Chess featured her rapid rise and subsequent championship match defense against Koneru Humpy in Tirana (2011). Exact issue number and title require direct verification.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "magazine",
+      "rights_status": "metadata_and_summary_only",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "hou-yifan",
+          "name": "Hou Yifan"
+        },
+        {
+          "slug": "koneru-humpy",
+          "name": "Koneru Humpy"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — Hou Yifan's early Women's World Championship reign]",
+      "original_summary": "Complementing the existing December 2010 ChessBase stub on Hou Yifan's first title, New In Chess featured her rapid rise and subsequent championship match defense against Koneru Humpy in Tirana (2011). Exact issue number and title require direct verification."
+    },
+    {
+      "id": "press-b2-mag-time-1997-deep-blue",
+      "kind": "magazine",
+      "publication": "TIME",
+      "date": "1997-05-18",
+      "headline_or_title": "[exact headline pending direct fetch — Post-match feature on Kasparov and Deep Blue]",
+      "linked_entities": [
+        "deep-blue-vs-kasparov-1997",
+        "garry-kasparov"
+      ],
+      "summary": "Following the May 1997 match in New York, TIME examined the cultural and technological implications of a computer defeating a reigning World Chess Champion in a classical match. Exact May 1997 issue date, cover status, and headline require direct verification.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "magazine",
+      "rights_status": "metadata_and_summary_only",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": "2026-12-28",
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "deep-blue-vs-kasparov-1997",
+          "name": "Deep Blue vs. Garry Kasparov (1997)"
+        },
+        {
+          "slug": "garry-kasparov",
+          "name": "Garry Kasparov"
+        }
+      ],
+      "headline": "How Hard Is Chess?",
+      "original_summary": "Following the May 1997 match in New York, TIME examined the cultural and technological implications of a computer defeating a reigning World Chess Champion in a classical match. Exact May 1997 issue date, cover status, and headline require direct verification.",
+      "author": "David Gelernter"
+    },
+    {
+      "id": "press-b2-mag-mittr-2017-alphazero",
+      "kind": "magazine",
+      "publication": "MIT Technology Review",
+      "date": "2017-12",
+      "headline_or_title": "[exact headline pending direct fetch — Technical coverage of AlphaZero self-play chess]",
+      "linked_entities": [
+        "alphazero-and-modern-chess-engines-2017"
+      ],
+      "summary": "Technology press analysis framed the December 2017 AlphaZero preprint within broader shifts in machine learning while prompting discussion of hardware and time-control comparisons against traditional CPU engines. Exact December 2017 article title and author await direct check.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "magazine",
+      "rights_status": "metadata_and_summary_only",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "alphazero-and-modern-chess-engines-2017",
+          "name": "AlphaZero and Modern Chess Engines (2017)"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — Technical coverage of AlphaZero self-play chess]",
+      "original_summary": "Technology press analysis framed the December 2017 AlphaZero preprint within broader shifts in machine learning while prompting discussion of hardware and time-control comparisons against traditional CPU engines. Exact December 2017 article title and author await direct check."
+    },
+    {
+      "id": "press-b2-mag-chesscom-2026-sindarov-gukesh",
+      "kind": "magazine",
+      "publication": "Chess.com",
+      "date": "2026-12",
+      "headline_or_title": "[exact headline pending direct fetch — Sindarov–Gukesh December 2026 coverage]",
+      "linked_entities": [
+        "dommaraju-gukesh"
+      ],
+      "summary": "Distinct from the existing December 11, 2026 ChessBase placeholder, this record tracks independent digital chess-press reporting on the December 2026 Sindarov–Gukesh encounter. Exact date, headline, and competition details must be verified directly before integration.",
+      "url": null,
+      "accessed_date": null,
+      "review_status": "pending_direct_verification",
+      "category": "magazine",
+      "rights_status": "metadata_and_summary_only",
+      "public_domain_excerpt": null,
+      "source_url": null,
+      "access_date": null,
+      "verification_notes": "HOLD — pending_direct_verification; direct-fetch pending.",
+      "related_subjects": [
+        {
+          "slug": "dommaraju-gukesh",
+          "name": "Dommaraju Gukesh"
+        }
+      ],
+      "headline": "[exact headline pending direct fetch — Sindarov–Gukesh December 2026 coverage]",
+      "original_summary": "Distinct from the existing December 11, 2026 ChessBase placeholder, this record tracks independent digital chess-press reporting on the December 2026 Sindarov–Gukesh encounter. Exact date, headline, and competition details must be verified directly before integration."
+    }
+  ]
+}

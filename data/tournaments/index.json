@@ -1,0 +1,113 @@
+{
+  "label": "Chessopedia Stage 2 bundled tournament collections",
+  "collections": [
+    {
+      "id": "col.bundled.london-1851",
+      "slug": "london-1851",
+      "title": "London 1851 International Chess Tournament",
+      "tournament_id": "catalog.london-1851-international-chess-tournament",
+      "catalog_slug": "london-1851-international-chess-tournament",
+      "article_slug": null,
+      "game_count": 251
+    },
+    {
+      "id": "col.bundled.hastings-1895",
+      "slug": "hastings-1895",
+      "title": "Hastings 1895 International Chess Congress",
+      "tournament_id": "catalog.hastings-1895-international-chess-congress",
+      "catalog_slug": "hastings-1895-international-chess-congress",
+      "article_slug": null,
+      "game_count": 231
+    },
+    {
+      "id": "col.bundled.st-petersburg-1914",
+      "slug": "st-petersburg-1914",
+      "title": "St. Petersburg 1914 International Chess Tournament",
+      "tournament_id": "catalog.st-petersburg-1914-international-chess-tournament",
+      "catalog_slug": "st-petersburg-1914-international-chess-tournament",
+      "article_slug": null,
+      "game_count": 140
+    },
+    {
+      "id": "col.bundled.new-york-1924",
+      "slug": "new-york-1924",
+      "title": "New York 1924 International Chess Tournament",
+      "tournament_id": "event.new-york-1924",
+      "catalog_slug": "new-york-1924-international-chess-tournament",
+      "article_slug": "new-york-1924",
+      "game_count": 110
+    },
+    {
+      "id": "col.bundled.bled-1931",
+      "slug": "bled-1931",
+      "title": "Bled 1931 International Chess Tournament",
+      "tournament_id": "catalog.bled-1931-international-chess-tournament",
+      "catalog_slug": "bled-1931-international-chess-tournament",
+      "article_slug": null,
+      "game_count": 182
+    },
+    {
+      "id": "col.bundled.nottingham-1936",
+      "slug": "nottingham-1936",
+      "title": "Nottingham 1936 International Chess Tournament",
+      "tournament_id": "catalog.nottingham-1936-international-chess-tournament",
+      "catalog_slug": "nottingham-1936-international-chess-tournament",
+      "article_slug": null,
+      "game_count": 105
+    },
+    {
+      "id": "col.bundled.avro-1938",
+      "slug": "avro-1938",
+      "title": "AVRO 1938 Chess Tournament",
+      "tournament_id": "catalog.avro-1938-chess-tournament",
+      "catalog_slug": "avro-1938-chess-tournament",
+      "article_slug": null,
+      "game_count": 56
+    },
+    {
+      "id": "col.bundled.world-championship-1948",
+      "slug": "world-championship-1948",
+      "title": "World Chess Championship 1948",
+      "tournament_id": "catalog.world-chess-championship-1948",
+      "catalog_slug": "world-chess-championship-1948",
+      "article_slug": null,
+      "game_count": 50
+    },
+    {
+      "id": "col.bundled.zurich-1953",
+      "slug": "zurich-1953",
+      "title": "Zurich 1953 Candidates Tournament",
+      "tournament_id": "catalog.zurich-1953-candidates-tournament",
+      "catalog_slug": "zurich-1953-candidates-tournament",
+      "article_slug": null,
+      "game_count": 210
+    },
+    {
+      "id": "col.bundled.santa-monica-1966",
+      "slug": "santa-monica-1966",
+      "title": "Second Piatigorsky Cup (Santa Monica 1966)",
+      "tournament_id": "catalog.second-piatigorsky-cup",
+      "catalog_slug": "second-piatigorsky-cup",
+      "article_slug": null,
+      "game_count": 90
+    },
+    {
+      "id": "col.bundled.palma-1970",
+      "slug": "palma-1970",
+      "title": "Palma de Mallorca 1970 Interzonal Tournament",
+      "tournament_id": "catalog.palma-de-mallorca-1970-interzonal-tournament",
+      "catalog_slug": "palma-de-mallorca-1970-interzonal-tournament",
+      "article_slug": null,
+      "game_count": 276
+    },
+    {
+      "id": "col.bundled.linares-1994",
+      "slug": "linares-1994",
+      "title": "Linares 1994",
+      "tournament_id": "catalog.linares-1994",
+      "catalog_slug": "linares-1994",
+      "article_slug": null,
+      "game_count": 91
+    }
+  ]
+}

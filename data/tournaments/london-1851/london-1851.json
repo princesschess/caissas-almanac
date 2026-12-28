@@ -1,0 +1,49 @@
+{
+  "id": "col.bundled.london-1851",
+  "import_id": "pgn-london1851-pgnmentor",
+  "import_track": "bundled_vetted_archive",
+  "collection_kind": "tournament",
+  "filename": "London1851.pgn",
+  "title": "London 1851 International Chess Tournament",
+  "tournament_id": "catalog.london-1851-international-chess-tournament",
+  "catalog_id": "catalog.london-1851-international-chess-tournament",
+  "catalog_slug": "london-1851-international-chess-tournament",
+  "article_slug": null,
+  "source_name": "PGN Mentor",
+  "source_url": "https://www.pgnmentor.com/events/London1851.pgn",
+  "source_archive": "events/London1851.pgn",
+  "access_verified_date": "2026-12-26",
+  "retrieved": "2026-12-26",
+  "source_license_or_terms": "No explicit license stated; files page says 'available for download, completely free' (checked 2026-12-26); footer 'Copyright © 2025 64 Squares.'",
+  "source_sha256": "fbf8969a11b4e447351fc33c3ed0a4ca57ad5181ee110e53eff99266ecb8f15e",
+  "source_bytes": 160542,
+  "cleaned_archive_sha256": "9045d91ce6fccb3f7108f8ce2d2682ec0585437e660b98c4d5e04a8e7e77bc49",
+  "cleaning_policy_applied": "clean_room_v1",
+  "game_count": 251,
+  "main_event_labels": [
+    "London"
+  ],
+  "main_event_games": 85,
+  "rights_note": "Moves and factual headers only; annotations removed.",
+  "rights_status": "facts_only",
+  "annotations_cleared": 0,
+  "bundle_tier": "safe_to_bundle_offline",
+  "attribution_credit_line": "Game scores: London 1851 International Chess Tournament tournament file, PGN Mentor (pgnmentor.com), accessed December 26, 2026. Moves and factual headers only.",
+  "provenance": "PGN Mentor (pgnmentor.com); source archive events/London1851.pgn; retrieved 2026-12-26. Raw PGN preserved verbatim.",
+  "notes": [
+    "Main event games carry Event label London (85). Other labels are side events and stay available through the Section filter.",
+    "In the London section the Round tag is the game number within a match, not the knockout stage.",
+    "End day 15 July 1851 rests on Chessmetrics alone: UNVERIFIED / INCOMPLETE."
+  ],
+  "stripped_elements_summary": {
+    "stripped_comment_count": 0,
+    "stripped_variation_count": 0,
+    "stripped_nag_count": 0,
+    "stripped_glyph_count": 0,
+    "stripped_tag_count": 0,
+    "replayable": 251,
+    "unreplayable": 0
+  },
+  "encoding": "utf-8",
+  "line_endings": "crlf"
+}

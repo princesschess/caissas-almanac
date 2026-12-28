@@ -1,0 +1,50 @@
+{
+  "id": "col.bundled.st-petersburg-1914",
+  "import_id": "pgn-stpetersburg1914-pgnmentor",
+  "import_track": "bundled_vetted_archive",
+  "collection_kind": "tournament",
+  "filename": "StPetersburg1914.pgn",
+  "title": "St. Petersburg 1914 International Chess Tournament",
+  "tournament_id": "catalog.st-petersburg-1914-international-chess-tournament",
+  "catalog_id": "catalog.st-petersburg-1914-international-chess-tournament",
+  "catalog_slug": "st-petersburg-1914-international-chess-tournament",
+  "article_slug": null,
+  "source_name": "PGN Mentor",
+  "source_url": "https://www.pgnmentor.com/events/StPetersburg1914.pgn",
+  "source_archive": "events/StPetersburg1914.pgn",
+  "access_verified_date": "2026-12-26",
+  "retrieved": "2026-12-26",
+  "source_license_or_terms": "No explicit license stated; files page says 'available for download, completely free' (checked 2026-12-26); footer 'Copyright © 2025 64 Squares.'",
+  "source_sha256": "29d53a3030d8a37eabdad3a30672e86d215245cada5cdf76022f876551285c88",
+  "source_bytes": 98063,
+  "cleaned_archive_sha256": "e2191fdc67ca501cf56ef76084aa936dfc9885e50c6508cc0c8b98e9f7231904",
+  "cleaning_policy_applied": "clean_room_v1",
+  "game_count": 140,
+  "main_event_labels": [
+    "St Petersburg prel",
+    "St Petersburg f"
+  ],
+  "main_event_games": 75,
+  "rights_note": "Moves and factual headers only; annotations removed.",
+  "rights_status": "facts_only",
+  "annotations_cleared": 0,
+  "bundle_tier": "safe_to_bundle_offline",
+  "attribution_credit_line": "Game scores: St. Petersburg 1914 International Chess Tournament tournament file, PGN Mentor (pgnmentor.com), accessed December 26, 2026. Moves and factual headers only.",
+  "provenance": "PGN Mentor (pgnmentor.com); source archive events/StPetersburg1914.pgn; retrieved 2026-12-26. Raw PGN preserved verbatim.",
+  "notes": [
+    "Main tournament: St Petersburg prel (55) + St Petersburg f (20).",
+    "St Petersburg (64) and St Petersburg+ (1) are kept as separate sections. Their identity as a concurrent side event is UNVERIFIED / INCOMPLETE.",
+    "Exact playing hall: UNVERIFIED / INCOMPLETE."
+  ],
+  "stripped_elements_summary": {
+    "stripped_comment_count": 0,
+    "stripped_variation_count": 0,
+    "stripped_nag_count": 0,
+    "stripped_glyph_count": 0,
+    "stripped_tag_count": 0,
+    "replayable": 140,
+    "unreplayable": 0
+  },
+  "encoding": "utf-8",
+  "line_endings": "crlf"
+}

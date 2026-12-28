@@ -1,0 +1,245 @@
+{
+  "schema_version": "1.0",
+  "generated_date": "2026-12-25",
+  "count": 10,
+  "notes": [
+    {
+      "id": "mw-1924-coolidge",
+      "title": "Calvin Coolidge Serves as U.S. President",
+      "category": "politics",
+      "date": {
+        "start_iso": "1924",
+        "end_iso": "1924",
+        "precision": "year",
+        "display_label": "1924 (in office August 1923–March 1929)"
+      },
+      "location": "Washington, D.C., United States",
+      "historical_place_name": "United States of America",
+      "relationship_basis": "during the event",
+      "related_entities": [
+        "new-york-1924",
+        "hotel-alamac"
+      ],
+      "citations": [
+        "WH-02"
+      ],
+      "source_url": "https://coolidgefoundation.org/presidency/a-biographical-sketch-of-calvin-coolidge/",
+      "reviewed_date": "2026-12-25",
+      "summary": "During the March–April 1924 New York International Chess Tournament, Calvin Coolidge was serving as the 30th President of the United States, having succeeded Warren G. Harding in August 1923 before winning election in his own right in November 1924."
+    },
+    {
+      "id": "mw-1924-macdonald",
+      "title": "Britain's First Labour Government Takes Office",
+      "category": "politics",
+      "date": {
+        "start_iso": "1924-01-22",
+        "end_iso": "1924-01-22",
+        "precision": "day",
+        "display_label": "January 22, 1924"
+      },
+      "location": "London, United Kingdom",
+      "historical_place_name": "United Kingdom of Great Britain and Ireland",
+      "relationship_basis": "same year",
+      "related_entities": [
+        "new-york-1924"
+      ],
+      "citations": [
+        "WH-03"
+      ],
+      "source_url": "https://history.blog.gov.uk/2014/01/22/whats-the-context-britains-first-labour-government-takes-office-22-january-1924/",
+      "reviewed_date": "2026-12-25",
+      "summary": "Two months before play began at the Hotel Alamac, Ramsay MacDonald took office on January 22, 1924 as Britain's first Labour Prime Minister following the inconclusive December 6, 1923 general election."
+    },
+    {
+      "id": "mw-1924-chamonix",
+      "title": "First Olympic Winter Games Held in Chamonix",
+      "category": "sports",
+      "date": {
+        "start_iso": "1924-01-24",
+        "end_iso": "1924-02-05",
+        "precision": "day",
+        "display_label": "January 24/25 – February 5, 1924"
+      },
+      "location": "Chamonix, France",
+      "historical_place_name": "Chamonix, French Third Republic",
+      "relationship_basis": "same year",
+      "related_entities": [
+        "new-york-1924"
+      ],
+      "citations": [
+        "WH-13",
+        "WH-04"
+      ],
+      "source_url": "https://www.olympedia.org/editions/29",
+      "reviewed_date": "2026-12-25",
+      "summary": "Weeks before the New York chess masters convened, Chamonix hosted the first Olympic Winter Games, bringing together 312 athletes from 19 countries across 17 medal events (Olympedia records the opening ceremony on January 24 and closing on February 5; IOC materials cite January 25–February 5, 1924)."
+    },
+    {
+      "id": "mw-1924-rhapsody",
+      "title": "Premiere of George Gershwin's “Rhapsody in Blue” in New York",
+      "category": "culture",
+      "date": {
+        "start_iso": "1924-02-12",
+        "end_iso": "1924-02-12",
+        "precision": "day",
+        "display_label": "February 12, 1924"
+      },
+      "location": "Aeolian Hall, West 43rd Street, Manhattan, New York",
+      "historical_place_name": "New York City, New York, United States",
+      "relationship_basis": "same place",
+      "related_entities": [
+        "new-york-1924",
+        "hotel-alamac"
+      ],
+      "citations": [
+        "WH-14"
+      ],
+      "source_url": "https://blogs.loc.gov/music/2024/02/rhapsody-in-blue-at-100/",
+      "reviewed_date": "2026-12-25",
+      "summary": "Just over a month before the New York 1924 tournament opened uptown at the Hotel Alamac, George Gershwin's “Rhapsody in Blue” premiered in Manhattan on February 12, 1924 at Aeolian Hall in a concert by Paul Whiteman and his Palais Royal Orchestra."
+    },
+    {
+      "id": "mw-1924-hubble",
+      "title": "Edwin Hubble's Andromeda Findings Expand the Known Universe",
+      "category": "science_technology",
+      "date": {
+        "start_iso": "1924-12-30",
+        "end_iso": "1924-12-30",
+        "precision": "day",
+        "display_label": "December 30, 1924"
+      },
+      "location": "United States",
+      "historical_place_name": "United States of America",
+      "relationship_basis": "same year",
+      "related_entities": [
+        "new-york-1924"
+      ],
+      "citations": [
+        "WH-15"
+      ],
+      "source_url": "https://www.britannica.com/today-in-history/December-30-1924-Edwin-Hubbles-Research-Expands-the-Universe",
+      "reviewed_date": "2026-12-25",
+      "summary": "At the close of 1924, astronomer Edwin Hubble's findings demonstrated that spiral nebulae such as Andromeda (M31) were independent galaxies far beyond the Milky Way, transforming modern cosmology."
+    },
+    {
+      "id": "mw-1991-www",
+      "title": "The World Wide Web Is Announced Publicly Beyond CERN",
+      "category": "science_technology",
+      "date": {
+        "start_iso": "1991-08",
+        "end_iso": "1991-12",
+        "precision": "month",
+        "display_label": "August–December 1991"
+      },
+      "location": "Geneva, Switzerland / United States",
+      "historical_place_name": "CERN (Geneva) and early Internet nodes",
+      "relationship_basis": "same year",
+      "related_entities": [
+        "judit-polgar",
+        "susan-polgar"
+      ],
+      "citations": [
+        "WH-07"
+      ],
+      "source_url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
+      "reviewed_date": "2026-12-25",
+      "summary": "In the same year Susan and Judit Polgár both achieved the Grandmaster title, Tim Berners-Lee's World Wide Web software—originally conceived at CERN in 1989—was announced to external Internet newsgroups in August 1991, followed by the first U.S. web server in December 1991."
+    },
+    {
+      "id": "mw-1991-ussr",
+      "title": "Dissolution of the Soviet Union",
+      "category": "politics",
+      "date": {
+        "start_iso": "1991-12",
+        "end_iso": "1991-12",
+        "precision": "month",
+        "display_label": "December 1991"
+      },
+      "location": "Moscow / Soviet republics",
+      "historical_place_name": "Union of Soviet Socialist Republics (dissolved December 1991)",
+      "relationship_basis": "same year",
+      "related_entities": [
+        "judit-polgar",
+        "susan-polgar"
+      ],
+      "citations": [
+        "WH-08"
+      ],
+      "source_url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union",
+      "reviewed_date": "2026-12-25",
+      "summary": "In December 1991—the same month 15-year-old Judit Polgár earned the Grandmaster title—the Soviet Union formally dissolved into independent republics, reshaping European geopolitics and international chess federations."
+    },
+    {
+      "id": "mw-2002-euro",
+      "title": "Euro Banknotes and Coins Enter Circulation in Twelve Countries",
+      "category": "politics",
+      "date": {
+        "start_iso": "2002-01-01",
+        "end_iso": "2002-01-01",
+        "precision": "day",
+        "display_label": "January 1, 2002"
+      },
+      "location": "Euro area (12 European Union member states)",
+      "historical_place_name": "Euro area (12 EU states; Hungary retained the forint)",
+      "relationship_basis": "same year",
+      "related_entities": [
+        "judit-polgar",
+        "polgar-kasparov-moscow2002"
+      ],
+      "citations": [
+        "WH-09"
+      ],
+      "source_url": "https://www.ecb.europa.eu/euro/changeover/2002/html/index.en.html",
+      "reviewed_date": "2026-12-25",
+      "summary": "On January 1, 2002—the year Judit Polgár defeated Garry Kasparov in Moscow—euro banknotes and coins entered circulation across 12 European countries with a combined population of 308 million. Hungary did not adopt the euro and continued using the forint."
+    },
+    {
+      "id": "mw-2002-olympics",
+      "title": "XIX Olympic Winter Games Held in Salt Lake City",
+      "category": "sports",
+      "date": {
+        "start_iso": "2002-02-08",
+        "end_iso": "2002-02-24",
+        "precision": "day",
+        "display_label": "February 8–24, 2002"
+      },
+      "location": "Salt Lake City, Utah, United States",
+      "historical_place_name": "Salt Lake City, Utah, United States",
+      "relationship_basis": "same year",
+      "related_entities": [
+        "judit-polgar",
+        "polgar-kasparov-moscow2002"
+      ],
+      "citations": [
+        "WH-16"
+      ],
+      "source_url": "https://www.olympedia.org/editions/47",
+      "reviewed_date": "2026-12-25",
+      "summary": "Earlier in 2002, Salt Lake City hosted the XIX Olympic Winter Games from February 8 to 24, drawing 2,399 athletes from 77 nations across 78 medal events."
+    },
+    {
+      "id": "mw-2002-oscars",
+      "title": "74th Academy Awards Held at the Kodak Theatre",
+      "category": "culture",
+      "date": {
+        "start_iso": "2002-03-24",
+        "end_iso": "2002-03-24",
+        "precision": "day",
+        "display_label": "March 24, 2002"
+      },
+      "location": "Hollywood, Los Angeles, California, United States",
+      "historical_place_name": "Los Angeles, California, United States",
+      "relationship_basis": "same year",
+      "related_entities": [
+        "judit-polgar",
+        "polgar-kasparov-moscow2002"
+      ],
+      "citations": [
+        "WH-10"
+      ],
+      "source_url": "https://www.oscars.org/oscars/ceremonies/2002",
+      "reviewed_date": "2026-12-25",
+      "summary": "On March 24, 2002, the 74th Academy Awards took place at the Kodak Theatre in Hollywood, where Halle Berry won Best Actress (Monster's Ball), Denzel Washington won Best Actor (Training Day), and Sidney Poitier received an Honorary Award."
+    }
+  ]
+}

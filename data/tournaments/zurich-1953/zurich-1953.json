@@ -1,0 +1,48 @@
+{
+  "id": "col.bundled.zurich-1953",
+  "import_id": "pgn-candidates1953-pgnmentor",
+  "import_track": "bundled_vetted_archive",
+  "collection_kind": "tournament",
+  "filename": "Candidates1953.pgn",
+  "title": "Zurich 1953 Candidates Tournament",
+  "tournament_id": "catalog.zurich-1953-candidates-tournament",
+  "catalog_id": "catalog.zurich-1953-candidates-tournament",
+  "catalog_slug": "zurich-1953-candidates-tournament",
+  "article_slug": null,
+  "source_name": "PGN Mentor",
+  "source_url": "https://www.pgnmentor.com/events/Candidates1953.pgn",
+  "source_archive": "events/Candidates1953.pgn",
+  "access_verified_date": "2026-12-26",
+  "retrieved": "2026-12-26",
+  "source_license_or_terms": "No explicit license stated; files page says 'available for download, completely free' (checked 2026-12-26); footer 'Copyright © 2025 64 Squares.'",
+  "source_sha256": "8c1a3c8f4a8add332c384d07faad74cbc9f15b5b13b8f47a41bed61f631d4651",
+  "source_bytes": 135035,
+  "cleaned_archive_sha256": "7e5a37e9794069a93163b818c4ce1d3ef23cb2ab3133ac6c1d696620e0bdba25",
+  "cleaning_policy_applied": "clean_room_v1",
+  "game_count": 210,
+  "main_event_labels": [
+    "Candidats Tournament"
+  ],
+  "main_event_games": null,
+  "rights_note": "Moves and factual headers only; annotations removed.",
+  "rights_status": "facts_only",
+  "annotations_cleared": 0,
+  "bundle_tier": "safe_to_bundle_offline",
+  "attribution_credit_line": "Game scores: Zurich 1953 Candidates Tournament tournament file, PGN Mentor (pgnmentor.com), accessed December 26, 2026. Moves and factual headers only.",
+  "provenance": "PGN Mentor (pgnmentor.com); source archive events/Candidates1953.pgn; retrieved 2026-12-26. Raw PGN preserved verbatim.",
+  "notes": [
+    "Event tag is spelled Candidats Tournament in the source file.",
+    "Overall span 28/29/30 August – 23/24 October 1953: UNVERIFIED / INCOMPLETE because sources differ."
+  ],
+  "stripped_elements_summary": {
+    "stripped_comment_count": 0,
+    "stripped_variation_count": 0,
+    "stripped_nag_count": 0,
+    "stripped_glyph_count": 0,
+    "stripped_tag_count": 0,
+    "replayable": 210,
+    "unreplayable": 0
+  },
+  "encoding": "utf-8",
+  "line_endings": "crlf"
+}

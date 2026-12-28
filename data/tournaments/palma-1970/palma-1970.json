@@ -1,0 +1,48 @@
+{
+  "id": "col.bundled.palma-1970",
+  "import_id": "pgn-interzonal1970-pgnmentor",
+  "import_track": "bundled_vetted_archive",
+  "collection_kind": "tournament",
+  "filename": "Interzonal1970.pgn",
+  "title": "Palma de Mallorca 1970 Interzonal Tournament",
+  "tournament_id": "catalog.palma-de-mallorca-1970-interzonal-tournament",
+  "catalog_id": "catalog.palma-de-mallorca-1970-interzonal-tournament",
+  "catalog_slug": "palma-de-mallorca-1970-interzonal-tournament",
+  "article_slug": null,
+  "source_name": "PGN Mentor",
+  "source_url": "https://www.pgnmentor.com/events/Interzonal1970.pgn",
+  "source_archive": "events/Interzonal1970.pgn",
+  "access_verified_date": "2026-12-26",
+  "retrieved": "2026-12-26",
+  "source_license_or_terms": "No explicit license stated; files page says 'available for download, completely free' (checked 2026-12-26); footer 'Copyright © 2025 64 Squares.'",
+  "source_sha256": "a53063c6a701817dc26c914bcd2ae902986d88c4142189f587a5956a1e802fef",
+  "source_bytes": 186478,
+  "cleaned_archive_sha256": "e6478e7113e7281361ce075c9057404f3999afdd5d8a36f7f48b5722b68ba330",
+  "cleaning_policy_applied": "clean_room_v1",
+  "game_count": 276,
+  "main_event_labels": [
+    "Palma de Mallorca Interzonal"
+  ],
+  "main_event_games": null,
+  "rights_note": "Moves and factual headers only; annotations removed.",
+  "rights_status": "facts_only",
+  "annotations_cleared": 0,
+  "bundle_tier": "safe_to_bundle_offline",
+  "attribution_credit_line": "Game scores: Palma de Mallorca 1970 Interzonal Tournament tournament file, PGN Mentor (pgnmentor.com), accessed December 26, 2026. Moves and factual headers only.",
+  "provenance": "PGN Mentor (pgnmentor.com); source archive events/Interzonal1970.pgn; retrieved 2026-12-26. Raw PGN preserved verbatim.",
+  "notes": [
+    "Round 23 Fischer–Panno is stored as 1.c4 1-0 and is flagged as a possible forfeit, not a played miniature.",
+    "Exact playing hall: UNVERIFIED / INCOMPLETE."
+  ],
+  "stripped_elements_summary": {
+    "stripped_comment_count": 0,
+    "stripped_variation_count": 0,
+    "stripped_nag_count": 0,
+    "stripped_glyph_count": 0,
+    "stripped_tag_count": 0,
+    "replayable": 276,
+    "unreplayable": 0
+  },
+  "encoding": "utf-8",
+  "line_endings": "crlf"
+}

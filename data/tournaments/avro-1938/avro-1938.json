@@ -1,0 +1,47 @@
+{
+  "id": "col.bundled.avro-1938",
+  "import_id": "pgn-avro1938-pgnmentor",
+  "import_track": "bundled_vetted_archive",
+  "collection_kind": "tournament",
+  "filename": "AVRO1938.pgn",
+  "title": "AVRO 1938 Chess Tournament",
+  "tournament_id": "catalog.avro-1938-chess-tournament",
+  "catalog_id": "catalog.avro-1938-chess-tournament",
+  "catalog_slug": "avro-1938-chess-tournament",
+  "article_slug": null,
+  "source_name": "PGN Mentor",
+  "source_url": "https://www.pgnmentor.com/events/AVRO1938.pgn",
+  "source_archive": "events/AVRO1938.pgn",
+  "access_verified_date": "2026-12-26",
+  "retrieved": "2026-12-26",
+  "source_license_or_terms": "No explicit license stated; files page says 'available for download, completely free' (checked 2026-12-26); footer 'Copyright © 2025 64 Squares.'",
+  "source_sha256": "76519633636da8cff9bc03dc15ff580b1dd4cac44bf5147c23c7d8bfd9fd9e31",
+  "source_bytes": 35585,
+  "cleaned_archive_sha256": "492c9148fc6c1dd3fc8d6781a41e411c48617470575c17d775e63ac1bd340b13",
+  "cleaning_policy_applied": "clean_room_v1",
+  "game_count": 56,
+  "main_event_labels": [
+    "AVRO"
+  ],
+  "main_event_games": null,
+  "rights_note": "Moves and factual headers only; annotations removed.",
+  "rights_status": "facts_only",
+  "annotations_cleared": 0,
+  "bundle_tier": "safe_to_bundle_offline",
+  "attribution_credit_line": "Game scores: AVRO 1938 Chess Tournament tournament file, PGN Mentor (pgnmentor.com), accessed December 26, 2026. Moves and factual headers only.",
+  "provenance": "PGN Mentor (pgnmentor.com); source archive events/AVRO1938.pgn; retrieved 2026-12-26. Raw PGN preserved verbatim.",
+  "notes": [
+    "Round is ? for all games. Site is Holland for 54 games and Amsterdam for 2."
+  ],
+  "stripped_elements_summary": {
+    "stripped_comment_count": 0,
+    "stripped_variation_count": 0,
+    "stripped_nag_count": 0,
+    "stripped_glyph_count": 0,
+    "stripped_tag_count": 0,
+    "replayable": 56,
+    "unreplayable": 0
+  },
+  "encoding": "utf-8",
+  "line_endings": "crlf"
+}

@@ -1,0 +1,32 @@
+{
+  "package_name": "chessopedia-stage1-drafts",
+  "schema_version": "1.0",
+  "generated_date": "2026-12-25",
+  "author_agent": "Judit",
+  "brief_compliance": {
+    "start_here": "v1.5 (25 Dec 2026)",
+    "amendment_01": "v1.2 (capped Stage 1)",
+    "bibliography_register": "v1.4 + 15 Stage 1 verified additions (56 total)"
+  },
+  "counts": {
+    "full_person_articles": 6,
+    "person_stubs": 11,
+    "event_articles": 1,
+    "place_articles": 2,
+    "opening_articles": 1,
+    "verified_pgn_games": 6,
+    "reference_library_books": 4,
+    "meanwhile_world_notes": 10,
+    "verified_images": 4,
+    "bibliography_sources": 56
+  },
+  "unverified_or_incomplete_items": [
+    "All 11 person stubs in articles/people/stubs.json carry explicit UNVERIFIED / INCOMPLETE flags pending Stage 2 biographies.",
+    "Susan Polgár & Sofia Polgár exact birth days (year verified via FIDE/first-party; exact day pending primary FIDE card inspection).",
+    "Sofia Polgár exact FIDE IM/WGM title award dates and independent 1989 Rome performance rating crosstable verification.",
+    "Edward Lasker Chess Strategy (BK-04) original print edition year pending direct edition inspection (PG release date 2004-05-01 verified).",
+    "CH-02 (American Chess Bulletin, Jan–Mar 1924) cited via Edward Winter (CH-03); primary periodical pages pending direct inspection.",
+    "CH-01 / BK-02 (1925 original tournament book scan) & WH-05 / WH-06 (LOC Hotel Alamac blueprints) returned HTTP 403 to automated fetch; retained as verified catalog/link records with pending direct scan inspection.",
+    "Budapest and Hotel Alamac exact GIS coordinates deferred to Stage 3 offline vector Atlas."
+  ]
+}

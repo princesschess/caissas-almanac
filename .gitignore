@@ -1,0 +1,41 @@
+# macOS & IDE
+.DS_Store
+.AppleDouble
+*.swp
+
+# Built apps, binaries & heavy archives
+*.app/
+*.dmg
+*.pkg
+*.zip
+*.tar.gz
+target/
+build/
+dist/
+bin/
+obj/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# Databases, backups & private operational data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite*
+*.smcc
+*.bak
+*.backup
+.env
+.env.*
+*secret*
+*credential*
+*token*
+*.pem
+*.key
+*.p12
+qa/*-run/
+layout-checks/

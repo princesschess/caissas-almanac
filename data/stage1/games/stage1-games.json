@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "generated_date": "2026-12-25",
+  "pgn_directory": "/workspace/chessopedia-pgns/stage1-pgns",
+  "count": 6,
+  "games": [
+    {
+      "slug": "reti-capablanca-ny1924",
+      "title": "Richard R\u00e9ti vs. Jos\u00e9 Ra\u00fal Capablanca (New York, 1924)",
+      "pgn_file": "reti-capablanca-ny1924.pgn",
+      "sha256": "a501bff47df0f49b29bf47ace64c78d78656db00aaac82c6e07bc87a839c5002",
+      "white_slug": "richard-reti",
+      "black_slug": "jose-raul-capablanca",
+      "event_slug": "new-york-1924",
+      "place_slug": "hotel-alamac",
+      "opening_slug": "reti-opening",
+      "eco": "A15",
+      "result": "1-0",
+      "pgn_header_round": "?",
+      "verified_round": 5,
+      "date": {
+        "start_iso": "1924-03",
+        "end_iso": "1924-04",
+        "precision": "month",
+        "display_label": "March\u2013April 1924 (Round 5; raw PGN header: 1924.??.??)"
+      },
+      "citations": [
+        "GM-01",
+        "GM-02",
+        "CH-01"
+      ],
+      "summary": "Round 5 of New York 1924, in which Richard R\u00e9ti defeated reigning World Champion Jos\u00e9 Ra\u00fal Capablanca with 1.Nf3, ending Capablanca's eight-year unbeaten streak in tournament play (1916\u20131924)."
+    },
+    {
+      "slug": "alekhine-lasker-ny1924",
+      "title": "Alexander Alekhine vs. Emanuel Lasker (New York, 1924)",
+      "pgn_file": "alekhine-lasker-ny1924.pgn",
+      "sha256": "c83a6851760639e2f9e8ee393fc9722f8d5ceab615c03405d7a88e70fea6a6ad",
+      "white_slug": "alexander-alekhine",
+      "black_slug": "emanuel-lasker",
+      "event_slug": "new-york-1924",
+      "place_slug": "hotel-alamac",
+      "opening_slug": null,
+      "eco": "D35",
+      "result": "0-1",
+      "pgn_header_round": "?",
+      "verified_round": 3,
+      "date": {
+        "start_iso": "1924-03",
+        "end_iso": "1924-04",
+        "precision": "month",
+        "display_label": "March\u2013April 1924 (Round 3; raw PGN header: 1924.??.??)"
+      },
+      "citations": [
+        "GM-01",
+        "GM-02",
+        "CH-01"
+      ],
+      "summary": "Round 3 of New York 1924, where former World Champion Emanuel Lasker defeated Alexander Alekhine with the Black pieces in a Queen's Gambit Declined (ECO D35)."
+    },
+    {
+      "slug": "capablanca-lasker-ny1924",
+      "title": "Jos\u00e9 Ra\u00fal Capablanca vs. Emanuel Lasker (New York, 1924)",
+      "pgn_file": "capablanca-lasker-ny1924.pgn",
+      "sha256": "a6e021b42f115120b3497d3ad6690c8756acb47e882c58f231c274e34132dbd5",
+      "white_slug": "jose-raul-capablanca",
+      "black_slug": "emanuel-lasker",
+      "event_slug": "new-york-1924",
+      "place_slug": "hotel-alamac",
+      "opening_slug": null,
+      "eco": "D13",
+      "result": "1-0",
+      "pgn_header_round": "?",
+      "verified_round": 14,
+      "date": {
+        "start_iso": "1924-03",
+        "end_iso": "1924-04",
+        "precision": "month",
+        "display_label": "March\u2013April 1924 (Round 14; raw PGN header: 1924.??.??)"
+      },
+      "citations": [
+        "GM-01",
+        "GM-02",
+        "CH-01",
+        "CH-10"
+      ],
+      "summary": "Round 14 of New York 1924, inflicting Emanuel Lasker's sole defeat of the tournament and earning Capablanca the third brilliancy prize ($25)."
+    },
+    {
+      "slug": "capablanca-reti-ny1924",
+      "title": "Jos\u00e9 Ra\u00fal Capablanca vs. Richard R\u00e9ti (New York, 1924)",
+      "pgn_file": "capablanca-reti-ny1924.pgn",
+      "sha256": "612865c93414f1334ccce644cade70d3bcb244909796d83ccc8fb7d7532c5c4d",
+      "white_slug": "jose-raul-capablanca",
+      "black_slug": "richard-reti",
+      "event_slug": "new-york-1924",
+      "place_slug": "hotel-alamac",
+      "opening_slug": null,
+      "eco": "C14",
+      "result": "1-0",
+      "pgn_header_round": "?",
+      "verified_round": 21,
+      "date": {
+        "start_iso": "1924-04",
+        "end_iso": "1924-04",
+        "precision": "month",
+        "display_label": "April 1924 (Round 21; raw PGN header: 1924.??.??)"
+      },
+      "citations": [
+        "GM-01",
+        "GM-02",
+        "CH-01"
+      ],
+      "summary": "Round 21 return game of New York 1924, in which Capablanca defeated R\u00e9ti in a Classical French Defense (ECO C14)."
+    },
+    {
+      "slug": "polgar-kasparov-moscow2002",
+      "title": "Judit Polg\u00e1r vs. Garry Kasparov (Russia vs. Rest of the World, Moscow, 2002)",
+      "pgn_file": "polgar-kasparov-moscow2002.pgn",
+      "sha256": "abc6e0222422db5b2f915eeba5ee24a48c1460735d51ca0110efeabd0a6bcd02",
+      "white_slug": "judit-polgar",
+      "black_slug": "garry-kasparov",
+      "event_slug": null,
+      "place_slug": null,
+      "opening_slug": null,
+      "eco": "C67",
+      "result": "1-0",
+      "pgn_header_round": "5",
+      "verified_round": 5,
+      "date": {
+        "start_iso": "2002-09-09",
+        "end_iso": "2002-09-09",
+        "precision": "day",
+        "display_label": "September 9, 2002"
+      },
+      "citations": [
+        "GM-01",
+        "PL-01"
+      ],
+      "summary": "Round 5 rapid game of the Russia vs. Rest of the World match in Moscow (Ruy Lopez, Berlin Defense, ECO C67), in which Judit Polg\u00e1r defeated reigning world No. 1 Garry Kasparov."
+    },
+    {
+      "slug": "polgar-spassky-budapest1993",
+      "title": "Judit Polg\u00e1r vs. Boris Spassky (Budapest Match, 1993)",
+      "pgn_file": "polgar-spassky-budapest1993.pgn",
+      "sha256": "3d74650978564d92b73bf1ee44f82aac4b6737eaebcb584c2a354d701b5b85f6",
+      "white_slug": "judit-polgar",
+      "black_slug": "boris-spassky",
+      "event_slug": null,
+      "place_slug": "budapest",
+      "opening_slug": null,
+      "eco": "C95",
+      "result": "1-0",
+      "pgn_header_round": "2",
+      "verified_round": 2,
+      "date": {
+        "start_iso": "1993",
+        "end_iso": "1993",
+        "precision": "year",
+        "display_label": "1993 (Round 2; raw PGN header: 1993.??.??)"
+      },
+      "citations": [
+        "GM-01",
+        "PL-01"
+      ],
+      "summary": "Round 2 classical game of Judit Polg\u00e1r's 1993 match against former World Champion Boris Spassky in Budapest (Ruy Lopez, Breyer Defense, ECO C95)."
+    }
+  ]
+}

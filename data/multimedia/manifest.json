@@ -1,0 +1,344 @@
+{
+  "bundle": "chessopedia-multimedia-bundle",
+  "prepared": "2026-12-26 (America/New_York)",
+  "purpose": "Verified offline multimedia assets for the Chessopedia Stage 1 art plates and the New York 1924 Listening Plate. Draft assets only; nothing published or deployed.",
+  "reference_docs": [
+    {
+      "filename": "docs/violet-multimedia-curation.md",
+      "sha256": "dce5860fb892268045ac10d431400f622787ef6c86ba93dab44e9a4fae925ab8",
+      "note": "Violet multimedia curation and UX/WCAG concept (Direction A)."
+    },
+    {
+      "filename": "docs/violet-art-clearance.md",
+      "sha256": "d305ff1296e35c35e0b670cc8efbb1b27e645aefc52e142622e3c15cee13bded",
+      "note": "Public Domain & Archival Rights clearance audit."
+    }
+  ],
+  "excluded": [
+    {
+      "id": "ART-04",
+      "title": "Humbert, Het schaakspel (Rijksmuseum SK-C-1862)",
+      "reason": "NEEDS_REVIEW in the clearance audit: private loan and Rijksmuseum isDownloadable false. Not included."
+    }
+  ],
+  "art_plates": [
+    {
+      "id": "ART-01",
+      "filename": "images/art-01-eakins-the-chess-players-1876.jpg",
+      "title": "The Chess Players",
+      "creator": "Thomas Eakins (American, 1844–1916)",
+      "date": "1876",
+      "institution": "The Metropolitan Museum of Art",
+      "accession_or_id": "Met object ID 10813; accession 81.14",
+      "source_page_url": "https://www.metmuseum.org/art/collection/search/10813",
+      "api_record_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/10813",
+      "downloaded_image_url": "https://images.metmuseum.org/CRDImages/ad/original/DP-18074-001.jpg",
+      "downloaded_image_variant": "primaryImage (full-resolution Met Open Access original), then resized locally",
+      "source_file": {
+        "width": 4000,
+        "height": 2970,
+        "bytes": 3284422,
+        "sha256": "eb0384d3d6438995595d2b76ace7826b02df1224740f71ce151decaa3392e181"
+      },
+      "processing": "Resized with Pillow LANCZOS to a 1600 px long edge, full aspect ratio preserved, JPEG quality 88 (progressive, optimized); embedded ICC profile preserved. Not cropped. Reason: the Met primaryImageSmall (web-large) file is only about 600 px on the long edge, and the original is 3.28 MB.",
+      "license": "CC0 1.0 (Met Open Access); public domain",
+      "license_evidence": "Met Collection API (fetched 2026-12-26): isPublicDomain true, rightsAndReproduction empty. Clearance audit violet-art-clearance.md: SAFE_TO_BUNDLE_OFFLINE. Met object pages returned HTTP 429 to automated fetches during the audit; re-check the Open Access badge in a normal browser before any public release.",
+      "rights_status": "SAFE_TO_BUNDLE_OFFLINE",
+      "museum_no_endorsement": true,
+      "attribution_text": "Thomas Eakins, The Chess Players, 1876. The Metropolitan Museum of Art, Gift of the artist, 1881 (81.14). Public domain (Met Open Access, CC0).",
+      "caption": "Thomas Eakins, The Chess Players, 1876. Oil on wood. The artist's father, Benjamin Eakins, watches a game between Bertrand Gardel and George Holmes.",
+      "recommended_placement": "Home featured plate; opening plate for a 19th-century chess article.",
+      "width": 1600,
+      "height": 1188,
+      "bytes": 298257,
+      "sha256": "825bac04fb9236631ef519bd9ac1e2cbf9b8200dc97e8a7003c7e142d99635c5"
+    },
+    {
+      "id": "ART-02",
+      "filename": "images/art-02-liberale-da-verona-the-chess-players-ca1475.jpg",
+      "title": "The Chess Players",
+      "creator": "Liberale da Verona (Italian, ca. 1445–1527/29)",
+      "date": "ca. 1475",
+      "institution": "The Metropolitan Museum of Art",
+      "accession_or_id": "Met object ID 436884; accession 43.98.8",
+      "source_page_url": "https://www.metmuseum.org/art/collection/search/436884",
+      "api_record_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436884",
+      "downloaded_image_url": "https://images.metmuseum.org/CRDImages/ep/original/DT226950.jpg",
+      "downloaded_image_variant": "primaryImage (full-resolution Met Open Access original), then resized locally",
+      "source_file": {
+        "width": 3801,
+        "height": 3199,
+        "bytes": 4277826,
+        "sha256": "1e58b1b83c4f2884e9625bfff910119c3a34592d615e34ad04b99b0c4dd76f36"
+      },
+      "processing": "Resized with Pillow LANCZOS to a 1600 px long edge, full aspect ratio preserved, JPEG quality 88 (progressive, optimized). Not cropped. Reason: the Met primaryImageSmall (web-large) file is only about 600 px on the long edge, and the original is 4.28 MB.",
+      "license": "CC0 1.0 (Met Open Access); public domain",
+      "license_evidence": "Met Collection API (fetched 2026-12-26): isPublicDomain true, rightsAndReproduction empty. Clearance audit violet-art-clearance.md: SAFE_TO_BUNDLE_OFFLINE. Met object pages returned HTTP 429 to automated fetches during the audit; re-check the Open Access badge in a normal browser before any public release.",
+      "rights_status": "SAFE_TO_BUNDLE_OFFLINE",
+      "museum_no_endorsement": true,
+      "attribution_text": "Liberale da Verona, The Chess Players, ca. 1475. The Metropolitan Museum of Art, Maitland F. Griggs Collection, Bequest of Maitland F. Griggs, 1943 (43.98.8). Public domain (Met Open Access, CC0).",
+      "caption": "Liberale da Verona, The Chess Players, ca. 1475. Tempera on wood, cassone panel.",
+      "recommended_placement": "Time Machine, 15th-century band; World Atlas, Italy.",
+      "width": 1600,
+      "height": 1347,
+      "bytes": 741890,
+      "sha256": "14274c38c35b79df96e795457b0ba7627bb04910092aba923f5af162cde0ffcc"
+    },
+    {
+      "id": "ART-03",
+      "filename": "images/art-03-shahnama-buzurjmihr-masters-the-hindu-game-of-chess.jpg",
+      "title": "\"Buzurjmihr Masters the Hindu Game of Chess\", Folio 639v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "creator": "Painting attributed to 'Abd al-Vahhab; text by Abu'l Qasim Firdausi (author, not the painter)",
+      "date": "ca. 1530–35",
+      "institution": "The Metropolitan Museum of Art",
+      "accession_or_id": "Met object ID 452180; accession 1970.301.71",
+      "source_page_url": "https://www.metmuseum.org/art/collection/search/452180",
+      "api_record_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/452180",
+      "downloaded_image_url": "https://images.metmuseum.org/CRDImages/is/original/DP245149.jpg",
+      "downloaded_image_variant": "primaryImage (full-resolution Met Open Access original), then resized locally",
+      "source_file": {
+        "width": 2599,
+        "height": 3877,
+        "bytes": 3655881,
+        "sha256": "ff75fecfdb6268b207ab6b1b74c97fcffe4bc266acc581075406c11adc601afd"
+      },
+      "processing": "Resized with Pillow LANCZOS to a 1600 px long edge, full aspect ratio preserved, JPEG quality 88 (progressive, optimized). Not cropped. Reason: the Met primaryImageSmall (web-large) file is only about 600 px on the long edge, and the original is 3.66 MB.",
+      "license": "CC0 1.0 (Met Open Access); public domain",
+      "license_evidence": "Met Collection API (fetched 2026-12-26): isPublicDomain true, rightsAndReproduction empty. Clearance audit violet-art-clearance.md: SAFE_TO_BUNDLE_OFFLINE. Met object pages returned HTTP 429 to automated fetches during the audit; re-check the Open Access badge in a normal browser before any public release.",
+      "rights_status": "SAFE_TO_BUNDLE_OFFLINE",
+      "museum_no_endorsement": true,
+      "attribution_text": "\"Buzurjmihr Masters the Hindu Game of Chess,\" folio 639v from the Shahnama of Shah Tahmasp, ca. 1530–35; painting attributed to 'Abd al-Vahhab. The Metropolitan Museum of Art, Gift of Arthur A. Houghton Jr., 1970 (1970.301.71). Public domain (Met Open Access, CC0).",
+      "caption": "\"Buzurjmihr Masters the Hindu Game of Chess,\" folio 639v from the Shahnama of Shah Tahmasp, ca. 1530–35. Opaque watercolor, ink, silver, and gold on paper. Painting attributed to 'Abd al-Vahhab.",
+      "recommended_placement": "World Atlas, origins-of-chess / Iran; Reference Library, chess in literature.",
+      "credit_note": "Credit the painter as \"Painting attributed to 'Abd al-Vahhab\" (Met API constituents). Do not credit Firdausi, the poet, as the painter.",
+      "width": 1073,
+      "height": 1600,
+      "bytes": 494045,
+      "sha256": "0731a2723572e77898fcae2a24ec12745cfe0929b334d42821e4456ffff8a18c"
+    },
+    {
+      "id": "ART-06",
+      "filename": "images/art-06-moriz-jung-viennese-cafe-the-chess-players-1911.jpg",
+      "title": "Viennese Café: The Chess Players (Wiener Café: Die Schachspieler)",
+      "creator": "Moriz Jung (Austrian, born Moravia, 1885–1915); published by Wiener Werkstätte",
+      "date": "1911",
+      "institution": "The Metropolitan Museum of Art",
+      "accession_or_id": "Met object ID 649916; accession WW.531",
+      "source_page_url": "https://www.metmuseum.org/art/collection/search/649916",
+      "api_record_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/649916",
+      "downloaded_image_url": "https://images.metmuseum.org/CRDImages/dp/original/DP848965.jpg",
+      "downloaded_image_variant": "primaryImage (full-resolution Met Open Access original), then resized locally",
+      "source_file": {
+        "width": 2138,
+        "height": 3290,
+        "bytes": 2645663,
+        "sha256": "7e9081ff57e1161adaddfb6d454ea4a56e6bd39be27b6bf04f8e99cce687fd70"
+      },
+      "processing": "Resized with Pillow LANCZOS to a 1600 px long edge, full aspect ratio preserved, JPEG quality 88 (progressive, optimized); embedded ICC profile preserved. Not cropped. Reason: the Met primaryImageSmall (web-large) file is only about 600 px on the long edge, and the original is 2.65 MB.",
+      "license": "CC0 1.0 (Met Open Access); public domain",
+      "license_evidence": "Met Collection API (fetched 2026-12-26): isPublicDomain true, rightsAndReproduction empty. Clearance audit violet-art-clearance.md: SAFE_TO_BUNDLE_OFFLINE. Met object pages returned HTTP 429 to automated fetches during the audit; re-check the Open Access badge in a normal browser before any public release.",
+      "rights_status": "SAFE_TO_BUNDLE_OFFLINE",
+      "museum_no_endorsement": true,
+      "attribution_text": "Moriz Jung, Viennese Café: The Chess Players (Wiener Café: Die Schachspieler), 1911; published by Wiener Werkstätte. The Metropolitan Museum of Art, Museum Accession, transferred from the Library (WW.531). Public domain (Met Open Access, CC0).",
+      "caption": "Moriz Jung, Viennese Café: The Chess Players (Wiener Café: Die Schachspieler), 1911. Color lithograph postcard.",
+      "recommended_placement": "Time Machine, 1900s–1910s European café chess; small Home accent (small sheet, use as accent rather than full-bleed hero).",
+      "width": 1040,
+      "height": 1600,
+      "bytes": 527851,
+      "sha256": "4919d0cecd0fe1c631ec1d3dcde9c444db66bd014c2ae76afbb4dde07711c462"
+    },
+    {
+      "id": "ART-13",
+      "filename": "images/art-13-chess-set-and-board-with-box-1767.jpg",
+      "title": "Chess set and board with box",
+      "creator": "Unnamed maker (Met archived page title gives Austrian, Vienna)",
+      "date": "1767",
+      "institution": "The Metropolitan Museum of Art",
+      "accession_or_id": "Met object ID 199973; accession 48.174.90a–p, aa–pp, q, r",
+      "source_page_url": "https://www.metmuseum.org/art/collection/search/199973",
+      "api_record_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/199973",
+      "downloaded_image_url": "https://images.metmuseum.org/CRDImages/es/original/DP-37860-001.jpg",
+      "downloaded_image_variant": "primaryImage (full-resolution Met Open Access original), then resized locally",
+      "source_file": {
+        "width": 4000,
+        "height": 2521,
+        "bytes": 2348668,
+        "sha256": "d491f1b9b8c794307a32019dbcea8372cefa7be0628464457413cfe289c242e8"
+      },
+      "processing": "Resized with Pillow LANCZOS to a 1600 px long edge, full aspect ratio preserved, JPEG quality 88 (progressive, optimized); embedded ICC profile preserved. Not cropped. Reason: the Met primaryImageSmall (web-large) file is only about 600 px on the long edge, and the original is 2.35 MB.",
+      "license": "CC0 1.0 (Met Open Access); public domain",
+      "license_evidence": "Met Collection API (fetched 2026-12-26): isPublicDomain true, rightsAndReproduction empty. Clearance audit violet-art-clearance.md: SAFE_TO_BUNDLE_OFFLINE. Met object pages returned HTTP 429 to automated fetches during the audit; re-check the Open Access badge in a normal browser before any public release.",
+      "rights_status": "SAFE_TO_BUNDLE_OFFLINE",
+      "museum_no_endorsement": true,
+      "attribution_text": "Chess set and board with box, 1767. The Metropolitan Museum of Art, Gift of Gustavus A. Pfeiffer, 1948 (48.174.90a–p, aa–pp, q, r). Public domain (Met Open Access, CC0).",
+      "caption": "Chess set and board with box, 1767. Silver, gold, and leather.",
+      "recommended_placement": "Home decorative plate; Reference Library, chess sets.",
+      "rights_note": "3D object: use only this Met Open Access image, not a third-party photograph of the set.",
+      "width": 1600,
+      "height": 1008,
+      "bytes": 246833,
+      "sha256": "851b752748353a1f95e729c8723038a919111ea7fb932738dda2fc7c13cdc2f8"
+    },
+    {
+      "id": "ART-16",
+      "filename": "images/art-16-capablanca-cuban-chess-champion-ca1909.jpg",
+      "title": "[Jose R. Capablanca, Cuban chess champion] (title devised by Library staff)",
+      "creator": "NYWT&S staff photograph (photographer not named)",
+      "date": "[ca. 1909]",
+      "institution": "Library of Congress, Prints and Photographs Division; New York World-Telegram and the Sun Newspaper Photograph Collection",
+      "accession_or_id": "LoC item 2020630083; digital ID ds.13934; reproduction number LC-DIG-ds-13934",
+      "source_page_url": "https://www.loc.gov/pictures/item/2020630083/",
+      "archive_permalink": "https://hdl.loc.gov/loc.pnp/ds.13934",
+      "downloaded_image_url": "https://tile.loc.gov/storage-services/service/pnp/ds/13900/13934v.jpg",
+      "downloaded_image_variant": "LoC service \"large\" JPEG (resources.large in the item JSON), unmodified",
+      "processing": "None. File copied byte-for-byte as downloaded; SHA-256 matches the copy saved by the clearance audit (/workspace/pdar2-audit/cap_large.jpg).",
+      "license": "No known copyright restriction (LoC record). LoC collection advisory: NYWT&S staff photographs are in the public domain per the instrument of gift.",
+      "rights_status": "SAFE_TO_BUNDLE_OFFLINE",
+      "loc_no_warranty_advisory": true,
+      "rights_note": "Cleared for local offline editorial use. The front of the high-resolution scan shows no agency or studio stamp; the back of the print is not scanned, so a stamp there is unverified. Check the print back before any public or commercial release.",
+      "attribution_text": "NYWT&S staff photograph. Library of Congress, Prints and Photographs Division, NYWT&S Collection, LC-DIG-ds-13934.",
+      "caption": "José Raúl Capablanca, Cuban chess champion, ca. 1909. NYWT&S staff photograph, Library of Congress.",
+      "recommended_placement": "Person article for Capablanca; Time Machine, 1900s New York.",
+      "record_fetch_note": "The live LoC item JSON (?fo=json) returned HTTP 403 today; image URLs were taken from the clearance audit capture of that JSON (/workspace/pdar2-audit/loc_capablanca.json), and the image itself downloaded live from tile.loc.gov with HTTP 200.",
+      "width": 696,
+      "height": 1024,
+      "bytes": 324961,
+      "sha256": "217855be7acc2e9c9210e7d69578732fead59f18ff3f6bddeace9888d230bcd7"
+    }
+  ],
+  "audio_recordings": [
+    {
+      "id": "AUD-01",
+      "filename": "audio/aud-01-castles-lame-duck-1914-loc-jukebox-134542.mp3",
+      "role": "primary",
+      "title": "Castle's Lame Duck (other title: Congratulations waltz)",
+      "performer": "Europe's Society Orchestra (James Reese Europe, conductor)",
+      "composer": "James Reese Europe (1880–1919)",
+      "recording_year": 1914,
+      "recording_date": "1914-02-10",
+      "label_catalog": "Victor 35372; matrix C-14435, take 1; recorded in New York",
+      "institution": "Library of Congress, National Jukebox (Recorded Sound Section)",
+      "source_page_url": "https://www.loc.gov/item/jukebox-134542/",
+      "downloaded_audio_url": "https://tile.loc.gov/streaming-services/iiif/service:mbrsrs:mbrsjukebox:dlc_victor_35372_01_c14435_01:dlc_victor_35372_01_c14435_01/full/full/0/full/default.mp3",
+      "download_note": "The LoC item page itself returned HTTP 503/520 today. The MP3 URL is the download link shown on the Wayback capture of that page (2025-03-21), and the live tile.loc.gov file downloaded with HTTP 200. Its MD5 (c78fd631467185d86b976d4c0dca8f0a) matches the Internet Archive mirror loc-jukebox-134542-castle-s-lame-duck, which states it is a bit-exact copy of the LoC-served MP3.",
+      "composition_rights": "US public domain (published by 1914); life+70 public domain (Europe died 1919).",
+      "recording_rights": "US public domain: pre-1923 recording, listed in the LoC National Jukebox downloadable public-domain set (rights guide §4.3, candidate 6).",
+      "rights_status": "SAFE_TO_BUNDLE_OFFLINE",
+      "attribution_text": "Europe's Society Orchestra, \"Castle's Lame Duck\" (Victor 35372, recorded February 10, 1914). Library of Congress, National Jukebox. Public domain (US).",
+      "historical_context_caption": "Period recording, 1914 — atmosphere for the New York 1924 era. Europe's Society Orchestra, recorded February 10, 1914. A dance-orchestra sound from New York's pre-war ballrooms, offered here as period atmosphere for the New York 1924 era. It is not a recording of the tournament or of the Hotel Alamac.",
+      "dual_copyright_audio": {
+        "composition": {
+          "status": "public domain (US and life+70)",
+          "composer_death_year": 1919
+        },
+        "sound_recording": {
+          "status": "public domain (US)",
+          "first_published_year": 1914
+        }
+      },
+      "duration_seconds": 251.063,
+      "codec": "mp3",
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "bit_rate_bps": 128014,
+      "bytes": 4017474,
+      "sha256": "f7a7bca0d354857c6a0f6fee90e1e048f172e18dcc63fbd97a5ff10a5d6a737b",
+      "md5": "c78fd631467185d86b976d4c0dca8f0a",
+      "full_decode_ok": true,
+      "file_type": "Audio file with ID3 version 2.4.0, contains: MPEG ADTS, layer III, v1, 64 kbps, 44.1 kHz, Stereo"
+    },
+    {
+      "id": "AUD-02",
+      "filename": "audio/aud-02-money-blues-1916-loc-jukebox-19693.mp3",
+      "role": "alternate",
+      "title": "Money Blues (fox trot)",
+      "performer": "Joseph C. Smith's Orchestra (Plaza Hotel, New York)",
+      "composer": "Hugo Frey (arranger James C. McCabe)",
+      "recording_year": 1916,
+      "recording_date": "1916-09-25",
+      "label_catalog": "Victor 18165; matrix B-18456, take 3; recorded in New York",
+      "institution": "Library of Congress, National Jukebox (Recorded Sound Section)",
+      "source_page_url": "https://www.loc.gov/item/jukebox-19693/",
+      "loc_audio_url_from_archived_page": "https://tile.loc.gov/streaming-services/iiif/service:mbrsrs:mbrsjukebox:dlc_victor_18165_01_b18456_03:dlc_victor_18165_01_b18456_03/full/full/0/full/default.mp3",
+      "downloaded_audio_url": "https://archive.org/download/loc-jukebox-19693-money-blues/jukebox-19693_money-blues.mp3",
+      "download_note": "FALLBACK SOURCE: the live LoC tile URL above returned HTTP 503 on three attempts today. The bundled file was downloaded from the Internet Archive mirror loc-jukebox-19693-money-blues, whose metadata says it was mirrored from the LoC National Jukebox tile service on 2026-09-30 as a bit-exact copy, and which names https://www.loc.gov/item/jukebox-19693/ as the source. Downloaded MD5 430af226fe00de56619ff180730df9bb matches the MD5 in the Internet Archive metadata. Unlike AUD-01, this file could not be compared byte-for-byte with a live LoC download today; re-verify against tile.loc.gov when LoC responds.",
+      "composition_rights": "US public domain (published by 1916).",
+      "recording_rights": "US public domain: pre-1923 recording, listed in the LoC National Jukebox downloadable public-domain set (rights guide §4.3, candidate 5).",
+      "rights_status": "SAFE_TO_BUNDLE_OFFLINE",
+      "attribution_text": "Joseph C. Smith's Orchestra, \"Money Blues\" (Victor 18165, recorded September 25, 1916). Library of Congress, National Jukebox. Public domain (US).",
+      "historical_context_caption": "Period recording, 1916 — atmosphere for the New York 1924 era. Joseph C. Smith's Orchestra, a New York hotel dance band, recorded September 25, 1916. Offered here as period atmosphere for the New York 1924 era. It is not a recording of the tournament or of the Hotel Alamac.",
+      "dual_copyright_audio": {
+        "composition": {
+          "status": "public domain (US)",
+          "published_by": 1916
+        },
+        "sound_recording": {
+          "status": "public domain (US)",
+          "first_published_year": 1916
+        }
+      },
+      "duration_seconds": 148.715,
+      "codec": "mp3",
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "bit_rate_bps": 128025,
+      "bytes": 2379910,
+      "sha256": "35c5662a4385012356188cb9fb50841ef83c2f719b23c6ccb6af0cdad6f5a98f",
+      "md5": "430af226fe00de56619ff180730df9bb",
+      "full_decode_ok": true,
+      "file_type": "Audio file with ID3 version 2.4.0, contains: MPEG ADTS, layer III, v1, 64 kbps, 44.1 kHz, Stereo"
+    }
+  ],
+  "audio_not_included": [
+    {
+      "title": "Deenah (1921), UCSB cylinder 6368",
+      "note": "Downloaded and verified as playable MP3 during preparation (255.25 s, 128 kbps) but left out of the bundle; its ID3 tag reads \"© 2005 Regents of the University of California\"."
+    },
+    {
+      "title": "Black and White Rag (1911), UCSB cylinder 14960",
+      "note": "Downloaded and verified as playable MP3 during preparation (132.91 s, 128 kbps) but left out of the bundle; its ID3 tag reads \"2014 Regents of the University of California\"."
+    },
+    {
+      "title": "1924 UCSB transfers (Easy Melody, June Night)",
+      "note": "Excluded: UCSB MP3 transfers of 1923+ recordings carry a CC BY-NC 2.5 notice."
+    }
+  ],
+  "existing_image_updates": [
+    {
+      "manifest_entry_id": "img-ny1924-tartakower-edward-lasker",
+      "source_id": "IM-01",
+      "digital_id": "ggbain.36710",
+      "basis": "violet-art-clearance.md §4, items 1–3 and 7",
+      "rights_status": "SAFE_TO_BUNDLE_OFFLINE",
+      "updates": {
+        "source_url": "https://www.loc.gov/pictures/item/2014716859/",
+        "loc_resource_url": "https://www.loc.gov/pictures/resource/ggbain.36710/",
+        "archive_permalink": "https://hdl.loc.gov/loc.pnp/ggbain.36710",
+        "do_not_use_url": "https://www.loc.gov/pictures/item/ggbain.36710/ (returns 404; a digital ID is not an item control number)",
+        "title": "Dr. S. Tartakower & Ed. Lasker",
+        "date": {
+          "display_label": "4/12/24 (date created or published later by Bain)",
+          "note": "LoC summary places the photograph at the international chess championship at the Hotel Alamac, New York, March–April 1924."
+        },
+        "caption_change": {
+          "from": "(exact photograph date unconfirmed; …)",
+          "to": "(1924; …)",
+          "current_caption": "Savielly Tartakower and Edward Lasker, participants in the New York 1924 International Chess Tournament (exact photograph date unconfirmed; Bain News Service / Library of Congress, ggbain.36710).",
+          "proposed_caption": "Savielly Tartakower and Edward Lasker, participants in the New York 1924 International Chess Tournament (1924; Bain News Service / Library of Congress, ggbain.36710)."
+        },
+        "rights_basis": "LoC: No known restrictions on publication (Bain Collection)",
+        "loc_rights_statement_verbatim": "No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html",
+        "license_url_change": "Current license_url points to Commons licensing; point it to the LoC Bain rights statement (https://www.loc.gov/rr/print/res/274_bain.html) or add that statement alongside it.",
+        "loc_no_warranty_advisory": true,
+        "access_verified_date": "2026-12-25",
+        "reproduction_number": "LC-DIG-ggbain-36710 (digital file from original negative)",
+        "suggested_credit": "Dr. S. Tartakower & Ed. Lasker, 1924. Bain News Service, publisher. Library of Congress, Prints & Photographs Division, LC-DIG-ggbain-36710. No known restrictions on publication."
+      },
+      "note": "Update record only. The existing image file and the repository manifest were not modified by this bundle."
+    }
+  ],
+  "verification": {
+    "images": "Each image opened and verified with Pillow; dimensions, bytes and SHA-256 recorded above. All six images visually inspected.",
+    "audio": "Each audio file checked with file, ffprobe (codec, duration, bitrate) and a full ffmpeg decode with no errors; neither file is an HTML error page."
+  }
+}

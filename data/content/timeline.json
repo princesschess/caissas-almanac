@@ -1,0 +1,320 @@
+{
+  "label": "Chessopedia timeline",
+  "events": [
+    {
+      "id": "legends-and-origins-of-chess",
+      "entity_id": "topic.legends-and-origins-of-chess",
+      "year": 600,
+      "label": "c. 600 Origins of Chess",
+      "place": "above",
+      "article_route": "#/article/legends-and-origins-of-chess",
+      "era": "origins"
+    },
+    {
+      "id": "spread-of-chess-chaturanga-to-europe",
+      "entity_id": "topic.spread-of-chess-chaturanga-to-europe",
+      "year": 1000,
+      "label": "c. 1000 Spread to Europe",
+      "place": "below",
+      "article_route": "#/article/spread-of-chess-chaturanga-to-europe",
+      "era": "origins"
+    },
+    {
+      "id": "early-chess-manuscripts",
+      "entity_id": "topic.early-chess-manuscripts",
+      "year": 1283,
+      "label": "1283 Libro de los juegos",
+      "place": "above",
+      "article_route": "#/article/early-chess-manuscripts",
+      "era": "origins"
+    },
+    {
+      "id": "first-printed-chess-books",
+      "entity_id": "topic.first-printed-chess-books",
+      "year": 1497,
+      "label": "1497 Lucena (First Modern Book)",
+      "place": "below",
+      "article_route": "#/article/first-printed-chess-books",
+      "era": "origins"
+    },
+    {
+      "id": "london-1851",
+      "entity_id": "event.london-1851-international-chess-tournament",
+      "year": 1851,
+      "label": "1851 London",
+      "place": "above",
+      "article_route": "#/article/london-1851-international-chess-tournament",
+      "era": "origins"
+    },
+    {
+      "id": "morphy-1858",
+      "entity_id": "person.paul-morphy",
+      "year": 1858,
+      "label": "1858 Morphy in Europe",
+      "place": "below",
+      "article_route": "#/article/paul-morphy",
+      "era": "origins"
+    },
+    {
+      "id": "wch-1886",
+      "entity_id": "event.world-chess-championship-1886",
+      "year": 1886,
+      "label": "1886 Steinitz–Zukertort",
+      "place": "above",
+      "article_route": "#/article/world-chess-championship-1886",
+      "era": "origins"
+    },
+    {
+      "id": "wch-1894",
+      "entity_id": "event.world-chess-championship-1894",
+      "year": 1894,
+      "label": "1894 Lasker–Steinitz",
+      "place": "below",
+      "article_route": "#/article/world-chess-championship-1894",
+      "era": "origins"
+    },
+    {
+      "id": "hastings-1895",
+      "entity_id": "event.hastings-1895-international-chess-congress",
+      "year": 1895,
+      "label": "1895 Hastings",
+      "place": "above",
+      "article_route": "#/article/hastings-1895-international-chess-congress",
+      "era": "origins"
+    },
+    {
+      "id": "cambridge-springs-1904",
+      "entity_id": "event.cambridge-springs-1904",
+      "year": 1904,
+      "label": "1904 Cambridge Springs",
+      "place": "below",
+      "article_route": "#/timeline",
+      "era": "1900-1945"
+    },
+    {
+      "id": "st-petersburg-1914",
+      "entity_id": "event.st-petersburg-1914",
+      "year": 1914,
+      "label": "1914 St. Petersburg",
+      "place": "above",
+      "article_route": "#/timeline",
+      "era": "1900-1945"
+    },
+    {
+      "id": "wch-1921",
+      "entity_id": "event.world-chess-championship-1921",
+      "year": 1921,
+      "label": "1921 Capablanca–Lasker",
+      "place": "above",
+      "article_route": "#/article/world-chess-championship-1921",
+      "era": "1900-1945"
+    },
+    {
+      "id": "fide-1924",
+      "entity_id": "topic.founding-of-fide-1924",
+      "year": 1924,
+      "label": "1924 Founding of FIDE",
+      "place": "above",
+      "article_route": "#/article/founding-of-fide-1924",
+      "era": "1900-1945"
+    },
+    {
+      "id": "new-york-1924",
+      "entity_id": "event.new-york-1924",
+      "year": 1924,
+      "label": "1924 New York",
+      "place": "below",
+      "article_route": "#/article/new-york-1924",
+      "era": "1900-1945"
+    },
+    {
+      "id": "buenos-aires-1927",
+      "entity_id": "event.buenos-aires-1927",
+      "year": 1927,
+      "label": "1927 Buenos Aires",
+      "place": "above",
+      "article_route": "#/timeline",
+      "era": "1900-1945"
+    },
+    {
+      "id": "wch-1927",
+      "entity_id": "event.world-chess-championship-1927",
+      "year": 1927,
+      "label": "1927 Alekhine–Capablanca",
+      "place": "below",
+      "article_route": "#/article/world-chess-championship-1927",
+      "era": "1900-1945"
+    },
+    {
+      "id": "bled-1931",
+      "entity_id": "event.bled-1931-international-chess-tournament",
+      "year": 1931,
+      "label": "1931 Bled",
+      "place": "above",
+      "article_route": "#/article/bled-1931-international-chess-tournament",
+      "era": "1900-1945"
+    },
+    {
+      "id": "folkestone-1933",
+      "entity_id": "event.folkestone-1933",
+      "year": 1933,
+      "label": "1933 Folkestone",
+      "place": "below",
+      "article_route": "#/timeline",
+      "era": "1900-1945"
+    },
+    {
+      "id": "wch-1935",
+      "entity_id": "event.world-chess-championship-1935",
+      "year": 1935,
+      "label": "1935 Euwe–Alekhine",
+      "place": "above",
+      "article_route": "#/article/world-chess-championship-1935",
+      "era": "1900-1945"
+    },
+    {
+      "id": "nottingham-1936",
+      "entity_id": "event.nottingham-1936-international-chess-tournament",
+      "year": 1936,
+      "label": "1936 Nottingham",
+      "place": "below",
+      "article_route": "#/article/nottingham-1936-international-chess-tournament",
+      "era": "1900-1945"
+    },
+    {
+      "id": "avro-1938",
+      "entity_id": "event.avro-1938",
+      "year": 1938,
+      "label": "1938 AVRO",
+      "place": "above",
+      "article_route": "#/timeline",
+      "era": "1900-1945"
+    },
+    {
+      "id": "groningen-1946",
+      "entity_id": "event.groningen-1946-international-chess-tournament",
+      "year": 1946,
+      "label": "1946 Groningen",
+      "place": "above",
+      "article_route": "#/article/groningen-1946-international-chess-tournament",
+      "era": "1946-1999"
+    },
+    {
+      "id": "wch-1948",
+      "entity_id": "event.world-chess-championship-1948",
+      "year": 1948,
+      "label": "1948 World Championship",
+      "place": "below",
+      "article_route": "#/article/world-chess-championship-1948",
+      "era": "1946-1999"
+    },
+    {
+      "id": "zurich-1953",
+      "entity_id": "event.zurich-1953-candidates-tournament",
+      "year": 1953,
+      "label": "1953 Zürich Candidates",
+      "place": "above",
+      "article_route": "#/article/zurich-1953-candidates-tournament",
+      "era": "1946-1999"
+    },
+    {
+      "id": "wch-1960",
+      "entity_id": "event.world-chess-championship-1960",
+      "year": 1960,
+      "label": "1960 Tal–Botvinnik",
+      "place": "below",
+      "article_route": "#/article/world-chess-championship-1960",
+      "era": "1946-1999"
+    },
+    {
+      "id": "wch-1972",
+      "entity_id": "event.world-chess-championship-1972",
+      "year": 1972,
+      "label": "1972 Reykjavik (Fischer–Spassky)",
+      "place": "above",
+      "article_route": "#/article/world-chess-championship-1972",
+      "era": "1946-1999"
+    },
+    {
+      "id": "wch-1978",
+      "entity_id": "event.world-chess-championship-1978",
+      "year": 1978,
+      "label": "1978 Baguio (Karpov–Korchnoi)",
+      "place": "below",
+      "article_route": "#/article/world-chess-championship-1978",
+      "era": "1946-1999"
+    },
+    {
+      "id": "wch-1984",
+      "entity_id": "event.world-chess-championship-19841985",
+      "year": 1984,
+      "label": "1984–85 Karpov–Kasparov",
+      "place": "above",
+      "article_route": "#/article/world-chess-championship-19841985",
+      "era": "1946-1999"
+    },
+    {
+      "id": "deep-blue-1997",
+      "entity_id": "topic.deep-blue-vs-kasparov-1997",
+      "year": 1997,
+      "label": "1997 Deep Blue–Kasparov",
+      "place": "below",
+      "article_route": "#/article/deep-blue-vs-kasparov-1997",
+      "era": "1946-1999"
+    },
+    {
+      "id": "classical-2000",
+      "entity_id": "event.classical-world-chess-championship-2000",
+      "year": 2000,
+      "label": "2000 Kramnik–Kasparov",
+      "place": "above",
+      "article_route": "#/article/classical-world-chess-championship-2000",
+      "era": "2000-2026"
+    },
+    {
+      "id": "elista-2006",
+      "entity_id": "person.veselin-topalov",
+      "year": 2006,
+      "label": "2006 Reunification (Kramnik–Topalov)",
+      "place": "below",
+      "article_route": "#/article/veselin-topalov",
+      "era": "2000-2026"
+    },
+    {
+      "id": "carlsen-2013",
+      "entity_id": "person.magnus-carlsen",
+      "year": 2013,
+      "label": "2013 Carlsen Era Begins",
+      "place": "above",
+      "article_route": "#/article/magnus-carlsen",
+      "era": "2000-2026"
+    },
+    {
+      "id": "alphazero-2017",
+      "entity_id": "topic.alphazero-and-modern-chess-engines-2017",
+      "year": 2017,
+      "label": "2017 AlphaZero",
+      "place": "below",
+      "article_route": "#/article/alphazero-and-modern-chess-engines-2017",
+      "era": "2000-2026"
+    },
+    {
+      "id": "wch-2024",
+      "entity_id": "event.world-chess-championship-2024",
+      "year": 2024,
+      "label": "2024 Gukesh–Ding",
+      "place": "above",
+      "article_route": "#/article/world-chess-championship-2024",
+      "era": "2000-2026"
+    },
+    {
+      "id": "gukesh-2026",
+      "entity_id": "person.dommaraju-gukesh",
+      "year": 2026,
+      "label": "2026 Sindarov–Gukesh",
+      "place": "below",
+      "article_route": "#/article/dommaraju-gukesh",
+      "era": "2000-2026"
+    }
+  ]
+}

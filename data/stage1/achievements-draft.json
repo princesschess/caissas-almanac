@@ -1,0 +1,1054 @@
+{
+  "schema_version": "1.1",
+  "generated_at": "2026-12-25",
+  "editorial_policy": "Chessopedia Stage 1 Achievements & Institutional Milestones Showcase — zero invented dates, scores, ages, ratings, or URLs; every entry cross-checked against at least two reputable sources, with formula-dependent figures and scholarly nuances explicitly documented. Cleanly separated from capped Stage 1 seed files; not published or deployed externally.",
+  "centerpiece_slug": "sofia-polgar-rome-1989",
+  "summary_counts": {
+    "total_entries": 18,
+    "individual_achievements": 12,
+    "institutional_milestones": 6,
+    "by_category": {
+      "tournament_performance": 2,
+      "world_record": 8,
+      "career_milestone": 2,
+      "institutional_milestone": 6
+    }
+  },
+  "achievements": [
+    {
+      "slug": "sofia-polgar-rome-1989",
+      "title": "Sofia Polgár's \"Sack of Rome\" (Magistrale di Roma, 1989)",
+      "category": "tournament_performance",
+      "date": "1989-02",
+      "year": 1989,
+      "person_or_subject": {
+        "slug": "sofia-polgar",
+        "name": "Sofia Polgár",
+        "aliases": [
+          "Sofia Polgar",
+          "Zsofia Polgar",
+          "Zsófia Polgár",
+          "Sack of Rome 1989",
+          "Magistrale di Roma 1989"
+        ],
+        "stage1_seed_connection": [
+          "sofia-polgar",
+          "budapest"
+        ]
+      },
+      "verified_figures": {
+        "score": "8.5/9",
+        "wins": 8,
+        "draws": 1,
+        "losses": 0,
+        "rounds": 9,
+        "age_at_event": "14 years, 3 months (born 1974-11-02; tournament concluded February 1989)",
+        "starting_fide_rating": 2295,
+        "grandmasters_faced": 5,
+        "grandmasters_defeated": [
+          "Sam Palatnik",
+          "Alexander Chernin",
+          "Mihai Suba",
+          "Yuri Razuvaev"
+        ],
+        "grandmaster_drawn": "Sergey Dolmatov (Round 9)",
+        "rated_opposition_breakdown": "6.5/7 against rated opposition averaging ~2500 (5 GMs and 2 IMs), plus 2 wins against unrated/lower-rated opponents in Rounds 1–2 (per eyewitness GM Jon Levitt in The Spectator, 4 March 1989)",
+        "performance_rating_estimates": {
+          "new_in_chess": 2879,
+          "spectator_eyewitness_jon_levitt": 2930,
+          "sofia_polgar_site": "over 2900",
+          "scholarly_note": "Formula-dependent figure: estimates range from 2879 (New in Chess) to ~2930 (Jon Levitt, calculating 6.5/7 against 2500 average rated opposition) depending on the Elo conversion formula and how the two unrated early-round opponents are handled."
+        }
+      },
+      "summary": "In February 1989, fourteen-year-old Hungarian prodigy Sofia Polgár stunned the international chess world at the Magistrale di Roma open tournament, scoring an unbeaten 8.5 out of 9 [CIT-SP-01, CIT-SP-02]. Entering with a FIDE rating of 2295 [CIT-SP-02], she won her first two games and then defeated four grandmasters in succession—Sam Palatnik, Alexander Chernin, Mihai Suba, and Yuri Razuvaev—before drawing Soviet GM Sergey Dolmatov in the final round [CIT-SP-01]. Eyewitness British grandmaster Jon Levitt reported in The Spectator that her 6.5/7 against rated opposition averaging 2500 equated to a 2930 Elo performance, while New in Chess calculated a 2879 performance rating [CIT-SP-02, CIT-SP-03].",
+      "historical_significance": "Dubbed \"The Sack of Rome\" in the chess press, Sofia Polgár's 1989 triumph remains one of the most astonishing single-tournament upsets and open-tournament performances in chess history.",
+      "citations": [
+        {
+          "id": "CIT-SP-01",
+          "author": "Sofia Polgár",
+          "title": "Rome Performance",
+          "publication": "Sofia Polgar Official Website",
+          "date": "2022-09-29",
+          "url": "https://sofiapolgar.com/chess-page/rome-performance/",
+          "access_date": "2026-12-25",
+          "locator": "First-party account listing 8.5/9 score, 5 GM opponents (Palatnik, Chernin, Suba, Razuvaev, Dolmatov), and >2900 performance rating."
+        },
+        {
+          "id": "CIT-SP-02",
+          "author": "Raymond Keene (quoting eyewitness GM Jon Levitt)",
+          "title": "Chess: Supergirl",
+          "publication": "The Spectator",
+          "date": "1989-03-04",
+          "url": "https://archive.spectator.co.uk/article/4th-march-1989/41/chess",
+          "access_date": "2026-12-25",
+          "locator": "Page 41; contemporary primary report citing 8.5/9, starting rating 2295, 5 GMs + 2 IMs, 6.5/7 vs 2500 average rated opposition (~2930 Elo performance)."
+        },
+        {
+          "id": "CIT-SP-03",
+          "author": "Wikipedia contributors",
+          "title": "Sofia Polgar",
+          "publication": "Wikipedia",
+          "date": "2026",
+          "url": "https://en.wikipedia.org/wiki/Sofia_Polgar",
+          "access_date": "2026-12-25",
+          "locator": "Biographical section citing birth date (November 2, 1974), 8.5/9 score, and New in Chess 2879 performance rating."
+        }
+      ]
+    },
+    {
+      "slug": "judit-polgar-youngest-gm-1991",
+      "title": "Judit Polgár Becomes the Youngest Grandmaster in History (1991)",
+      "category": "world_record",
+      "date": "1991-12",
+      "year": 1991,
+      "person_or_subject": {
+        "slug": "judit-polgar",
+        "name": "Judit Polgár",
+        "aliases": [
+          "Judit Polgar",
+          "Polgar Judit",
+          "Polgár Judit"
+        ],
+        "stage1_seed_connection": [
+          "judit-polgar",
+          "budapest"
+        ]
+      },
+      "verified_figures": {
+        "birth_date": "1976-07-23",
+        "achievement_date_range": "December 1991 (final round of 1991 Hungarian National Championship, Budapest; Dec 20–22, 1991)",
+        "exact_age_verified": "15 years, 4 months, 27–29 days (1976-07-23 to 1991-12-20 = 15y 4m 27d; to 1991-12-22 = 15y 4m 29d)",
+        "previous_record_holder": "Bobby Fischer (15 years, 6 months, 1 day in September 1958)",
+        "margin_over_previous_record": "Approximately 1 month younger than Bobby Fischer's 33-year-old record",
+        "female_gm_milestone": "Fourth woman overall to earn the full FIDE Grandmaster title (and first woman to hold the overall youngest-ever GM record)",
+        "scholarly_note": "FIDE and Wikipedia report Judit Polgár's age as 15 years and 4 months; in a retrospective social post she recalled defeating Tibor Tolnai in the final round on 22 December 1991 and rounded the age to '15 years and 5 months'. Exact calendar arithmetic from 23 July 1976 to 22 December 1991 is 15 years, 4 months, and 29 days."
+      },
+      "summary": "In December 1991, Judit Polgár won the Hungarian National Championship in Budapest to secure her final Grandmaster norm and break Bobby Fischer's 33-year-old record as the youngest Grandmaster in chess history [CIT-JP1-01, CIT-JP1-03]. Born on July 23, 1976, she achieved the title at 15 years and 4 months (27–29 days depending on the exact final-round date in late December), roughly one month younger than Fischer in 1958 [CIT-JP1-02, CIT-JP1-03]. She simultaneously became the fourth woman ever to earn the full FIDE Grandmaster title, following Nona Gaprindashvili, Maia Chiburdanidze, and her own older sister Susan Polgár earlier that same year [CIT-JP1-03].",
+      "historical_significance": "By shattering one of chess's most iconic prodigy records in an open national championship, Judit Polgár permanently reshaped expectations for women competing at the highest levels of world chess.",
+      "citations": [
+        {
+          "id": "CIT-JP1-01",
+          "author": "FIDE Commission for Women's Chess",
+          "title": "Judit Polgar",
+          "publication": "FIDE Commission for Women's Chess",
+          "date": "2023",
+          "url": "https://wom.fide.com/judit-polgar/",
+          "access_date": "2026-12-25",
+          "locator": "Profile confirming 1991 GM title at 15 years and 4 months, breaking Bobby Fischer's record."
+        },
+        {
+          "id": "CIT-JP1-02",
+          "author": "International Chess Federation (FIDE)",
+          "title": "Judit Polgar turns 50: Celebrating a chess legend",
+          "publication": "FIDE Official Website",
+          "date": "2026-07-23",
+          "url": "https://www.fide.com/judit-polgar-turns-50-celebrating-a-chess-legend/",
+          "access_date": "2026-12-25",
+          "locator": "Confirms birth date (23 July 1976) and GM title at 15 years and 4 months."
+        },
+        {
+          "id": "CIT-JP1-03",
+          "author": "Wikipedia contributors",
+          "title": "Judit Polgár",
+          "publication": "Wikipedia",
+          "date": "2026",
+          "url": "https://en.wikipedia.org/wiki/Judit_Polg%C3%A1r",
+          "access_date": "2026-12-25",
+          "locator": "Section 'Grandmaster' confirming December 1991 Hungarian National Championship victory and fourth female GM milestone."
+        }
+      ]
+    },
+    {
+      "slug": "judit-polgar-world-top-10-peak-2735",
+      "title": "Judit Polgár Reaches World No. 8 and Peak 2735 FIDE Rating",
+      "category": "career_milestone",
+      "date": "2004-01 / 2005-07",
+      "year": "2004–2005",
+      "person_or_subject": {
+        "slug": "judit-polgar",
+        "name": "Judit Polgár",
+        "aliases": [
+          "Judit Polgar",
+          "Polgar Judit",
+          "Polgár Judit"
+        ],
+        "stage1_seed_connection": [
+          "judit-polgar",
+          "budapest",
+          "polgar-kasparov-moscow2002",
+          "polgar-spassky-budapest1993"
+        ]
+      },
+      "verified_figures": {
+        "peak_fide_rating": 2735,
+        "peak_rating_date": "2005-07 (July 2005 FIDE rating list)",
+        "peak_world_ranking": 8,
+        "peak_ranking_date": "2004-01 (January 2004 FIDE rating list; also ranked No. 8 in 2005)",
+        "first_top_10_appearance": "1996 (per FIDE Commission for Women's Chess)",
+        "consecutive_years_womens_world_no_1": 26,
+        "womens_no_1_span": "January 1989 to March 2015 (retired from competitive chess August 13, 2014)",
+        "world_championship_milestone": "Only woman to compete in the final stage of a World Chess Championship (San Luis 2005)"
+      },
+      "summary": "Competing almost exclusively in open super-tournaments, Judit Polgár became the only woman in chess history to break 2700 Elo and enter the FIDE World Top 10 [CIT-JP2-01, CIT-JP2-03]. She reached a peak world ranking of No. 8 in 2004 and achieved an all-time female peak FIDE rating of 2735 on the July 2005 rating list [CIT-JP2-01, CIT-JP2-02, CIT-JP2-03]. Across her career she held the Women's World No. 1 ranking continuously from January 1989 until her retirement in August 2014 (remaining listed through March 2015), competed in the 2005 FIDE World Championship final tournament, and scored victories over World Champions including Garry Kasparov, Anatoly Karpov, Boris Spassky, Viswanathan Anand, and Magnus Carlsen [CIT-JP2-02, CIT-JP2-03].",
+      "historical_significance": "More than two decades after her peak, Judit Polgár's 2735 rating and World No. 8 ranking remain unmatched benchmarks in women's chess history.",
+      "citations": [
+        {
+          "id": "CIT-JP2-01",
+          "author": "FIDE Commission for Women's Chess",
+          "title": "Judit Polgar",
+          "publication": "FIDE Commission for Women's Chess",
+          "date": "2023",
+          "url": "https://wom.fide.com/judit-polgar/",
+          "access_date": "2026-12-25",
+          "locator": "Confirms only woman in world top 10, only woman over 2700, peak No. 8 (2004), peak rating 2735 (2005), and 2005 World Championship participation."
+        },
+        {
+          "id": "CIT-JP2-02",
+          "author": "International Chess Federation (FIDE)",
+          "title": "Judit Polgar turns 50: Celebrating a chess legend",
+          "publication": "FIDE Official Website",
+          "date": "2026-07-23",
+          "url": "https://www.fide.com/judit-polgar-turns-50-celebrating-a-chess-legend/",
+          "access_date": "2026-12-25",
+          "locator": "Confirms peak rating 2735, world No. 8 ranking, and victories over Kasparov, Karpov, Anand, Spassky, and Carlsen."
+        },
+        {
+          "id": "CIT-JP2-03",
+          "author": "Wikipedia contributors",
+          "title": "Judit Polgár",
+          "publication": "Wikipedia",
+          "date": "2026",
+          "url": "https://en.wikipedia.org/wiki/Judit_Polg%C3%A1r",
+          "access_date": "2026-12-25",
+          "locator": "Infobox and lead confirming 2735 (July 2005), No. 8 (January 2004), and 26 consecutive years as Women's No. 1 (Jan 1989 – Mar 2015)."
+        }
+      ]
+    },
+    {
+      "slug": "susan-polgar-gm-norms-and-triple-crown",
+      "title": "Susan Polgár Breaks the Grandmaster Norm Barrier and Wins the Women's Triple Crown",
+      "category": "career_milestone",
+      "date": "1986 / 1996",
+      "year": "1986–1996",
+      "person_or_subject": {
+        "slug": "susan-polgar",
+        "name": "Susan Polgár",
+        "aliases": [
+          "Susan Polgar",
+          "Zsuzsa Polgar",
+          "Zsuzsa Polgár",
+          "Polgar Zsuzsa",
+          "Polgár Zsuzsa"
+        ],
+        "stage1_seed_connection": [
+          "susan-polgar",
+          "budapest"
+        ]
+      },
+      "verified_figures": {
+        "birth_date": "1969-04-19",
+        "womens_world_no_1_age": "Age 15 (1984)",
+        "mens_world_championship_qualification": "1986 (first woman to qualify for the Men's World Championship cycle; barred from participating by FIDE on the basis of gender)",
+        "grandmaster_title_date": "January 1991 (first woman to earn the full FIDE Grandmaster title through standard tournament norms and rating; third female GM overall)",
+        "womens_world_championship_title": "1996 (defeated Xie Jun)",
+        "triple_crown": "Women's World Champion in Classical, Rapid, and Blitz chess",
+        "olympiad_team_golds_with_hungary": [
+          1988,
+          1990
+        ]
+      },
+      "summary": "Susan Polgár repeatedly broke institutional gender barriers in international chess during the 1980s and 1990s [CIT-ZSP-01, CIT-ZSP-02]. After reaching Women's World No. 1 at age 15 in 1984, she became the first woman to qualify for the Men's World Championship cycle in 1986—though FIDE refused to allow her to compete because of her gender [CIT-ZSP-01]. In January 1991 she became the first woman to earn the full FIDE Grandmaster title via standard tournament norms and rating requirements, and she went on to capture the Women's World Chess Championship in 1996 (defeating Xie Jun) as part of the Women's World Triple Crown in classical, rapid, and blitz chess, alongside leading Hungary with her sisters to Olympiad gold medals in 1988 and 1990 [CIT-ZSP-01, CIT-ZSP-02].",
+      "historical_significance": "By earning the Grandmaster title through open tournament norms and challenging FIDE's gender restrictions, Susan Polgár blazed the path for her younger sisters and generations of female grandmasters.",
+      "citations": [
+        {
+          "id": "CIT-ZSP-01",
+          "author": "FIDE Commission for Women's Chess",
+          "title": "Susan Polgar",
+          "publication": "FIDE Commission for Women's Chess",
+          "date": "2023",
+          "url": "https://wom.fide.com/susan-polgar/",
+          "access_date": "2026-12-25",
+          "locator": "Confirms World #1 at 15 (1984), 1986 Men's World Championship qualification and gender bar, 1991 GM title by norms and rating, and Triple Crown."
+        },
+        {
+          "id": "CIT-ZSP-02",
+          "author": "The Editors of Encyclopædia Britannica",
+          "title": "Susan Polgar",
+          "publication": "Encyclopædia Britannica",
+          "date": "2026",
+          "url": "https://www.britannica.com/biography/Susan-Polgar",
+          "access_date": "2026-12-25",
+          "locator": "Confirms birth date (April 19, 1969), 1991 International Grandmaster title, 1988 & 1990 Olympiad gold medals, and 1996 Women's World Championship win over Xie Jun."
+        }
+      ]
+    },
+    {
+      "slug": "emanuel-lasker-27-year-reign",
+      "title": "Emanuel Lasker's 27-Year World Championship Reign and New York 1924 Triumph",
+      "category": "world_record",
+      "date": "1894-05-26 / 1921-04-28",
+      "year": "1894–1921",
+      "person_or_subject": {
+        "slug": "emanuel-lasker",
+        "name": "Emanuel Lasker",
+        "aliases": [
+          "Emanuel Lasker",
+          "Dr. Emanuel Lasker"
+        ],
+        "stage1_seed_connection": [
+          "emanuel-lasker",
+          "new-york-1924",
+          "hotel-alamac",
+          "alekhine-lasker-ny1924",
+          "capablanca-lasker-ny1924"
+        ]
+      },
+      "verified_figures": {
+        "birth_date": "1868-12-24",
+        "reign_start": "1894-05-26 (defeated Wilhelm Steinitz +10 -5 =4)",
+        "reign_end": "1921-04-28 (resigned Havana match to José Raúl Capablanca after 14 games; Lasker announced resignation April 27/28, 1921)",
+        "exact_reign_duration": "26 years, 11 months, 2 days (universally cited as a 27-year reign—the longest in World Chess Championship history)",
+        "new_york_1924_score": "16/20 (1st place, 1.5 points ahead of reigning World Champion Capablanca)",
+        "age_at_new_york_1924_finish": "55 years, 3 months, 25 days (1868-12-24 to 1924-04-18)"
+      },
+      "summary": "German mathematician and chess master Emanuel Lasker held the World Chess Championship longer than any player in history, winning the crown from Wilhelm Steinitz on May 26, 1894, and retaining it until his resignation in Havana against José Raúl Capablanca in April 1921—a reign of 26 years and 11 months universally remembered as his 27-year reign [CIT-EL-01, CIT-EL-02]. Even after losing the title, Lasker proved his enduring competitive mastery at the 1924 New York International Tournament, winning first place at age 55 with an extraordinary 16/20 ahead of both Capablanca and Alexander Alekhine [CIT-EL-01].",
+      "historical_significance": "Lasker's 27-year title reign remains the longest in World Chess Championship history, and his practical, psychological approach to the game bridged the classical and modern eras of chess.",
+      "citations": [
+        {
+          "id": "CIT-EL-01",
+          "author": "The Editors of Encyclopædia Britannica",
+          "title": "Emanuel Lasker",
+          "publication": "Encyclopædia Britannica",
+          "date": "2026",
+          "url": "https://www.britannica.com/biography/Emanuel-Lasker",
+          "access_date": "2026-12-25",
+          "locator": "Confirms 1894–1921 27-year World Championship reign, birth date (Dec 24, 1868), and New York 1924 triumph."
+        },
+        {
+          "id": "CIT-EL-02",
+          "author": "Edward Winter",
+          "title": "Lasker on the 1921 World Championship Match",
+          "publication": "Chess Notes / ChessHistory.com",
+          "date": "2026",
+          "url": "https://www.chesshistory.com/winter/extra/laskerhavana.html",
+          "access_date": "2026-12-25",
+          "locator": "Primary historical documentation of the 1921 Havana World Championship match and Lasker's April 1921 resignation."
+        }
+      ]
+    },
+    {
+      "slug": "capablanca-63-game-unbeaten-streak",
+      "title": "José Raúl Capablanca's Eight-Year, 63-Game Unbeaten Streak (1916–1924)",
+      "category": "world_record",
+      "date": "1916-02-10 / 1924-03-22",
+      "year": "1916–1924",
+      "person_or_subject": {
+        "slug": "jose-raul-capablanca",
+        "name": "José Raúl Capablanca",
+        "aliases": [
+          "Jose Raul Capablanca",
+          "José Raúl Capablanca",
+          "Capablanca"
+        ],
+        "stage1_seed_connection": [
+          "jose-raul-capablanca",
+          "new-york-1924",
+          "hotel-alamac",
+          "reti-capablanca-ny1924",
+          "reti-opening"
+        ]
+      },
+      "verified_figures": {
+        "unbeaten_games": 63,
+        "wins": 40,
+        "draws": 23,
+        "losses": 0,
+        "calendar_span": "8 years, 1 month, 12 days (1916-02-10 to 1924-03-22; 8 years, 1 month, 11 days if dated to March 21)",
+        "preceding_loss": "Oscar Chajes (New York 1916, February 10, 1916)",
+        "streak_ending_loss": "Richard Réti (New York 1924, Round 5, March 22, 1924)",
+        "notable_events_included": "1921 World Championship match vs. Emanuel Lasker (+4 -0 =10) and London 1922",
+        "scholarly_note": "Applies to serious tournament and match games (excluding casual/exhibition play). Some secondary sources list the Réti game date as March 21, 1924, while Round 5 of New York 1924 was played March 22, 1924. Historian Edward Winter (Chess Notes 7097) also documented that later books exaggerated the New York Times headline following Capablanca's defeat."
+      },
+      "summary": "Between February 10, 1916—when he lost to Oscar Chajes at the Rice Memorial in New York—and Round 5 of the New York 1924 International Tournament, Cuban World Champion José Raúl Capablanca did not lose a single serious tournament or match game [CIT-JRC-01, CIT-JRC-03]. Across more than eight years he compiled 63 consecutive unbeaten games, scoring 40 wins and 23 draws, including his undefeated 1921 World Championship match victory over Emanuel Lasker [CIT-JRC-03]. The streak finally ended when Richard Réti defeated him with the hypermodern Réti Opening (1.Nf3) at the Hotel Alamac in March 1924 [CIT-JRC-01, CIT-JRC-02].",
+      "historical_significance": "Capablanca's eight-year invincibility earned him his reputation as the \"Chess Machine\" and stood for decades as the classic benchmark of elite invulnerability.",
+      "citations": [
+        {
+          "id": "CIT-JRC-01",
+          "author": "The Editors of Encyclopædia Britannica",
+          "title": "José Raúl Capablanca",
+          "publication": "Encyclopædia Britannica",
+          "date": "2026",
+          "url": "https://www.britannica.com/biography/Jose-Raul-Capablanca",
+          "access_date": "2026-12-25",
+          "locator": "Biographical overview confirming Capablanca's 1916–1924 unbeaten run and defeat by Réti at New York 1924."
+        },
+        {
+          "id": "CIT-JRC-02",
+          "author": "Edward Winter",
+          "title": "Chess in 1924 (Chess Notes 7097)",
+          "publication": "ChessHistory.com",
+          "date": "2026",
+          "url": "https://www.chesshistory.com/winter/extra/1924.html",
+          "access_date": "2026-12-25",
+          "locator": "CN 7097 examining contemporary New York Times reporting of Capablanca's loss to Réti at New York 1924."
+        },
+        {
+          "id": "CIT-JRC-03",
+          "author": "Wikipedia contributors",
+          "title": "José Raúl Capablanca",
+          "publication": "Wikipedia",
+          "date": "2026",
+          "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Ra%C3%BAl_Capablanca",
+          "access_date": "2026-12-25",
+          "locator": "Career statistics section confirming 63 unbeaten serious games (40 wins, 23 draws) between Chajes (10 Feb 1916) and Réti (March 1924)."
+        }
+      ]
+    },
+    {
+      "slug": "alekhine-san-remo-1930",
+      "title": "Alexander Alekhine's Dominant 14/15 Victory at San Remo 1930",
+      "category": "tournament_performance",
+      "date": "1930-01-16 / 1930-02-04",
+      "year": 1930,
+      "person_or_subject": {
+        "slug": "alexander-alekhine",
+        "name": "Alexander Alekhine",
+        "aliases": [
+          "Alexander Alekhine",
+          "Aleksandr Alekhin",
+          "Alexander Aljechin"
+        ],
+        "stage1_seed_connection": [
+          "alexander-alekhine",
+          "new-york-1924",
+          "alekhine-lasker-ny1924"
+        ]
+      },
+      "verified_figures": {
+        "score": "14/15",
+        "percentage_score": "93.3%",
+        "wins": 13,
+        "draws": 2,
+        "losses": 0,
+        "field_size": 16,
+        "margin_of_victory": "3.5 points ahead of 2nd-placed Aron Nimzowitsch (10.5/15)",
+        "venue": "Sanremo Casino, Sanremo, Italy",
+        "tournament_dates": "1930-01-16 to 1930-02-04"
+      },
+      "summary": "At the peak of his World Championship reign, Alexander Alekhine produced one of the most lopsided elite tournament victories in chess history at the 1930 San Remo International Tournament [CIT-AA-01, CIT-AA-02]. Playing in a 16-player round-robin at the Sanremo Casino from January 16 to February 4, 1930, Alekhine crushed a world-class field with 14 points out of 15 (13 wins, 2 draws, and zero losses), finishing 3.5 full points ahead of runner-up Aron Nimzowitsch [CIT-AA-02].",
+      "historical_significance": "San Remo 1930 (followed by Alekhine's similarly dominant victory at Bled 1931) demonstrated an unprecedented gap between a reigning World Champion and the rest of the international elite.",
+      "citations": [
+        {
+          "id": "CIT-AA-01",
+          "author": "The Editors of Encyclopædia Britannica",
+          "title": "Alexander Alekhine",
+          "publication": "Encyclopædia Britannica",
+          "date": "2026",
+          "url": "https://www.britannica.com/biography/Alexander-Alekhine",
+          "access_date": "2026-12-25",
+          "locator": "Biography of Alekhine's World Championship era and 1930s tournament dominance."
+        },
+        {
+          "id": "CIT-AA-02",
+          "author": "Wikipedia contributors",
+          "title": "San Remo 1930 chess tournament",
+          "publication": "Wikipedia",
+          "date": "2026",
+          "url": "https://en.wikipedia.org/wiki/San_Remo_1930_chess_tournament",
+          "access_date": "2026-12-25",
+          "locator": "Tournament dates (16 Jan – 4 Feb 1930), 16-player round-robin, 14/15 score, and 3.5-point margin over Aron Nimzowitsch."
+        }
+      ]
+    },
+    {
+      "slug": "vera-menchik-womens-world-champion-1927-1944",
+      "title": "Vera Menchik's 17-Year Reign as the First Women's World Chess Champion (1927–1944)",
+      "category": "world_record",
+      "date": "1927 / 1944-06-26",
+      "year": "1927–1944",
+      "person_or_subject": {
+        "slug": "vera-menchik",
+        "name": "Vera Menchik",
+        "aliases": [
+          "Vera Menchik",
+          "Vera Mencikova",
+          "Věra Menčíková",
+          "Vera Francevna Mencikova"
+        ],
+        "stage1_seed_connection": false
+      },
+      "verified_figures": {
+        "birth_date": "1906-02-16",
+        "death_date": "1944-06-26 (killed in a V-1 flying bomb strike in Clapham, London, while still reigning champion)",
+        "reign_length_years": 17,
+        "world_championship_titles_won": 8,
+        "championship_events": "1927 London, 1930 Hamburg (6.5/8), 1931 Prague (8/8), 1933 Folkestone, 1935 Warsaw, 1937 Stockholm, 1937 Semmering match vs. Sonja Graf, 1939 Buenos Aires",
+        "consecutive_championship_wins": "At least 59 consecutive games won in Women's World Championship tournaments"
+      },
+      "summary": "Russian-born Czechoslovak-British master Vera Menchik won the inaugural Women's World Chess Championship in 1927 and never relinquished the title for the rest of her life [CIT-VM-01, CIT-VM-02]. Across 17 years she captured eight Women's World Championship victories—the most in history—including a perfect 8/8 score in Prague 1931 and a streak of at least 59 consecutive wins in Women's World Championship tournaments [CIT-VM-01, CIT-VM-02]. Competing regularly in elite open tournaments as well, she defeated top male masters including future World Champion Max Euwe, inspiring the famous \"Vera Menchik Club\" [CIT-VM-02]. Her reign ended only with her tragic death in a V-1 bomb attack in London on June 26, 1944 [CIT-VM-02].",
+      "historical_significance": "Vera Menchik's 17-year reign and eight championship victories remain the all-time standard of dominance in Women's World Chess Championship history; the Women's Chess Olympiad trophy bears her name.",
+      "citations": [
+        {
+          "id": "CIT-VM-01",
+          "author": "FIDE Commission for Women's Chess",
+          "title": "Vera Menchik",
+          "publication": "FIDE Commission for Women's Chess",
+          "date": "2023",
+          "url": "https://wom.fide.com/vera-menchik/",
+          "access_date": "2026-12-25",
+          "locator": "Confirms first Women's World Champion (1927–1944), longest women's reign in history, and record eight championship wins."
+        },
+        {
+          "id": "CIT-VM-02",
+          "author": "Wikipedia contributors",
+          "title": "Vera Menchik",
+          "publication": "Wikipedia",
+          "date": "2026",
+          "url": "https://en.wikipedia.org/wiki/Vera_Menchik",
+          "access_date": "2026-12-25",
+          "locator": "Confirms birth/death dates (16 Feb 1906 – 26 June 1944), 6.5/8 in 1930, 8/8 in 1931, at least 59 consecutive championship tournament wins, and Vera Menchik Club."
+        }
+      ]
+    },
+    {
+      "slug": "bobby-fischer-20-game-winning-streak-1970-1971",
+      "title": "Bobby Fischer's 20-Game Consecutive Winning Streak (1970–1971)",
+      "category": "world_record",
+      "date": "1970-11 / 1971-09-30",
+      "year": "1970–1971",
+      "person_or_subject": {
+        "slug": "bobby-fischer",
+        "name": "Bobby Fischer",
+        "aliases": [
+          "Bobby Fischer",
+          "Robert James Fischer"
+        ],
+        "stage1_seed_connection": false
+      },
+      "verified_figures": {
+        "official_consecutive_wins": 20,
+        "played_wins_vs_forfeit_note": "19 over-the-board wins + 1 forfeit win against Oscar Panno in the final round of the 1970 Palma de Mallorca Interzonal = 20 official consecutive wins",
+        "breakdown": {
+          "palma_de_mallorca_interzonal_1970": "Final 7 rounds (including 1 forfeit vs. Oscar Panno)",
+          "candidates_quarterfinal_1971": "6–0 vs. Mark Taimanov",
+          "candidates_semifinal_1971": "6–0 vs. Bent Larsen",
+          "candidates_final_1971_game_1": "1–0 vs. Tigran Petrosian (September 30, 1971)"
+        },
+        "streak_ended_by": "Tigran Petrosian (Game 2 of the 1971 Candidates Final, Buenos Aires)"
+      },
+      "summary": "On his march to the 1972 World Chess Championship, American Grandmaster Bobby Fischer assembled an unprecedented 20-game winning streak against top-flight international opposition between late 1970 and September 1971 [CIT-BF-01, CIT-BF-02]. After sweeping his final seven rounds of the 1970 Palma de Mallorca Interzonal (including a final-round forfeit win against Oscar Panno), Fischer stunned the chess world with back-to-back 6–0 whitewashes of Mark Taimanov and Bent Larsen in the 1971 Candidates matches, then defeated former World Champion Tigran Petrosian in Game 1 of the Candidates Final on September 30, 1971, before Petrosian halted the streak in Game 2 [CIT-BF-02].",
+      "historical_significance": "Fischer's back-to-back 6–0 Candidates sweeps and 20-game winning run remain unmatched in World Championship qualifying history.",
+      "citations": [
+        {
+          "id": "CIT-BF-01",
+          "author": "The Editors of Encyclopædia Britannica",
+          "title": "Bobby Fischer",
+          "publication": "Encyclopædia Britannica",
+          "date": "2026",
+          "url": "https://www.britannica.com/biography/Bobby-Fischer",
+          "access_date": "2026-12-25",
+          "locator": "Biography covering Fischer's 1970–1971 Interzonal and Candidates dominance."
+        },
+        {
+          "id": "CIT-BF-02",
+          "author": "Wikipedia contributors",
+          "title": "World Chess Championship 1972",
+          "publication": "Wikipedia",
+          "date": "2026",
+          "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1972",
+          "access_date": "2026-12-25",
+          "locator": "1970 Interzonal and 1971 Candidates sections detailing 6–0 vs. Taimanov, 6–0 vs. Larsen, Game 1 vs. Petrosian (Sept 30, 1971), and the 20-game streak."
+        }
+      ]
+    },
+    {
+      "slug": "garry-kasparov-255-months-world-number-one",
+      "title": "Garry Kasparov's Record 255 Months as World No. 1 (1984–2006)",
+      "category": "world_record",
+      "date": "1984-01 / 2006-03",
+      "year": "1984–2006",
+      "person_or_subject": {
+        "slug": "garry-kasparov",
+        "name": "Garry Kasparov",
+        "aliases": [
+          "Garry Kasparov",
+          "Garry Kimovich Kasparov",
+          "Garik Weinstein"
+        ],
+        "stage1_seed_connection": [
+          "judit-polgar",
+          "polgar-kasparov-moscow2002"
+        ]
+      },
+      "verified_figures": {
+        "birth_date": "1963-04-13",
+        "total_months_world_no_1": 255,
+        "first_reached_world_no_1": "1984-01 (rating 2710; then youngest ever)",
+        "peak_fide_rating": 2851,
+        "peak_rating_date": "1999-07 (July 1999 FIDE list; all-time record until 2013)",
+        "youngest_undisputed_world_champion_age": "22 years, 6 months, 27 days (1963-04-13 to 1985-11-09; record stood for 39 years until December 2024)",
+        "consecutive_professional_tournament_victories": 15,
+        "chess_oscars": 11
+      },
+      "summary": "From first claiming the FIDE World No. 1 ranking in January 1984 until his retirement from regular competitive chess in 2005 (remaining listed into 2006), Garry Kasparov spent an all-time record 255 months at the top of the world rating list [CIT-GK-01, CIT-GK-02]. Along the way he became the youngest undisputed World Champion in history at age 22 on November 9, 1985, set a then-record FIDE rating of 2851 in July 1999, won 15 consecutive professional tournaments, and earned 11 Chess Oscars [CIT-GK-02].",
+      "historical_significance": "Kasparov's 255-month reign at World No. 1 set the modern standard for sustained dominance across more than two decades of elite chess.",
+      "citations": [
+        {
+          "id": "CIT-GK-01",
+          "author": "The Editors of Encyclopædia Britannica",
+          "title": "Garry Kasparov",
+          "publication": "Encyclopædia Britannica",
+          "date": "2026",
+          "url": "https://www.britannica.com/biography/Garry-Kasparov",
+          "access_date": "2026-12-25",
+          "locator": "Biographical overview of Kasparov's World Championship reign and sustained No. 1 ranking."
+        },
+        {
+          "id": "CIT-GK-02",
+          "author": "Wikipedia contributors",
+          "title": "Garry Kasparov",
+          "publication": "Wikipedia",
+          "date": "2026",
+          "url": "https://en.wikipedia.org/wiki/Garry_Kasparov",
+          "access_date": "2026-12-25",
+          "locator": "Lead and career sections confirming 255 months as World No. 1, January 1984 debut at 2710, 2851 peak (July 1999), 15 consecutive tournament wins, and 11 Chess Oscars."
+        }
+      ]
+    },
+    {
+      "slug": "magnus-carlsen-125-game-unbeaten-streak-and-2882-peak",
+      "title": "Magnus Carlsen's 125-Game Classical Unbeaten Streak and 2882 Peak FIDE Rating",
+      "category": "world_record",
+      "date": "2014-05 / 2020-10-10",
+      "year": "2014–2020",
+      "person_or_subject": {
+        "slug": "magnus-carlsen",
+        "name": "Magnus Carlsen",
+        "aliases": [
+          "Magnus Carlsen",
+          "Sven Magnus Oen Carlsen",
+          "Sven Magnus Øen Carlsen"
+        ],
+        "stage1_seed_connection": false
+      },
+      "verified_figures": {
+        "birth_date": "1990-11-30",
+        "peak_fide_classical_rating": 2882,
+        "peak_rating_first_reached": "2014-05 (May 2014 FIDE rating list; all-time highest classical FIDE rating)",
+        "classical_unbeaten_streak_games": 125,
+        "streak_start_after_loss": "2018-07-31 (loss to Shakhriyar Mamedyarov, Biel Chess Festival)",
+        "streak_end_loss": "2020-10-10 (loss to Jan-Krzysztof Duda, Round 5, Altibox Norway Chess)",
+        "streak_calendar_span": "2 years, 2 months, 9 days (2018-07-31 to 2020-10-10)",
+        "continuous_world_no_1_since": "2011-07-01"
+      },
+      "summary": "Norwegian five-time World Chess Champion Magnus Carlsen set two of the defining statistical records of modern chess: an all-time peak FIDE classical rating of 2882 (first achieved on the May 2014 list) and a 125-game elite classical unbeaten streak lasting more than two years [CIT-MC-01, CIT-MC-02, CIT-MC-03]. Beginning after his loss to Shakhriyar Mamedyarov at the Biel Chess Festival on July 31, 2018, Carlsen went 125 consecutive classical games without defeat against the world's strongest grandmasters until Polish GM Jan-Krzysztof Duda finally defeated him in Round 5 of Altibox Norway Chess on October 10, 2020 [CIT-MC-01, CIT-MC-02].",
+      "historical_significance": "Carlsen's 2882 rating peak and 125-game unbeaten run—paired with his continuous hold on World No. 1 since July 2011—mark the highest statistical ceiling reached in classical chess.",
+      "citations": [
+        {
+          "id": "CIT-MC-01",
+          "author": "Carlos Alberto Colodro",
+          "title": "Norway Chess: Duda ends Carlsen's streak, Aronian leads",
+          "publication": "ChessBase",
+          "date": "2020-10-11",
+          "url": "https://en.chessbase.com/post/altibox-norway-chess-2020-r5",
+          "access_date": "2026-12-25",
+          "locator": "Round 5 report confirming Duda ended Carlsen's unbeaten streak since Mamedyarov at Biel in July 2018."
+        },
+        {
+          "id": "CIT-MC-02",
+          "author": "Peter Doggers",
+          "title": "Norway Chess Round 5: Duda Ends Carlsen's Unbeaten Streak",
+          "publication": "Chess.com",
+          "date": "2020-10-11",
+          "url": "https://www.chess.com/news/view/2020-norway-chess-round-5-duda-beats-carlsen",
+          "access_date": "2026-12-25",
+          "locator": "Confirms 125 classical games unbeaten ended by Jan-Krzysztof Duda on October 10, 2020."
+        },
+        {
+          "id": "CIT-MC-03",
+          "author": "Wikipedia contributors",
+          "title": "Magnus Carlsen",
+          "publication": "Wikipedia",
+          "date": "2026",
+          "url": "https://en.wikipedia.org/wiki/Magnus_Carlsen",
+          "access_date": "2026-12-25",
+          "locator": "Infobox and lead confirming 2882 peak FIDE rating (May 2014), 125-game elite classical unbeaten record, and continuous World No. 1 since July 1, 2011."
+        }
+      ]
+    },
+    {
+      "slug": "gukesh-youngest-world-champion-2024",
+      "title": "Dommaraju Gukesh Becomes the Youngest Undisputed World Chess Champion (2024)",
+      "category": "world_record",
+      "date": "2024-12-12",
+      "year": 2024,
+      "person_or_subject": {
+        "slug": "dommaraju-gukesh",
+        "name": "Dommaraju Gukesh",
+        "aliases": [
+          "Gukesh Dommaraju",
+          "D. Gukesh",
+          "Gukesh D",
+          "Dommaraju Gukesh"
+        ],
+        "stage1_seed_connection": false
+      },
+      "verified_figures": {
+        "birth_date": "2006-05-29",
+        "achievement_date": "2024-12-12",
+        "exact_age_verified": "18 years, 6 months, 13 days (2006-05-29 to 2024-12-12; often cited as 18 years, 6 months, 14 days inclusive)",
+        "match_score": "7.5–6.5 vs. defending champion Ding Liren (14 games)",
+        "venue": "Singapore",
+        "previous_record_holder": "Garry Kasparov (age 22 in November 1985; record stood for 39 years)"
+      },
+      "summary": "On December 12, 2024, Indian Grandmaster Dommaraju Gukesh defeated defending World Champion Ding Liren 7.5–6.5 in the decisive 14th game of the FIDE World Chess Championship in Singapore [CIT-DG-01, CIT-DG-02]. At 18 years, 6 months, and 13 days old (born May 29, 2006), Gukesh shattered Garry Kasparov's 39-year-old record as the youngest undisputed World Chess Champion in history by nearly four years [CIT-DG-01, CIT-DG-02].",
+      "historical_significance": "Gukesh's victory made him the first teenager ever to win the undisputed World Chess Championship and heralded a new generation of Indian chess prodigies at the summit of the sport.",
+      "citations": [
+        {
+          "id": "CIT-DG-01",
+          "author": "BBC News",
+          "title": "Gukesh Dommaraju: Indian teen, 18, becomes youngest-ever world chess champion",
+          "publication": "BBC News",
+          "date": "2024-12-12",
+          "url": "https://www.bbc.co.uk/news/articles/crl3d5gyxr7o",
+          "access_date": "2026-12-25",
+          "locator": "Report dated 12 December 2024 confirming Gukesh (18) defeated Ding Liren and broke Garry Kasparov's 1985 record (age 22) by four years."
+        },
+        {
+          "id": "CIT-DG-02",
+          "author": "Colin McGourty",
+          "title": "18-Year-Old Gukesh Becomes Youngest-Ever Undisputed Chess World Champion",
+          "publication": "Chess.com",
+          "date": "2024-12-12",
+          "url": "https://www.chess.com/news/view/fide-world-chess-championship-2024-game-14",
+          "access_date": "2026-12-25",
+          "locator": "Game 14 report confirming 7.5–6.5 final score over Ding Liren in Singapore."
+        }
+      ]
+    },
+    {
+      "slug": "fide-founding-paris-1924",
+      "title": "Founding of FIDE (Fédération Internationale des Échecs) in Paris (1924)",
+      "category": "institutional_milestone",
+      "date": "1924-07-20",
+      "year": 1924,
+      "person_or_subject": {
+        "slug": "fide",
+        "name": "FIDE (Fédération Internationale des Échecs)",
+        "aliases": [
+          "FIDE",
+          "Federation Internationale des Echecs",
+          "Fédération Internationale des Échecs",
+          "International Chess Federation",
+          "World Chess Federation",
+          "FIE"
+        ],
+        "stage1_seed_connection": [
+          "new-york-1924"
+        ]
+      },
+      "verified_figures": {
+        "founding_date": "1924-07-20",
+        "founding_location": "Town Hall of the IX Arrondissement, 6 Rue Drouot, Paris, France",
+        "founding_signatories": 15,
+        "first_president": "Alexander Rueb (Netherlands)",
+        "key_organizer": "Pierre Vincent (Secretary of the French Chess Federation)",
+        "occasion": "Final day of the 1924 Paris Olympic chess tournament",
+        "scholarly_note": "Historian Edward Winter documents that during its first year (1924–1925) the federation was systematically called 'FIE' in official documents and press reports before formally adopting the acronym 'FIDE' at the 1925 Congress."
+      },
+      "summary": "On July 20, 1924—just three months after the landmark New York 1924 International Tournament—fifteen delegates gathered at the Town Hall of the IX Arrondissement in Paris (6 Rue Drouot) on the final day of the 1924 Olympic chess tournament to sign the founding proclamation of the Fédération Internationale des Échecs [CIT-FIDE-01]. Organized largely through the efforts of French Chess Federation secretary Pierre Vincent and led by its first president, Dutch jurist Alexander Rueb, the body was initially abbreviated \"FIE\" before adopting the enduring acronym \"FIDE\" in 1925 [CIT-FIDE-01, CIT-FIDE-02].",
+      "historical_significance": "The creation of FIDE established the first durable global governing body for chess, standardizing international rules, titles, ratings, Olympiads, and World Championship cycles.",
+      "citations": [
+        {
+          "id": "CIT-FIDE-01",
+          "author": "International Chess Federation (FIDE)",
+          "title": "FIDE: birthplace and 'parents'",
+          "publication": "FIDE Official Website",
+          "date": "2024",
+          "url": "https://www.fide.com/fide-birthplace-and-parents/",
+          "access_date": "2026-12-25",
+          "locator": "Confirms July 20, 1924 founding date, 6 Rue Drouot (Town Hall of IX Arrondissement, Paris), 15 founding delegates, and Pierre Vincent's role."
+        },
+        {
+          "id": "CIT-FIDE-02",
+          "author": "Edward Winter",
+          "title": "Chess: The History of FIDE",
+          "publication": "Chess Notes / ChessHistory.com",
+          "date": "2026",
+          "url": "https://www.chesshistory.com/winter/extra/fidehistory.html",
+          "access_date": "2026-12-25",
+          "locator": "Documents Alexander Rueb's presidency and primary 1924–1925 evidence showing the initial acronym 'FIE' before 'FIDE' was adopted in 1925."
+        }
+      ]
+    },
+    {
+      "slug": "manhattan-chess-club-1877-2002",
+      "title": "Founding and 124-Year Legacy of the Manhattan Chess Club (1877–2002)",
+      "category": "institutional_milestone",
+      "date": "1877-11-24 / 2002-01",
+      "year": "1877–2002",
+      "person_or_subject": {
+        "slug": "manhattan-chess-club",
+        "name": "Manhattan Chess Club",
+        "aliases": [
+          "Manhattan Chess Club",
+          "MCC New York"
+        ],
+        "stage1_seed_connection": [
+          "new-york-1924",
+          "hotel-alamac",
+          "jose-raul-capablanca",
+          "emanuel-lasker"
+        ]
+      },
+      "verified_figures": {
+        "decision_to_form_date": "1877-11-24 (at Café Logeling, 49 Bowery Street, lower Manhattan)",
+        "first_meeting_date": "1877-12-01 (37 founding members)",
+        "closing_date": "2002-01 (January 2002)",
+        "years_active": 124,
+        "landmark_events_and_figures": "Organized New York 1924 and New York 1927; hosted 1894 Lasker–Steinitz match negotiations; home club of José Raúl Capablanca (joined 1905; suffered fatal stroke there March 7, 1942), Samuel Reshevsky, Arnold Denker, and Bobby Fischer (joined June 1955)."
+      },
+      "summary": "Formed on November 24, 1877 at Café Logeling (49 Bowery Street) and holding its first meeting on December 1, 1877 with 37 members, the Manhattan Chess Club served for 124 years as a cornerstone of American and international chess before closing in January 2002 [CIT-MCC-01, CIT-MCC-02]. At the time of its dissolution it was the second-oldest chess club in the United States [CIT-MCC-02]. Its history intersects directly with chess's greatest champions: Wilhelm Steinitz and Emanuel Lasker negotiated their 1894 World Championship match there, the club organized the legendary New York 1924 and 1927 international tournaments, José Raúl Capablanca joined in 1905 and suffered his fatal stroke while watching a game there on March 7, 1942, and a twelve-year-old Bobby Fischer joined in June 1955 [CIT-MCC-01, CIT-MCC-02].",
+      "historical_significance": "For more than a century, the Manhattan Chess Club was the premier institutional engine of elite tournament chess in New York City and the United States.",
+      "citations": [
+        {
+          "id": "CIT-MCC-01",
+          "author": "Bill Wall",
+          "title": "Manhattan Chess Club - A Quick History",
+          "publication": "Chess.com",
+          "date": "2007",
+          "url": "https://www.chess.com/article/view/manhattan-chess-club---a-quick-history",
+          "access_date": "2026-12-25",
+          "locator": "Confirms Nov 24 & Dec 1, 1877 founding at Café Logeling (37 members), 1894 Lasker–Steinitz negotiations, Capablanca (1905, March 7, 1942), Fischer (1955), and January 2002 closing (124 years)."
+        },
+        {
+          "id": "CIT-MCC-02",
+          "author": "Wikipedia contributors",
+          "title": "Manhattan Chess Club",
+          "publication": "Wikipedia",
+          "date": "2026",
+          "url": "https://en.wikipedia.org/wiki/Manhattan_Chess_Club",
+          "access_date": "2026-12-25",
+          "locator": "Confirms 1877–2002 span, second-oldest US chess club at closure, and organization of New York 1924 and 1927."
+        }
+      ]
+    },
+    {
+      "slug": "marshall-chess-club-1915",
+      "title": "Founding of the Marshall Chess Club and Its Greenwich Village Brownstone (1915–Present)",
+      "category": "institutional_milestone",
+      "date": "1915",
+      "year": "1915–present",
+      "person_or_subject": {
+        "slug": "marshall-chess-club",
+        "name": "Marshall Chess Club",
+        "aliases": [
+          "Marshall Chess Club",
+          "Marshall's Chess Divan",
+          "23 West 10th Street"
+        ],
+        "stage1_seed_connection": [
+          "new-york-1924"
+        ]
+      },
+      "verified_figures": {
+        "founded_year": 1915,
+        "founder": "Grandmaster Frank J. Marshall (U.S. Chess Champion 1909–1936)",
+        "original_venue": "Marshall's Chess Divan at Keene's Chop House, 70 West 36th Street, New York",
+        "incorporated_year": 1922,
+        "permanent_clubhouse_since": 1931,
+        "permanent_address": "23 West 10th Street, Greenwich Village, New York, NY 10011"
+      },
+      "summary": "Founded in 1915 by reigning U.S. Chess Champion Frank J. Marshall as \"Marshall's Chess Divan\" at Keene's Chop House (70 West 36th Street), the Marshall Chess Club was created to give New York players a welcoming European-style chess meeting place [CIT-MAR-01, CIT-MAR-02]. Incorporated in 1922, the club moved in 1931 into its enduring historic brownstone headquarters at 23 West 10th Street in Greenwich Village, where it has operated continuously for nearly a century [CIT-MAR-01, CIT-MAR-02].",
+      "historical_significance": "Following the 2002 closure of the Manhattan Chess Club, the Marshall Chess Club stands as New York City's living monument to classic American chess club culture.",
+      "citations": [
+        {
+          "id": "CIT-MAR-01",
+          "author": "Marshall Chess Club",
+          "title": "About the Marshall Chess Club",
+          "publication": "Marshall Chess Club Official Website",
+          "date": "2026",
+          "url": "https://www.marshallchessclub.org/about",
+          "access_date": "2026-12-25",
+          "locator": "Official history confirming 1915 founding at Keene's Chop House (70 West 36th St.), 1922 incorporation, and 1931 move to 23 West 10th Street."
+        },
+        {
+          "id": "CIT-MAR-02",
+          "author": "ChessBase",
+          "title": "The Marshall Chess Club: Chess Heaven in New York City",
+          "publication": "ChessBase",
+          "date": "2024-08-08",
+          "url": "https://en.chessbase.com/post/the-marshall-chess-club-chess-heaven-in-new-york-city",
+          "access_date": "2026-12-25",
+          "locator": "Confirms Frank Marshall's 1915 founding, U.S. Championship reign (1909–1936), and 1931 Greenwich Village brownstone at 23 West 10th Street."
+        }
+      ]
+    },
+    {
+      "slug": "saint-louis-chess-club-2008",
+      "title": "Opening of the Saint Louis Chess Club (2008)",
+      "category": "institutional_milestone",
+      "date": "2008-07-17",
+      "year": 2008,
+      "person_or_subject": {
+        "slug": "saint-louis-chess-club",
+        "name": "Saint Louis Chess Club",
+        "aliases": [
+          "Saint Louis Chess Club",
+          "St. Louis Chess Club",
+          "STLCC",
+          "Chess Club and Scholastic Center of Saint Louis",
+          "CCSCSL"
+        ],
+        "stage1_seed_connection": false
+      },
+      "verified_figures": {
+        "nonprofit_founded_year": 2007,
+        "official_opening_date": "2008-07-17",
+        "founders": [
+          "Rex Sinquefield",
+          "Dr. Jeanne Cairns Sinquefield"
+        ],
+        "address": "4657 Maryland Avenue, Central West End, St. Louis, Missouri, U.S.",
+        "us_championships_hosted_since": 2009,
+        "sinquefield_cup_launched": 2013,
+        "saint_louis_rapid_and_blitz_launched": 2017,
+        "cairns_cup_launched": 2019
+      },
+      "summary": "Founded as a nonprofit in 2007 by Rex Sinquefield and Dr. Jeanne Cairns Sinquefield (originally as the Chess Club and Scholastic Center of Saint Louis), the Saint Louis Chess Club officially opened its doors on July 17, 2008 at 4657 Maryland Avenue in St. Louis's Central West End [CIT-STL-01, CIT-STL-02]. Beginning in 2009 it became the annual home of the U.S. Chess Championships and U.S. Women's Chess Championships, and went on to launch major international events including the Sinquefield Cup (2013), the Saint Louis Rapid & Blitz (2017), and the Cairns Cup for elite women players (2019) [CIT-STL-01, CIT-STL-02].",
+      "historical_significance": "The Saint Louis Chess Club catalyzed a modern American chess renaissance, turning St. Louis into the institutional and broadcast hub of U.S. championship and Grand Chess Tour play.",
+      "citations": [
+        {
+          "id": "CIT-STL-01",
+          "author": "Saint Louis Chess Club",
+          "title": "Our History",
+          "publication": "Saint Louis Chess Club Official Website",
+          "date": "2026",
+          "url": "https://saintlouischessclub.org/about-us/our-history/",
+          "access_date": "2026-12-25",
+          "locator": "Official timeline confirming 2007 nonprofit founding, July 2008 opening, Rex & Dr. Jeanne Cairns Sinquefield, Sinquefield Cup, 2017 Rapid & Blitz, and 2019 Cairns Cup."
+        },
+        {
+          "id": "CIT-STL-02",
+          "author": "Wikipedia contributors",
+          "title": "Saint Louis Chess Club",
+          "publication": "Wikipedia",
+          "date": "2026",
+          "url": "https://en.wikipedia.org/wiki/Saint_Louis_Chess_Club",
+          "access_date": "2026-12-25",
+          "locator": "Confirms exact July 17, 2008 opening date, 4657 Maryland Avenue address, 2009 U.S. Championships hosting, and 2013 Sinquefield Cup founding."
+        }
+      ]
+    },
+    {
+      "slug": "cafe-de-la-regence-paris",
+      "title": "Café de la Régence in Paris: Two Centuries as Europe's Premier Chess Coffeehouse",
+      "category": "institutional_milestone",
+      "date": "1740 / 1916",
+      "year": "c. 1740–1916",
+      "person_or_subject": {
+        "slug": "cafe-de-la-regence",
+        "name": "Café de la Régence",
+        "aliases": [
+          "Cafe de la Regence",
+          "Café de la Régence",
+          "Regency Cafe",
+          "Cafe de la Place du Palais-Royal"
+        ],
+        "stage1_seed_connection": false
+      },
+      "verified_figures": {
+        "traditional_founding_year_disputed": "Popularly cited as 1681 (as Café de la Place du Palais-Royal), though chess historians question 1681 and place the Régence establishment in the early 18th century",
+        "chess_center_era": "c. 1740s to 1916",
+        "relocations": "Moved temporarily in 1852 to 21 Rue de Richelieu (Hôtel Dodun); moved in 1854 to 161 Rue Saint-Honoré",
+        "converted_to_restaurant": 1910,
+        "chess_players_departed": "1916 (moved to Café de l'Univers)",
+        "famous_patrons_and_masters": [
+          "Legall de Kermeur",
+          "François-André Danican Philidor",
+          "Paul Morphy",
+          "Voltaire",
+          "Jean-Jacques Rousseau",
+          "Denis Diderot",
+          "Benjamin Franklin"
+        ],
+        "scholarly_note": "Sources disagree on the exact original founding year of the coffeehouse (1681 vs. early 1700s / Regency period 1715–1723); its documented emergence as Paris's foremost chess hub dates to the 1740s with Legall de Kermeur and Philidor."
+      },
+      "summary": "Situated near the Palais-Royal in Paris, the Café de la Régence served from the 1740s until World War I as the most celebrated chess coffeehouse in Europe [CIT-REG-01, CIT-REG-02]. While popular tradition dates the café to 1681 (a date chess historians dispute in favor of early 18th-century origins), its fame as a chess mecca began in the 1740s with Legall de Kermeur and François-André Danican Philidor, attracting Enlightenment figures including Voltaire, Rousseau, Diderot, and Benjamin Franklin, and later hosting Paul Morphy's sensational 1858 Paris visit [CIT-REG-01, CIT-REG-02]. After moving to 161 Rue Saint-Honoré in 1854, the venue was converted into a restaurant in 1910, and its resident chess players moved to the Café de l'Univers in 1916 [CIT-REG-01].",
+      "historical_significance": "For nearly two centuries, the Café de la Régence was the cultural hearth of European chess, linking the Enlightenment coffeehouse tradition to the rise of modern international master play.",
+      "citations": [
+        {
+          "id": "CIT-REG-01",
+          "author": "Wikipedia contributors",
+          "title": "Café de la Régence",
+          "publication": "Wikipedia",
+          "date": "2026",
+          "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_de_la_R%C3%A9gence",
+          "access_date": "2026-12-25",
+          "locator": "Documents Palais-Royal origins, 1852 move to 21 Rue de Richelieu, 1854 move to 161 Rue Saint-Honoré, 1910 restaurant conversion, and 1916 departure of chess players."
+        },
+        {
+          "id": "CIT-REG-02",
+          "author": "Sarah Beth (batgirl)",
+          "title": "of Cafés, Politics, Arts and Chess",
+          "publication": "Chess.com",
+          "date": "2011",
+          "url": "https://www.chess.com/article/view/of-cafeacutes-politics-atrs-and-chess",
+          "access_date": "2026-12-25",
+          "locator": "Notes the 1681 founding-date dispute and documents Legall de Kermeur, Philidor (1740s–1755), Voltaire, Rousseau, and Benjamin Franklin at the Régence."
+        }
+      ]
+    },
+    {
+      "slug": "simpsons-in-the-strand-london-1828",
+      "title": "Opening of the Grand Cigar Divan / Simpson's-in-the-Strand in London (1828)",
+      "category": "institutional_milestone",
+      "date": "1828",
+      "year": 1828,
+      "person_or_subject": {
+        "slug": "simpsons-in-the-strand",
+        "name": "Simpson's-in-the-Strand (Grand Cigar Divan)",
+        "aliases": [
+          "Simpsons-in-the-Strand",
+          "Simpson's-in-the-Strand",
+          "Simpson's Divan",
+          "Simpsons Divan",
+          "Grand Cigar Divan"
+        ],
+        "stage1_seed_connection": false
+      },
+      "verified_figures": {
+        "opened_year": 1828,
+        "founder": "Samuel Reiss",
+        "address": "101–102 Strand, London, England",
+        "simpson_partnership_year": 1848,
+        "peak_chess_era": "c. 1840s to mid-1860s (and beyond)",
+        "landmark_game": "The 'Immortal Game' (Adolf Anderssen vs. Lionel Kieseritzky, 1851)"
+      },
+      "summary": "Opened in 1828 by Samuel Reiss at 101–102 Strand as the Grand Cigar Divan, the venue quickly became London's premier home of chess—offering coffee, cigars, newspapers, and comfortable divans to visiting masters and amateurs alike [CIT-SIM-01, CIT-SIM-02]. Joined by caterer John Simpson in 1848 to become Simpson's-in-the-Strand, the Grand Divan stood at the center of Victorian chess during London's golden era of the 1851 and 1862 international tournaments, famously hosting the \"Immortal Game\" between Adolf Anderssen and Lionel Kieseritzky in 1851 [CIT-SIM-01, CIT-SIM-02].",
+      "historical_significance": "As London's counterpart to the Café de la Régence, Simpson's Divan anchored 19th-century British chess and served as the stage for some of the game's most celebrated romantic masterpieces.",
+      "citations": [
+        {
+          "id": "CIT-SIM-01",
+          "author": "Simpson's in the Strand",
+          "title": "History",
+          "publication": "Simpson's in the Strand Official Website",
+          "date": "2026",
+          "url": "https://www.simpsonsinthestrand.co.uk/history/",
+          "access_date": "2026-12-25",
+          "locator": "Official history confirming 1828 opening by Samuel Reiss at 101–102 Strand as Grand Cigar Divan and 1848 Simpson partnership."
+        },
+        {
+          "id": "CIT-SIM-02",
+          "author": "André Schulz",
+          "title": "Chess Tradition Returns to Simpson's",
+          "publication": "ChessBase",
+          "date": "2025-12-25",
+          "url": "https://en.chessbase.com/post/chess-tradition-returns-to-simpson-s",
+          "access_date": "2026-12-25",
+          "locator": "Confirms Simpson's-in-the-Strand as site of the Immortal Game, London's 1851/1862 chess hub, and peak chess era from c. 1840 to the mid-1860s."
+        }
+      ]
+    }
+  ]
+}

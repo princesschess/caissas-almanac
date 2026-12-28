@@ -1,0 +1,47 @@
+{
+  "id": "col.bundled.hastings-1895",
+  "import_id": "pgn-hastings1895-pgnmentor",
+  "import_track": "bundled_vetted_archive",
+  "collection_kind": "tournament",
+  "filename": "Hastings1895.pgn",
+  "title": "Hastings 1895 International Chess Congress",
+  "tournament_id": "catalog.hastings-1895-international-chess-congress",
+  "catalog_id": "catalog.hastings-1895-international-chess-congress",
+  "catalog_slug": "hastings-1895-international-chess-congress",
+  "article_slug": null,
+  "source_name": "PGN Mentor",
+  "source_url": "https://www.pgnmentor.com/events/Hastings1895.pgn",
+  "source_archive": "events/Hastings1895.pgn",
+  "access_verified_date": "2026-12-26",
+  "retrieved": "2026-12-26",
+  "source_license_or_terms": "No explicit license stated; files page says 'available for download, completely free' (checked 2026-12-26); footer 'Copyright © 2025 64 Squares.'",
+  "source_sha256": "a0025e854e468c0d71f628fda083f9f9c37b063c592fecb5efb3aa0abb36c8e9",
+  "source_bytes": 157829,
+  "cleaned_archive_sha256": "3cfc832ff02304e2dea32f492695cf4fde4bfaad2bd45a71e72eaaa34aaafae3",
+  "cleaning_policy_applied": "clean_room_v1",
+  "game_count": 231,
+  "main_event_labels": [
+    "Hastings"
+  ],
+  "main_event_games": null,
+  "rights_note": "Moves and factual headers only; annotations removed.",
+  "rights_status": "facts_only",
+  "annotations_cleared": 0,
+  "bundle_tier": "safe_to_bundle_offline",
+  "attribution_credit_line": "Game scores: Hastings 1895 International Chess Congress tournament file, PGN Mentor (pgnmentor.com), accessed December 26, 2026. Moves and factual headers only.",
+  "provenance": "PGN Mentor (pgnmentor.com); source archive events/Hastings1895.pgn; retrieved 2026-12-26. Raw PGN preserved verbatim.",
+  "notes": [
+    "Round is ? for all 231 games. Rounds are not inferred from file order."
+  ],
+  "stripped_elements_summary": {
+    "stripped_comment_count": 0,
+    "stripped_variation_count": 0,
+    "stripped_nag_count": 0,
+    "stripped_glyph_count": 0,
+    "stripped_tag_count": 0,
+    "replayable": 231,
+    "unreplayable": 0
+  },
+  "encoding": "utf-8",
+  "line_endings": "crlf"
+}

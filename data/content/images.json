@@ -1,0 +1,165 @@
+{
+  "label": "Chessopedia images",
+  "images": [
+    {
+      "id": "IM-01",
+      "stage1_id": "img-ny1924-tartakower-edward-lasker",
+      "entity_id": "source.im-01",
+      "filename": "im-01-tartakower-edward-lasker.jpg",
+      "src": "/assets/im-01-tartakower-edward-lasker.jpg",
+      "alt": "Dr. S. Tartakower & Ed. Lasker",
+      "caption": "Savielly Tartakower and Edward Lasker, participants in the New York 1924 International Chess Tournament (1924; Bain News Service / Library of Congress, ggbain.36710).",
+      "credit": "Dr. S. Tartakower & Ed. Lasker, 1924. Bain News Service, publisher. Library of Congress, Prints & Photographs Division, LC-DIG-ggbain-36710. No known restrictions on publication.",
+      "source_route": "#/source/im-01",
+      "creator": "Unknown photographer; Bain News Service (publisher)",
+      "archive": "Library of Congress, Prints and Photographs Division (digital ID ggbain.36710)",
+      "license": "No known restrictions on publication",
+      "license_url": "https://www.loc.gov/rr/print/res/274_bain.html",
+      "rights_status": "cleared",
+      "publishable": true,
+      "completeness": "verified",
+      "citations": [
+        "IM-01"
+      ],
+      "date": {
+        "start_iso": "1924-04-12",
+        "end_iso": "1924-04-12",
+        "precision": "day",
+        "display_label": "4/12/24"
+      },
+      "sha256": "136b6cd300e0604cf1de798af6e3bb0b9624d8e08dc19f67795ebdf97db9e6f9",
+      "attribution": "Dr. S. Tartakower & Ed. Lasker, 1924. Bain News Service, publisher. Library of Congress, Prints & Photographs Division, LC-DIG-ggbain-36710. No known restrictions on publication.",
+      "source_url": "https://www.loc.gov/pictures/item/2014716859/",
+      "loc_no_warranty_advisory": true,
+      "loc_advisory": "A Library of Congress rights statement is not a legal warranty of public domain."
+    },
+    {
+      "id": "IM-02",
+      "stage1_id": "img-judit-polgar-2013",
+      "entity_id": "source.im-02",
+      "filename": "im-02-judit-polgar-2013.jpg",
+      "src": "/assets/im-02-judit-polgar-2013.jpg",
+      "alt": "Grandmaster Judit Polgár at the European Chess Team Championship in Warsaw",
+      "caption": "Judit Polgár at the European Chess Team Championship in Warsaw, November 8, 2013 (photo: Przemysław Jahr / Wikimedia Commons, CC BY-SA 3.0).",
+      "credit": "Photo by Przemysław Jahr / Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/).",
+      "source_route": "#/source/im-02",
+      "creator": "Przemysław Jahr",
+      "archive": "Wikimedia Commons (Own work)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "rights_status": "cleared",
+      "publishable": true,
+      "completeness": "verified",
+      "citations": [
+        "IM-02"
+      ],
+      "date": {
+        "start_iso": "2013-11-08",
+        "end_iso": "2013-11-08",
+        "precision": "day",
+        "display_label": "November 8, 2013"
+      },
+      "sha256": "190e22b8c33cc6db6b626ccda2dc16b5be0676195a38c529ec9702bc22b7ae61",
+      "attribution": "Photo by Przemysław Jahr / Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/).",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Judit_Polg%C3%A1r_2013.jpg",
+      "loc_no_warranty_advisory": false,
+      "loc_advisory": ""
+    },
+    {
+      "id": "IM-04",
+      "stage1_id": "img-alexander-alekhine-bain",
+      "entity_id": "source.im-04",
+      "filename": "alexander-alekhine-bain.jpg",
+      "src": "/assets/alexander-alekhine-bain.jpg",
+      "alt": "Alexander Alekhine",
+      "caption": "Alexander Alekhine, portrait from the George Grantham Bain Collection (date unrecorded, possibly 1924; Library of Congress, ggbain.36943).",
+      "credit": "George Grantham Bain Collection, Library of Congress Prints and Photographs Division (ggbain.36943). Public domain (US).",
+      "source_route": "#/source/im-04",
+      "creator": "Unknown photographer; George Grantham Bain Collection (Bain News Service)",
+      "archive": "Library of Congress, Prints and Photographs Division (digital ID ggbain.36943)",
+      "license": "Public domain (US)",
+      "license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "rights_status": "cleared",
+      "publishable": true,
+      "completeness": "verified",
+      "citations": [
+        "IM-04"
+      ],
+      "date": {
+        "start_iso": "1924",
+        "end_iso": "1924",
+        "precision": "approximate",
+        "display_label": "Unrecorded date [possibly 1924]"
+      },
+      "sha256": "9b96bd0c77c5aa3d7297c4202a681c7c5c70e6da8887a245aa84aab88f8a3396",
+      "attribution": "George Grantham Bain Collection, Library of Congress Prints and Photographs Division (ggbain.36943). Public domain (US).",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alexandre_Alekhine_01.jpg",
+      "loc_no_warranty_advisory": false,
+      "loc_advisory": ""
+    },
+    {
+      "id": "IM-05",
+      "stage1_id": "img-emanuel-lasker-1929",
+      "entity_id": "source.im-05",
+      "filename": "emanuel-lasker-1929-bundesarchiv.jpg",
+      "src": "/assets/emanuel-lasker-1929-bundesarchiv.jpg",
+      "alt": "Emanuel Lasker (portrait, March 19, 1929)",
+      "caption": "Dr. Emanuel Lasker, photographed on March 19, 1929 (German Federal Archives / Bundesarchiv, Bild 102-00457, CC BY-SA 3.0 de).",
+      "credit": "Bundesarchiv, Bild 102-00457 / Unknown author / CC-BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en).",
+      "source_route": "#/source/im-05",
+      "creator": "Unknown photographer",
+      "archive": "German Federal Archives (Deutsches Bundesarchiv), Bild 102-00457",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "rights_status": "cleared",
+      "publishable": true,
+      "completeness": "verified",
+      "citations": [
+        "IM-05"
+      ],
+      "date": {
+        "start_iso": "1929-03-19",
+        "end_iso": "1929-03-19",
+        "precision": "day",
+        "display_label": "March 19, 1929"
+      },
+      "sha256": "f5c6c0ac7c660670a15e30e1bc0af65ac2393da4f85a4e197dbc7d5a8ab16f30",
+      "attribution": "Bundesarchiv, Bild 102-00457 / Unknown author / CC-BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en).",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-00457,_Emanuel_Lasker.jpg",
+      "loc_no_warranty_advisory": false,
+      "loc_advisory": ""
+    },
+    {
+      "id": "IM-06",
+      "stage1_id": "img-capablanca-ca1909",
+      "entity_id": "source.im-06",
+      "filename": "art-16-capablanca-cuban-chess-champion-ca1909.jpg",
+      "src": "/assets/art-16-capablanca-cuban-chess-champion-ca1909.jpg",
+      "alt": "José Raúl Capablanca, Cuban chess champion, ca. 1909",
+      "caption": "José Raúl Capablanca, Cuban chess champion, ca. 1909. NYWT&S staff photograph, Library of Congress.",
+      "credit": "NYWT&S staff photograph. Library of Congress, Prints and Photographs Division, NYWT&S Collection, LC-DIG-ds-13934. https://www.loc.gov/pictures/item/2020630083/. A Library of Congress rights statement is not a legal warranty of public domain.",
+      "source_route": "#/source/im-06",
+      "creator": "NYWT&S staff photograph (photographer not named)",
+      "archive": "Library of Congress, Prints and Photographs Division; New York World-Telegram and the Sun Newspaper Photograph Collection",
+      "license": "No known copyright restriction",
+      "license_url": "https://www.loc.gov/rr/print/res/076_nyw.html",
+      "rights_status": "cleared",
+      "publishable": true,
+      "completeness": "verified",
+      "citations": [
+        "IM-06"
+      ],
+      "date": {
+        "start_iso": "1909",
+        "end_iso": "1909",
+        "precision": "approximate",
+        "display_label": "ca. 1909"
+      },
+      "sha256": "217855be7acc2e9c9210e7d69578732fead59f18ff3f6bddeace9888d230bcd7",
+      "attribution": "NYWT&S staff photograph. Library of Congress, Prints and Photographs Division, NYWT&S Collection, LC-DIG-ds-13934. https://www.loc.gov/pictures/item/2020630083/. A Library of Congress rights statement is not a legal warranty of public domain.",
+      "source_url": "https://www.loc.gov/pictures/item/2020630083/",
+      "loc_no_warranty_advisory": true,
+      "loc_advisory": "A Library of Congress rights statement is not a legal warranty of public domain."
+    }
+  ]
+}

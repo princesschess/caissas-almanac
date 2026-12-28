@@ -1,0 +1,48 @@
+{
+  "id": "col.bundled.world-championship-1948",
+  "import_id": "pgn-worldchamp1948-pgnmentor",
+  "import_track": "bundled_vetted_archive",
+  "collection_kind": "tournament",
+  "filename": "WorldChamp1948.pgn",
+  "title": "World Chess Championship 1948",
+  "tournament_id": "catalog.world-chess-championship-1948",
+  "catalog_id": "catalog.world-chess-championship-1948",
+  "catalog_slug": "world-chess-championship-1948",
+  "article_slug": null,
+  "source_name": "PGN Mentor",
+  "source_url": "https://www.pgnmentor.com/events/WorldChamp1948.pgn",
+  "source_archive": "events/WorldChamp1948.pgn",
+  "access_verified_date": "2026-12-26",
+  "retrieved": "2026-12-26",
+  "source_license_or_terms": "No explicit license stated; files page says 'available for download, completely free' (checked 2026-12-26); footer 'Copyright © 2025 64 Squares.'",
+  "source_sha256": "3212112223974b4617b1d683667727a612bab18cdfa12991595da55e6848456b",
+  "source_bytes": 34272,
+  "cleaned_archive_sha256": "5b44907d77bfac2d022aa7acb59ddf943f5f25adaf46fb804b178b4e47db6ad1",
+  "cleaning_policy_applied": "clean_room_v1",
+  "game_count": 50,
+  "main_event_labels": [
+    "World Championship 18th"
+  ],
+  "main_event_games": null,
+  "rights_note": "Moves and factual headers only; annotations removed.",
+  "rights_status": "facts_only",
+  "annotations_cleared": 0,
+  "bundle_tier": "safe_to_bundle_offline",
+  "attribution_credit_line": "Game scores: World Chess Championship 1948 tournament file, PGN Mentor (pgnmentor.com), accessed December 26, 2026. Moves and factual headers only.",
+  "provenance": "PGN Mentor (pgnmentor.com); source archive events/WorldChamp1948.pgn; retrieved 2026-12-26. Raw PGN preserved verbatim.",
+  "notes": [
+    "Site tag is NLD/URS for all games; the archive does not say which games were played in The Hague and which in Moscow.",
+    "Closing date 16–17 May 1948: UNVERIFIED / INCOMPLETE because sources differ."
+  ],
+  "stripped_elements_summary": {
+    "stripped_comment_count": 0,
+    "stripped_variation_count": 0,
+    "stripped_nag_count": 0,
+    "stripped_glyph_count": 0,
+    "stripped_tag_count": 0,
+    "replayable": 50,
+    "unreplayable": 0
+  },
+  "encoding": "utf-8",
+  "line_endings": "crlf"
+}

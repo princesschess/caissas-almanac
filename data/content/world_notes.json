@@ -1,0 +1,1173 @@
+{
+  "label": "Meanwhile notes",
+  "notes": [
+    {
+      "id": "mw-1924-coolidge",
+      "title": "Calvin Coolidge Serves as U.S. President",
+      "text": "During the March–April 1924 New York International Chess Tournament, Calvin Coolidge was serving as the 30th President of the United States, having succeeded Warren G. Harding in August 1923 before winning election in his own right in November 1924.",
+      "category": "politics",
+      "relationship_basis": "during the event",
+      "citations": [
+        "WH-02"
+      ],
+      "completeness": "verified",
+      "date": {
+        "start_iso": "1924",
+        "end_iso": "1924",
+        "precision": "year",
+        "display_label": "1924 (in office August 1923–March 1929)"
+      },
+      "entity_ids": [
+        "event.new-york-1924",
+        "place.hotel-alamac"
+      ]
+    },
+    {
+      "id": "mw-1924-macdonald",
+      "title": "Britain's First Labour Government Takes Office",
+      "text": "Two months before play began at the Hotel Alamac, Ramsay MacDonald took office on January 22, 1924 as Britain's first Labour Prime Minister following the inconclusive December 6, 1923 general election.",
+      "category": "politics",
+      "relationship_basis": "same year",
+      "citations": [
+        "WH-03"
+      ],
+      "completeness": "verified",
+      "date": {
+        "start_iso": "1924-01-22",
+        "end_iso": "1924-01-22",
+        "precision": "day",
+        "display_label": "January 22, 1924"
+      },
+      "entity_ids": [
+        "event.new-york-1924"
+      ]
+    },
+    {
+      "id": "mw-1924-chamonix",
+      "title": "First Olympic Winter Games Held in Chamonix",
+      "text": "Weeks before the New York chess masters convened, Chamonix hosted the first Olympic Winter Games, bringing together 312 athletes from 19 countries across 17 medal events (Olympedia records the opening ceremony on January 24 and closing on February 5; IOC materials cite January 25–February 5, 1924).",
+      "category": "sports",
+      "relationship_basis": "same year",
+      "citations": [
+        "WH-13",
+        "WH-04"
+      ],
+      "completeness": "verified",
+      "date": {
+        "start_iso": "1924-01-24",
+        "end_iso": "1924-02-05",
+        "precision": "day",
+        "display_label": "January 24/25 – February 5, 1924"
+      },
+      "entity_ids": [
+        "event.new-york-1924"
+      ]
+    },
+    {
+      "id": "mw-1924-rhapsody",
+      "title": "Premiere of George Gershwin's “Rhapsody in Blue” in New York",
+      "text": "Just over a month before the New York 1924 tournament opened uptown at the Hotel Alamac, George Gershwin's “Rhapsody in Blue” premiered in Manhattan on February 12, 1924 at Aeolian Hall in a concert by Paul Whiteman and his Palais Royal Orchestra.",
+      "category": "culture",
+      "relationship_basis": "same place",
+      "citations": [
+        "WH-14"
+      ],
+      "completeness": "verified",
+      "date": {
+        "start_iso": "1924-02-12",
+        "end_iso": "1924-02-12",
+        "precision": "day",
+        "display_label": "February 12, 1924"
+      },
+      "entity_ids": [
+        "event.new-york-1924",
+        "place.hotel-alamac"
+      ]
+    },
+    {
+      "id": "mw-1924-hubble",
+      "title": "Edwin Hubble's Andromeda Findings Expand the Known Universe",
+      "text": "At the close of 1924, astronomer Edwin Hubble's findings demonstrated that spiral nebulae such as Andromeda (M31) were independent galaxies far beyond the Milky Way, transforming modern cosmology.",
+      "category": "science_technology",
+      "relationship_basis": "same year",
+      "citations": [
+        "WH-15"
+      ],
+      "completeness": "verified",
+      "date": {
+        "start_iso": "1924-12-30",
+        "end_iso": "1924-12-30",
+        "precision": "day",
+        "display_label": "December 30, 1924"
+      },
+      "entity_ids": [
+        "event.new-york-1924"
+      ]
+    },
+    {
+      "id": "mw-1991-www",
+      "title": "The World Wide Web Is Announced Publicly Beyond CERN",
+      "text": "In the same year Susan and Judit Polgár both achieved the Grandmaster title, Tim Berners-Lee's World Wide Web software—originally conceived at CERN in 1989—was announced to external Internet newsgroups in August 1991, followed by the first U.S. web server in December 1991.",
+      "category": "science_technology",
+      "relationship_basis": "same year",
+      "citations": [
+        "WH-07"
+      ],
+      "completeness": "verified",
+      "date": {
+        "start_iso": "1991-08",
+        "end_iso": "1991-12",
+        "precision": "month",
+        "display_label": "August–December 1991"
+      },
+      "entity_ids": [
+        "person.judit-polgar",
+        "person.susan-polgar"
+      ]
+    },
+    {
+      "id": "mw-1991-ussr",
+      "title": "Dissolution of the Soviet Union",
+      "text": "In December 1991—the same month 15-year-old Judit Polgár earned the Grandmaster title—the Soviet Union formally dissolved into independent republics, reshaping European geopolitics and international chess federations.",
+      "category": "politics",
+      "relationship_basis": "same year",
+      "citations": [
+        "WH-08"
+      ],
+      "completeness": "verified",
+      "date": {
+        "start_iso": "1991-12",
+        "end_iso": "1991-12",
+        "precision": "month",
+        "display_label": "December 1991"
+      },
+      "entity_ids": [
+        "person.judit-polgar",
+        "person.susan-polgar"
+      ]
+    },
+    {
+      "id": "mw-2002-euro",
+      "title": "Euro Banknotes and Coins Enter Circulation in Twelve Countries",
+      "text": "On January 1, 2002—the year Judit Polgár defeated Garry Kasparov in Moscow—euro banknotes and coins entered circulation across 12 European countries with a combined population of 308 million. Hungary did not adopt the euro and continued using the forint.",
+      "category": "politics",
+      "relationship_basis": "same year",
+      "citations": [
+        "WH-09"
+      ],
+      "completeness": "verified",
+      "date": {
+        "start_iso": "2002-01-01",
+        "end_iso": "2002-01-01",
+        "precision": "day",
+        "display_label": "January 1, 2002"
+      },
+      "entity_ids": [
+        "person.judit-polgar",
+        "game.judit-kasparov-2002"
+      ]
+    },
+    {
+      "id": "mw-2002-olympics",
+      "title": "XIX Olympic Winter Games Held in Salt Lake City",
+      "text": "Earlier in 2002, Salt Lake City hosted the XIX Olympic Winter Games from February 8 to 24, drawing 2,399 athletes from 77 nations across 78 medal events.",
+      "category": "sports",
+      "relationship_basis": "same year",
+      "citations": [
+        "WH-16"
+      ],
+      "completeness": "verified",
+      "date": {
+        "start_iso": "2002-02-08",
+        "end_iso": "2002-02-24",
+        "precision": "day",
+        "display_label": "February 8–24, 2002"
+      },
+      "entity_ids": [
+        "person.judit-polgar",
+        "game.judit-kasparov-2002"
+      ]
+    },
+    {
+      "id": "mw-2002-oscars",
+      "title": "74th Academy Awards Held at the Kodak Theatre",
+      "text": "On March 24, 2002, the 74th Academy Awards took place at the Kodak Theatre in Hollywood, where Halle Berry won Best Actress (Monster's Ball), Denzel Washington won Best Actor (Training Day), and Sidney Poitier received an Honorary Award.",
+      "category": "culture",
+      "relationship_basis": "same year",
+      "citations": [
+        "WH-10"
+      ],
+      "completeness": "verified",
+      "date": {
+        "start_iso": "2002-03-24",
+        "end_iso": "2002-03-24",
+        "precision": "day",
+        "display_label": "March 24, 2002"
+      },
+      "entity_ids": [
+        "person.judit-polgar",
+        "game.judit-kasparov-2002"
+      ]
+    },
+    {
+      "id": "mw-0600-grand-canal-sui",
+      "title": "Expansion of China's Grand Canal",
+      "text": "Around the early seventh century, the Sui dynasty undertook massive engineering works linking the Yellow and Yangtze river basins into a unified Grand Canal network. The waterway transformed long-distance grain transport, internal trade, and administrative integration across eastern China.",
+      "category": "architecture",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-01"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "0605",
+        "end_iso": "0610",
+        "precision": "year",
+        "display_label": "c. 605–610 CE (year precision)"
+      },
+      "entity_ids": [
+        "topic.legends-and-origins-of-chess"
+      ]
+    },
+    {
+      "id": "mw-0600-brahmagupta-zero",
+      "title": "Flourishing of Indian Mathematics and Astronomy",
+      "text": "During the late sixth and early seventh centuries, northern Indian scholarship produced landmark advances in positional arithmetic and planetary calculation, culminating in Brahmagupta's Brāhmasphuṭasiddhānta (628 CE). The same intellectual culture of courtly learning and patterned board games nurtured early chaturanga.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-02"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "0600",
+        "end_iso": "0628",
+        "precision": "year",
+        "display_label": "c. 600–628 CE (year precision)"
+      },
+      "entity_ids": [
+        "topic.legends-and-origins-of-chess"
+      ]
+    },
+    {
+      "id": "mw-1000-ibn-sina-canon",
+      "title": "Golden Age Scholarship in Central Asia and Persia",
+      "text": "Around the turn of the first millennium, scholars such as Ibn Sina (Avicenna) and al-Biruni advanced medicine, optics, and astronomy across Persian and Islamic centers of learning. Long-distance caravan and maritime networks carried scientific manuscripts, textiles, and shatranj westward into Europe.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-03"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1000",
+        "end_iso": "1025",
+        "precision": "year",
+        "display_label": "c. 1000–1025 CE (year precision)"
+      },
+      "entity_ids": [
+        "topic.spread-of-chess-chaturanga-to-europe"
+      ]
+    },
+    {
+      "id": "mw-1000-vinland-voyage",
+      "title": "Norse Exploration Reaches North America",
+      "text": "Near the year 1000 CE, Norse seafarers from Greenland established a temporary settlement at L'Anse aux Meadows in modern Newfoundland, marking the earliest confirmed European presence in North America. Maritime mobility simultaneously connected Scandinavia, Britain, and the Mediterranean where board games rapidly spread.",
+      "category": "exploration",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-04"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1000",
+        "end_iso": "1000",
+        "precision": "year",
+        "display_label": "c. 1000 CE (year precision)"
+      },
+      "entity_ids": [
+        "topic.spread-of-chess-chaturanga-to-europe"
+      ]
+    },
+    {
+      "id": "mw-1283-castilian-scriptoria",
+      "title": "Medieval Translation Culture in Castile",
+      "text": "In the late thirteenth century, the royal scriptorium of Alfonso X in Seville and Toledo compiled legal codes, astronomical tables, and illustrated treatises drawing on Arabic, Hebrew, and Latin sources. That collaborative scholarly environment directly produced the 1283 Libro de los juegos.",
+      "category": "culture",
+      "relationship_basis": "same place",
+      "citations": [
+        "CIT-MW-05"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1283",
+        "end_iso": "1283",
+        "precision": "year",
+        "display_label": "1283 (year precision)"
+      },
+      "entity_ids": [
+        "topic.early-chess-manuscripts"
+      ]
+    },
+    {
+      "id": "mw-1497-da-vinci-last-supper",
+      "title": "Leonardo da Vinci Completes The Last Supper",
+      "text": "As Luis Ramírez de Lucena's chess manual appeared in Salamanca around 1497, Leonardo da Vinci was finishing The Last Supper in Milan. The Italian High Renaissance ushered in new approaches to perspective, geometry, and visual composition across European art.",
+      "category": "arts",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-06"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1495",
+        "end_iso": "1498",
+        "precision": "year",
+        "display_label": "c. 1495–1498 (year precision)"
+      },
+      "entity_ids": [
+        "topic.first-printed-chess-books"
+      ]
+    },
+    {
+      "id": "mw-1497-cabot-voyage",
+      "title": "John Cabot Sails to the North Atlantic Coast",
+      "text": "In summer 1497, Venetian navigator John Cabot sailed from Bristol aboard the Matthew under English sponsorship and reached the coast of North America. Europe's rapid expansion of maritime charts and movable-type printing accelerated the circulation of books, maps, and modern chess rules alike.",
+      "category": "exploration",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-07"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1497-06",
+        "end_iso": "1497-06",
+        "precision": "month",
+        "display_label": "June 1497 (month precision)"
+      },
+      "entity_ids": [
+        "topic.first-printed-chess-books"
+      ]
+    },
+    {
+      "id": "mw-1851-crystal-palace",
+      "title": "The Great Exhibition Opens at the Crystal Palace",
+      "text": "On May 1, 1851, the Great Exhibition opened inside Joseph Paxton's glass-and-iron Crystal Palace in London's Hyde Park, attracting millions of visitors to inspect industrial machinery and global crafts. Howard Staunton intentionally timed the first international chess tournament to welcome visiting players in the same city.",
+      "category": "architecture",
+      "relationship_basis": "same place",
+      "citations": [
+        "CIT-MW-08"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1851-05-01",
+        "end_iso": "1851-10-15",
+        "precision": "day",
+        "display_label": "May 1 – October 15, 1851"
+      },
+      "entity_ids": [
+        "event.london-1851-international-chess-tournament"
+      ]
+    },
+    {
+      "id": "mw-1851-moby-dick",
+      "title": "Herman Melville Publishes Moby-Dick",
+      "text": "In late 1851, Herman Melville's novel Moby-Dick appeared first in London under the title The Whale and shortly afterward in New York. Though modestly received on release, it later became a cornerstone of nineteenth-century maritime literature.",
+      "category": "culture",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-09"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1851-10",
+        "end_iso": "1851-11",
+        "precision": "month",
+        "display_label": "October–November 1851 (month precision)"
+      },
+      "entity_ids": [
+        "event.london-1851-international-chess-tournament"
+      ]
+    },
+    {
+      "id": "mw-1858-transatlantic-cable",
+      "title": "First Transatlantic Telegraph Cable Briefly Operates",
+      "text": "In August 1858, engineers completed the first transatlantic telegraph cable linking Ireland and Newfoundland, briefly cutting message times across the Atlantic from weeks to hours. Although the cable failed after a few weeks, it foreshadowed the instant international press coverage that later tracked world championship matches.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-10"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1858-08",
+        "end_iso": "1858-09",
+        "precision": "month",
+        "display_label": "August–September 1858 (month precision)"
+      },
+      "entity_ids": [
+        "person.paul-morphy"
+      ]
+    },
+    {
+      "id": "mw-1886-statue-of-liberty",
+      "title": "Dedication of the Statue of Liberty in New York Harbor",
+      "text": "In October 1886, months after the opening New York leg of the Steinitz–Zukertort match, the Statue of Liberty was formally dedicated on Bedloe's Island. Designed by Frédéric Auguste Bartholdi with an iron framework by Gustave Eiffel, the monument symbolized growing cultural ties between France and the United States.",
+      "category": "architecture",
+      "relationship_basis": "same place",
+      "citations": [
+        "CIT-MW-11"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1886-10-28",
+        "end_iso": "1886-10-28",
+        "precision": "day",
+        "display_label": "October 28, 1886"
+      },
+      "entity_ids": [
+        "event.world-chess-championship-1886"
+      ]
+    },
+    {
+      "id": "mw-1886-benz-motorwagen",
+      "title": "Karl Benz Patents the Motorwagen",
+      "text": "In January 1886—the same month Steinitz and Zukertort began play in Manhattan—Karl Benz applied in Mannheim for a patent on the three-wheeled Motorwagen, widely considered the first purpose-built internal-combustion automobile. Modern transport and modern championship chess emerged side by side.",
+      "category": "science",
+      "relationship_basis": "during the event",
+      "citations": [
+        "CIT-MW-12"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1886-01-29",
+        "end_iso": "1886-01-29",
+        "precision": "day",
+        "display_label": "January 29, 1886"
+      },
+      "entity_ids": [
+        "event.world-chess-championship-1886"
+      ]
+    },
+    {
+      "id": "mw-1894-ioc-founded",
+      "title": "Founding of the International Olympic Committee",
+      "text": "In June 1894, shortly after Emanuel Lasker captured the world chess title from Wilhelm Steinitz, an international congress organized by Pierre de Coubertin in Paris founded the International Olympic Committee to revive the modern Olympic Games. Organized international sport entered a new institutional era.",
+      "category": "sports",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-13"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1894-06-23",
+        "end_iso": "1894-06-23",
+        "precision": "day",
+        "display_label": "June 23, 1894"
+      },
+      "entity_ids": [
+        "event.world-chess-championship-1894"
+      ]
+    },
+    {
+      "id": "mw-1895-roentgen-xrays",
+      "title": "Wilhelm Röntgen Discovers X-Rays",
+      "text": "In late 1895, German physicist Wilhelm Conrad Röntgen discovered X-rays in Würzburg, quickly transforming medical diagnostics and launching the twentieth-century physics revolution. Earlier that same summer, Harry Nelson Pillsbury stunned Europe by winning the Hastings Congress.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-14"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1895-11-08",
+        "end_iso": "1895-11-08",
+        "precision": "day",
+        "display_label": "November 8, 1895"
+      },
+      "entity_ids": [
+        "event.hastings-1895-international-chess-congress"
+      ]
+    },
+    {
+      "id": "mw-1895-lumiere-cinema",
+      "title": "First Public Cinématographe Screening in Paris",
+      "text": "In December 1895, Auguste and Louis Lumière hosted the first paying public screening of projected motion pictures in Paris. Within decades, newsreels and cinema would carry famous chess matches to audiences far beyond club rooms.",
+      "category": "arts",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-15"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1895-12-28",
+        "end_iso": "1895-12-28",
+        "precision": "day",
+        "display_label": "December 28, 1895"
+      },
+      "entity_ids": [
+        "event.hastings-1895-international-chess-congress"
+      ]
+    },
+    {
+      "id": "mw-1904-st-louis-fair",
+      "title": "St. Louis World's Fair and Olympic Games",
+      "text": "From April to December 1904, the Louisiana Purchase Exposition in St. Louis showcased global engineering, electric lighting, and the first Olympic Games held in North America. That spring, Frank Marshall scored an undefeated triumph over Emanuel Lasker at Cambridge Springs in Pennsylvania.",
+      "category": "culture",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-16"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1904-04-30",
+        "end_iso": "1904-12-01",
+        "precision": "day",
+        "display_label": "April 30 – December 1, 1904"
+      },
+      "entity_ids": [
+        "event.cambridge-springs-1904"
+      ]
+    },
+    {
+      "id": "mw-1914-panama-canal",
+      "title": "Opening of the Panama Canal",
+      "text": "In August 1914, the Panama Canal opened to commercial shipping, linking the Atlantic and Pacific oceans and reshaping global maritime trade. Only months earlier, Lasker, Capablanca, and Alekhine had contested one of the strongest tournaments in chess history at St. Petersburg.",
+      "category": "architecture",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-17"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1914-08-15",
+        "end_iso": "1914-08-15",
+        "precision": "day",
+        "display_label": "August 15, 1914"
+      },
+      "entity_ids": [
+        "event.st-petersburg-1914"
+      ]
+    },
+    {
+      "id": "mw-1921-einstein-nobel",
+      "title": "Einstein's 1921 Nobel Prize in Physics",
+      "text": "Albert Einstein was awarded the 1921 Nobel Prize in Physics (announced in 1922) for his explanation of the photoelectric effect. In spring 1921, Einstein's close acquaintance Emanuel Lasker played José Raúl Capablanca for the world chess title in Havana.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-18"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1921",
+        "end_iso": "1921",
+        "precision": "year",
+        "display_label": "1921 (prize awarded 1922)"
+      },
+      "entity_ids": [
+        "event.world-chess-championship-1921"
+      ]
+    },
+    {
+      "id": "mw-1924-paris-olympics",
+      "title": "Paris Hosts the 1924 Summer Olympic Games",
+      "text": "In July 1924, Paris welcomed athletes from more than forty nations for the Games of the VIII Olympiad. Alongside the Olympic atmosphere, fifteen national chess delegations gathered in Paris to sign the founding charter of FIDE on July 20, 1924.",
+      "category": "sports",
+      "relationship_basis": "same place",
+      "citations": [
+        "CIT-MW-19"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1924-07-05",
+        "end_iso": "1924-07-27",
+        "precision": "day",
+        "display_label": "July 5–27, 1924"
+      },
+      "entity_ids": [
+        "topic.founding-of-fide-1924"
+      ]
+    },
+    {
+      "id": "mw-1927-lindbergh-flight",
+      "title": "Charles Lindbergh Crosses the Atlantic Solo",
+      "text": "In May 1927, Charles Lindbergh flew nonstop from New York to Paris in the Spirit of St. Louis, capturing worldwide headlines and accelerating commercial aviation. Later that year, Alexander Alekhine traveled south to Buenos Aires to challenge José Raúl Capablanca for the world crown.",
+      "category": "exploration",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-20"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1927-05-20",
+        "end_iso": "1927-05-21",
+        "precision": "day",
+        "display_label": "May 20–21, 1927"
+      },
+      "entity_ids": [
+        "event.world-chess-championship-1927"
+      ]
+    },
+    {
+      "id": "mw-1927-solvay-conference",
+      "title": "Fifth Solvay Conference on Quantum Mechanics",
+      "text": "In October 1927, leading physicists including Niels Bohr, Albert Einstein, Marie Curie, and Werner Heisenberg gathered in Brussels to debate the emerging foundations of quantum theory. The conference coincided closely with the 1927 Buenos Aires championship season.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-21"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1927-10-24",
+        "end_iso": "1927-10-29",
+        "precision": "day",
+        "display_label": "October 24–29, 1927"
+      },
+      "entity_ids": [
+        "event.buenos-aires-1927"
+      ]
+    },
+    {
+      "id": "mw-1931-empire-state",
+      "title": "Completion of the Empire State Building",
+      "text": "Opened in Manhattan on May 1, 1931, the 102-story Empire State Building stood as the world's tallest skyscraper for nearly four decades. That autumn, Alexander Alekhine dominated the Bled International Tournament in Yugoslavia by a record margin.",
+      "category": "architecture",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-22"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1931-05-01",
+        "end_iso": "1931-05-01",
+        "precision": "day",
+        "display_label": "May 1, 1931"
+      },
+      "entity_ids": [
+        "event.bled-1931-international-chess-tournament"
+      ]
+    },
+    {
+      "id": "mw-1933-chicago-fair",
+      "title": "Chicago's Century of Progress Exposition",
+      "text": "In summer 1933, Chicago opened the Century of Progress International Exposition celebrating scientific innovation, modernist design, and aviation during a period of economic strain. In the same season, leading national teams met at the Folkestone Chess Olympiad in England.",
+      "category": "culture",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-23"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1933-05-27",
+        "end_iso": "1933-11-12",
+        "precision": "day",
+        "display_label": "May 27 – November 12, 1933"
+      },
+      "entity_ids": [
+        "event.folkestone-1933"
+      ]
+    },
+    {
+      "id": "mw-1935-penguin-books",
+      "title": "Penguin Books Launches Affordable Paperbacks",
+      "text": "In July 1935, Allen Lane launched Penguin Books in London, bringing well-designed paperback editions to a broad public at low cost. Later that year, Dutch mathematician Max Euwe captivated readers worldwide by defeating Alexander Alekhine for the world chess championship.",
+      "category": "culture",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-24"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1935-07-30",
+        "end_iso": "1935-07-30",
+        "precision": "day",
+        "display_label": "July 30, 1935"
+      },
+      "entity_ids": [
+        "event.world-chess-championship-1935"
+      ]
+    },
+    {
+      "id": "mw-1936-turing-paper",
+      "title": "Alan Turing Introduces the Universal Computing Machine",
+      "text": "In 1936, British mathematician Alan Turing submitted his foundational paper 'On Computable Numbers,' outlining the abstract concept of the universal Turing machine. Years later, Turing would also experiment with writing one of the earliest chess-playing algorithms.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-25"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1936",
+        "end_iso": "1936",
+        "precision": "year",
+        "display_label": "1936 (year precision)"
+      },
+      "entity_ids": [
+        "event.nottingham-1936-international-chess-tournament"
+      ]
+    },
+    {
+      "id": "mw-1938-golden-gate-era",
+      "title": "First Nylon Fiber Products and Interwar Radio Broadcasts",
+      "text": "By late 1938, DuPont introduced commercial nylon following years of polymer research, while public radio networks carried live news and cultural programs across Europe and North America. Fittingly, the 1938 AVRO tournament was sponsored by a Dutch broadcasting organization.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-26"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1938",
+        "end_iso": "1938",
+        "precision": "year",
+        "display_label": "1938 (year precision)"
+      },
+      "entity_ids": [
+        "event.avro-1938"
+      ]
+    },
+    {
+      "id": "mw-1946-eniac",
+      "title": "ENIAC Electronic Computer Unveiled",
+      "text": "In February 1946, engineers publicly demonstrated ENIAC at the University of Pennsylvania, marking a milestone in programmable electronic computing. Six months later, international chess returned to the stage in Groningen as Europe began rebuilding after World War II.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-27"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1946-02-14",
+        "end_iso": "1946-02-14",
+        "precision": "day",
+        "display_label": "February 14, 1946"
+      },
+      "entity_ids": [
+        "event.groningen-1946-international-chess-tournament"
+      ]
+    },
+    {
+      "id": "mw-1948-london-olympics",
+      "title": "Post-War Olympic Revival in London",
+      "text": "In summer 1948, London hosted the first Olympic Games in twelve years, symbolizing the cautious renewal of international sporting exchange. Earlier that spring, FIDE revived the World Chess Championship through its five-player tournament in The Hague and Moscow.",
+      "category": "sports",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-28"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1948-07-29",
+        "end_iso": "1948-08-14",
+        "precision": "day",
+        "display_label": "July 29 – August 14, 1948"
+      },
+      "entity_ids": [
+        "event.world-chess-championship-1948"
+      ]
+    },
+    {
+      "id": "mw-1948-shannon-info-theory",
+      "title": "Claude Shannon Publishes Information Theory",
+      "text": "In 1948, Bell Labs researcher Claude Shannon published 'A Mathematical Theory of Communication,' laying the quantitative groundwork for digital data transmission. Shannon soon applied related thinking to chess in his influential 1950 essay on programming a computer to play.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-29"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1948",
+        "end_iso": "1948",
+        "precision": "year",
+        "display_label": "1948 (year precision)"
+      },
+      "entity_ids": [
+        "event.world-chess-championship-1948"
+      ]
+    },
+    {
+      "id": "mw-1953-dna-helix",
+      "title": "Double-Helix Structure of DNA Published",
+      "text": "In April 1953, Nature published James Watson and Francis Crick's structural model of DNA alongside supporting research from Rosalind Franklin and Maurice Wilkins. That autumn, fifteen grandmasters contested the marathon Zürich Candidates Tournament.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-30"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1953-04-25",
+        "end_iso": "1953-04-25",
+        "precision": "day",
+        "display_label": "April 25, 1953"
+      },
+      "entity_ids": [
+        "event.zurich-1953-candidates-tournament"
+      ]
+    },
+    {
+      "id": "mw-1953-everest",
+      "title": "First Confirmed Ascent of Mount Everest",
+      "text": "On May 29, 1953, Edmund Hillary and Tenzing Norgay reached the summit of Mount Everest during a British expedition. Newspapers celebrated the feat as a triumph of endurance and planning—qualities echoed months later in the 28-round test at Zürich.",
+      "category": "exploration",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-31"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1953-05-29",
+        "end_iso": "1953-05-29",
+        "precision": "day",
+        "display_label": "May 29, 1953"
+      },
+      "entity_ids": [
+        "event.zurich-1953-candidates-tournament"
+      ]
+    },
+    {
+      "id": "mw-1960-laser-demo",
+      "title": "First Working Optical Laser Demonstrated",
+      "text": "In May 1960, Theodore Maiman demonstrated the first functioning ruby laser at Hughes Research Laboratories in California, inaugurating technologies that would eventually power fiber-optic networks and optical storage. Weeks earlier, Mikhail Tal won the world chess title from Mikhail Botvinnik in Moscow.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-32"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1960-05-16",
+        "end_iso": "1960-05-16",
+        "precision": "day",
+        "display_label": "May 16, 1960"
+      },
+      "entity_ids": [
+        "event.world-chess-championship-1960"
+      ]
+    },
+    {
+      "id": "mw-1972-munich-olympics",
+      "title": "XX Summer Olympic Games Held in Munich",
+      "text": "As Bobby Fischer and Boris Spassky concluded their match in Reykjavík in late August 1972, global television simultaneously broadcast the Summer Olympic Games from Munich. Live satellite feeds turned international sports and mind-sports alike into shared worldwide spectacles.",
+      "category": "sports",
+      "relationship_basis": "during the event",
+      "citations": [
+        "CIT-MW-33"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1972-08-26",
+        "end_iso": "1972-09-11",
+        "precision": "day",
+        "display_label": "August 26 – September 11, 1972"
+      },
+      "entity_ids": [
+        "event.world-chess-championship-1972"
+      ]
+    },
+    {
+      "id": "mw-1972-apollo-17",
+      "title": "Apollo 17 Completes the Final Crew Lunar Mission",
+      "text": "In December 1972, Apollo 17 astronauts Eugene Cernan and Harrison Schmitt became the last humans to walk on the Moon during the twentieth century, returning the iconic 'Blue Marble' photograph of Earth. That year's global spotlight had also encompassed the Reykjavík championship match.",
+      "category": "exploration",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-34"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1972-12-07",
+        "end_iso": "1972-12-19",
+        "precision": "day",
+        "display_label": "December 7–19, 1972"
+      },
+      "entity_ids": [
+        "event.world-chess-championship-1972"
+      ]
+    },
+    {
+      "id": "mw-1978-voyager-approaches",
+      "title": "Deep-Space Pioneers and the Birth of Home Computing",
+      "text": "In 1978, NASA's Voyager spacecraft cruised steadily toward Jupiter while early consumer microcomputers began entering homes and schools. Around the same time, chess enthusiasts followed the marathon 32-game Karpov–Korchnoi championship match in Baguio City.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-35"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1978",
+        "end_iso": "1978",
+        "precision": "year",
+        "display_label": "1978 (year precision)"
+      },
+      "entity_ids": [
+        "event.world-chess-championship-1978"
+      ]
+    },
+    {
+      "id": "mw-1984-macintosh",
+      "title": "Apple Introduces the Macintosh Personal Computer",
+      "text": "In January 1984, Apple unveiled the Macintosh, bringing graphical user interfaces and mouse-driven navigation into mainstream personal computing. Later that autumn, Anatoly Karpov and Garry Kasparov began their historic five-month marathon in Moscow.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-36"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1984-01-24",
+        "end_iso": "1984-01-24",
+        "precision": "day",
+        "display_label": "January 24, 1984"
+      },
+      "entity_ids": [
+        "event.world-chess-championship-19841985"
+      ]
+    },
+    {
+      "id": "mw-1984-la-olympics",
+      "title": "Los Angeles Hosts the 1984 Summer Olympics",
+      "text": "Between July 28 and August 12, 1984, Los Angeles staged the XXIII Summer Olympic Games, showcasing record television viewership and modern sports broadcasting. Weeks later, the aborted 1984–85 World Chess Championship opened in Moscow.",
+      "category": "sports",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-37"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1984-07-28",
+        "end_iso": "1984-08-12",
+        "precision": "day",
+        "display_label": "July 28 – August 12, 1984"
+      },
+      "entity_ids": [
+        "event.world-chess-championship-19841985"
+      ]
+    },
+    {
+      "id": "mw-1997-mars-pathfinder",
+      "title": "Mars Pathfinder Lands the Sojourner Rover",
+      "text": "Two months after IBM's Deep Blue defeated Garry Kasparov in New York, NASA's Mars Pathfinder mission landed on Mars on July 4, 1997, deploying the small wheeled rover Sojourner. Both milestones captivated the public as demonstrations of rapid advances in autonomous computing and engineering.",
+      "category": "exploration",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-38"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1997-07-04",
+        "end_iso": "1997-07-04",
+        "precision": "day",
+        "display_label": "July 4, 1997"
+      },
+      "entity_ids": [
+        "topic.deep-blue-vs-kasparov-1997"
+      ]
+    },
+    {
+      "id": "mw-1997-guggenheim-bilbao",
+      "title": "Opening of the Guggenheim Museum Bilbao",
+      "text": "In October 1997, Frank Gehry's titanium-clad Guggenheim Museum opened in Bilbao, Spain, designed with advanced aerospace CAD software. Digital tools were simultaneously reshaping architecture, music, journalism, and competitive chess preparation.",
+      "category": "architecture",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-39"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "1997-10-18",
+        "end_iso": "1997-10-18",
+        "precision": "day",
+        "display_label": "October 18, 1997"
+      },
+      "entity_ids": [
+        "topic.deep-blue-vs-kasparov-1997"
+      ]
+    },
+    {
+      "id": "mw-2000-human-genome",
+      "title": "Working Draft of the Human Genome Announced",
+      "text": "In June 2000, scientists from the Human Genome Project and Celera Genomics jointly announced a working draft sequence of the human genome. That autumn in London, Vladimir Kramnik ended Garry Kasparov's fifteen-year classical championship reign.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-40"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "2000-06-26",
+        "end_iso": "2000-06-26",
+        "precision": "day",
+        "display_label": "June 26, 2000"
+      },
+      "entity_ids": [
+        "event.classical-world-chess-championship-2000"
+      ]
+    },
+    {
+      "id": "mw-2006-pluto-reclassified",
+      "title": "Astronomers Reclassify Pluto as a Dwarf Planet",
+      "text": "In August 2006, the International Astronomical Union voted in Prague to redefine planetary categories, reclassifying Pluto as a dwarf planet. Only weeks later, the Elista match between Vladimir Kramnik and Veselin Topalov reunified chess's split world title.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-41"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "2006-08-24",
+        "end_iso": "2006-08-24",
+        "precision": "day",
+        "display_label": "August 24, 2006"
+      },
+      "entity_ids": [
+        "person.veselin-topalov"
+      ]
+    },
+    {
+      "id": "mw-2013-higgs-nobel",
+      "title": "Nobel Prize Honors Prediction of the Higgs Boson",
+      "text": "In October 2013, François Englert and Peter Higgs received the Nobel Prize in Physics following CERN's confirmation of the Higgs boson particle. A month later in Chennai, Magnus Carlsen defeated Viswanathan Anand to begin his decade-long classical reign.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-42"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "2013-10-08",
+        "end_iso": "2013-10-08",
+        "precision": "day",
+        "display_label": "October 8, 2013"
+      },
+      "entity_ids": [
+        "person.magnus-carlsen"
+      ]
+    },
+    {
+      "id": "mw-2013-voyager-interstellar",
+      "title": "Voyager 1 Confirmed in Interstellar Space",
+      "text": "In September 2013, NASA announced that Voyager 1, launched in 1977, had become the first human-made object to enter interstellar space. Long-horizon human projects spanned both cosmic exploration and modern sports broadcasting.",
+      "category": "exploration",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-43"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "2013-09-12",
+        "end_iso": "2013-09-12",
+        "precision": "day",
+        "display_label": "September 12, 2013"
+      },
+      "entity_ids": [
+        "person.magnus-carlsen"
+      ]
+    },
+    {
+      "id": "mw-2017-neutron-star-merger",
+      "title": "First Multi-Messenger Detection of a Neutron Star Merger",
+      "text": "In August 2017 (announced October 2017), gravitational-wave detectors and optical telescopes jointly observed the collision of two neutron stars for the first time. Two months later, DeepMind posted its December 2017 preprint describing AlphaZero's self-play neural chess engine.",
+      "category": "science",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-44"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "2017-10-16",
+        "end_iso": "2017-10-16",
+        "precision": "day",
+        "display_label": "October 16, 2017 (announced)"
+      },
+      "entity_ids": [
+        "topic.alphazero-and-modern-chess-engines-2017"
+      ]
+    },
+    {
+      "id": "mw-2017-cassini-finale",
+      "title": "Cassini Spacecraft Concludes Thirteen Years at Saturn",
+      "text": "On September 15, 2017, NASA's Cassini probe ended its thirteen-year exploration of Saturn and its moons with a controlled entry into the planet's atmosphere. The milestone capped a remarkable decade for automated scientific instruments and machine learning.",
+      "category": "exploration",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-45"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "2017-09-15",
+        "end_iso": "2017-09-15",
+        "precision": "day",
+        "display_label": "September 15, 2017"
+      },
+      "entity_ids": [
+        "topic.alphazero-and-modern-chess-engines-2017"
+      ]
+    },
+    {
+      "id": "mw-2024-paris-olympics",
+      "title": "Paris Hosts the 2024 Summer Olympics a Century After 1924",
+      "text": "In July–August 2024, Paris hosted its third Summer Olympic Games exactly one hundred years after the 1924 Olympics that accompanied FIDE's founding. Later that year in Singapore, eighteen-year-old Dommaraju Gukesh defeated Ding Liren to become the youngest undisputed World Chess Champion.",
+      "category": "sports",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-46"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "2024-07-26",
+        "end_iso": "2024-08-11",
+        "precision": "day",
+        "display_label": "July 26 – August 11, 2024"
+      },
+      "entity_ids": [
+        "event.world-chess-championship-2024"
+      ]
+    },
+    {
+      "id": "mw-2024-notre-dame-reopening",
+      "title": "Reopening of Notre-Dame Cathedral in Paris",
+      "text": "On December 7, 2024—during the final week of the Ding–Gukesh World Championship match in Singapore—Notre-Dame Cathedral in Paris reopened after five years of restoration following the 2019 fire.",
+      "category": "architecture",
+      "relationship_basis": "during the event",
+      "citations": [
+        "CIT-MW-47"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "2024-12-07",
+        "end_iso": "2024-12-07",
+        "precision": "day",
+        "display_label": "December 7, 2024"
+      },
+      "entity_ids": [
+        "event.world-chess-championship-2024"
+      ]
+    },
+    {
+      "id": "mw-2026-milano-cortina",
+      "title": "Milano Cortina 2026 Winter Olympic Games",
+      "text": "In February 2026, northern Italy hosted the XXV Olympic Winter Games across Milan and Cortina d'Ampezzo, continuing the alternating rhythm of global sporting calendars alongside top-level international chess.",
+      "category": "sports",
+      "relationship_basis": "same year",
+      "citations": [
+        "CIT-MW-48"
+      ],
+      "completeness": "unverified",
+      "date": {
+        "start_iso": "2026-02-06",
+        "end_iso": "2026-02-22",
+        "precision": "day",
+        "display_label": "February 6–22, 2026"
+      },
+      "entity_ids": [
+        "person.dommaraju-gukesh"
+      ]
+    }
+  ]
+}

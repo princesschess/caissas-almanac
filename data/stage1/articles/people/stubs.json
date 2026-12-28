@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "generated_date": "2026-12-25",
+  "completeness_policy": "Stub records carry an explicit UNVERIFIED / INCOMPLETE flag per Stage 1 Amendment 01 so cross-links resolve cleanly without inventing prose.",
+  "count": 11,
+  "stubs": [
+    {
+      "slug": "richard-reti",
+      "entity_type": "person",
+      "is_stub": true,
+      "completeness": "UNVERIFIED / INCOMPLETE",
+      "display_name": "Richard Réti",
+      "aliases": [
+        "Richard Reti",
+        "Reti, Richard",
+        "Réti, Richard"
+      ],
+      "summary": "Czechoslovak grandmaster and hypermodern chess theorist who finished 5th (10.5/20) at New York 1924, defeated José Raúl Capablanca in Round 5, and won the first brilliancy prize against Efim Bogoljubow. Full biography pending Stage 2 expansion.",
+      "citations": [
+        "CH-01",
+        "GM-02",
+        "CH-10"
+      ],
+      "linked_entities": [
+        "new-york-1924",
+        "reti-opening",
+        "reti-capablanca-ny1924",
+        "capablanca-reti-ny1924"
+      ]
+    },
+    {
+      "slug": "frank-marshall",
+      "entity_type": "person",
+      "is_stub": true,
+      "completeness": "UNVERIFIED / INCOMPLETE",
+      "display_name": "Frank James Marshall",
+      "aliases": [
+        "Frank Marshall",
+        "Marshall, Frank",
+        "Frank J. Marshall"
+      ],
+      "summary": "American master and former world championship challenger who finished 4th (11.0/20) at New York 1924 and won the second brilliancy prize against Efim Bogoljubow. Full biography pending Stage 2 expansion.",
+      "citations": [
+        "PL-08",
+        "PL-09",
+        "CH-10"
+      ],
+      "linked_entities": [
+        "new-york-1924",
+        "emanuel-lasker",
+        "jose-raul-capablanca"
+      ]
+    },
+    {
+      "slug": "geza-maroczy",
+      "entity_type": "person",
+      "is_stub": true,
+      "completeness": "UNVERIFIED / INCOMPLETE",
+      "display_name": "Géza Maróczy",
+      "aliases": [
+        "Geza Maroczy",
+        "Maroczy, Geza",
+        "Maróczy, Géza"
+      ],
+      "summary": "Hungarian master who finished 6th (10.0/20) at New York 1924. Full biography pending Stage 2 expansion.",
+      "citations": [
+        "GM-02",
+        "CH-10"
+      ],
+      "linked_entities": [
+        "new-york-1924",
+        "budapest"
+      ]
+    },
+    {
+      "slug": "efim-bogoljubow",
+      "entity_type": "person",
+      "is_stub": true,
+      "completeness": "UNVERIFIED / INCOMPLETE",
+      "display_name": "Efim Bogoljubow",
+      "aliases": [
+        "Efim Bogoljubov",
+        "Yefim Bogolyubov",
+        "Bogoljubow, Efim"
+      ],
+      "summary": "Master who finished 7th (9.5/20) at New York 1924. Full biography pending Stage 2 expansion.",
+      "citations": [
+        "GM-02",
+        "CH-10"
+      ],
+      "linked_entities": [
+        "new-york-1924"
+      ]
+    },
+    {
+      "slug": "savielly-tartakower",
+      "entity_type": "person",
+      "is_stub": true,
+      "completeness": "UNVERIFIED / INCOMPLETE",
+      "display_name": "Savielly Tartakower",
+      "aliases": [
+        "Saviely Tartakower",
+        "Ksawery Tartakower",
+        "Tartakower, Savielly"
+      ],
+      "summary": "Master who finished 8th (8.0/20) at New York 1924 and appears alongside Edward Lasker in the Library of Congress Bain News Service photograph (ggbain.36710). Full biography pending Stage 2 expansion.",
+      "citations": [
+        "GM-02",
+        "CH-10",
+        "IM-01"
+      ],
+      "linked_entities": [
+        "new-york-1924",
+        "edward-lasker"
+      ]
+    },
+    {
+      "slug": "garry-kasparov",
+      "entity_type": "person",
+      "is_stub": true,
+      "completeness": "UNVERIFIED / INCOMPLETE",
+      "display_name": "Garry Kasparov",
+      "aliases": [
+        "Gary Kasparov",
+        "Kasparov, Garry"
+      ],
+      "summary": "Former World Chess Champion and reigning world No. 1 when defeated by Judit Polgár in Round 5 of the Russia vs. Rest of the World rapid match in Moscow on September 9, 2002. Full biography pending Stage 2 expansion.",
+      "citations": [
+        "PL-01",
+        "GM-01"
+      ],
+      "linked_entities": [
+        "judit-polgar",
+        "polgar-kasparov-moscow2002"
+      ]
+    },
+    {
+      "slug": "boris-spassky",
+      "entity_type": "person",
+      "is_stub": true,
+      "completeness": "UNVERIFIED / INCOMPLETE",
+      "display_name": "Boris Spassky",
+      "aliases": [
+        "Boris V. Spassky",
+        "Spassky, Boris"
+      ],
+      "summary": "Former World Chess Champion who played a 1993 match against Judit Polgár in Budapest (Round 2 included in Stage 1 PGN archive). Full biography pending Stage 2 expansion.",
+      "citations": [
+        "PL-01",
+        "GM-01"
+      ],
+      "linked_entities": [
+        "judit-polgar",
+        "budapest",
+        "polgar-spassky-budapest1993"
+      ]
+    },
+    {
+      "slug": "laszlo-polgar",
+      "entity_type": "person",
+      "is_stub": true,
+      "completeness": "UNVERIFIED / INCOMPLETE",
+      "display_name": "László Polgár",
+      "aliases": [
+        "Laszlo Polgar",
+        "Polgar, Laszlo",
+        "Polgár, László"
+      ],
+      "summary": "Hungarian educator and father of Susan, Sofia, and Judit Polgár who, together with his wife Klára, homeschooled their daughters in Budapest with an intensive focus on chess. Full biography pending Stage 2 expansion.",
+      "citations": [
+        "PL-06",
+        "GM-03"
+      ],
+      "linked_entities": [
+        "judit-polgar",
+        "susan-polgar",
+        "sofia-polgar",
+        "budapest"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "col.bundled.linares-1994",
+  "import_id": "pgn-linares1994-pgnmentor",
+  "import_track": "bundled_vetted_archive",
+  "collection_kind": "tournament",
+  "filename": "Linares1994.pgn",
+  "title": "Linares 1994",
+  "tournament_id": "catalog.linares-1994",
+  "catalog_id": "catalog.linares-1994",
+  "catalog_slug": "linares-1994",
+  "article_slug": null,
+  "source_name": "PGN Mentor",
+  "source_url": "https://www.pgnmentor.com/events/Linares1994.pgn",
+  "source_archive": "events/Linares1994.pgn",
+  "access_verified_date": "2026-12-26",
+  "retrieved": "2026-12-26",
+  "source_license_or_terms": "No explicit license stated; files page says 'available for download, completely free' (checked 2026-12-26); footer 'Copyright © 2025 64 Squares.'",
+  "source_sha256": "be3c95a0cc90e88c6f26e815490f72008f25c04a0c9074f0d34af80ac1b485c0",
+  "source_bytes": 60806,
+  "cleaned_archive_sha256": "487f421fa34ef277b0ef7c2b2303e5efabc863b7534fd99183d7ee0a85e00767",
+  "cleaning_policy_applied": "clean_room_v1",
+  "game_count": 91,
+  "main_event_labels": [
+    "Linares"
+  ],
+  "main_event_games": null,
+  "rights_note": "Moves and factual headers only; annotations removed.",
+  "rights_status": "facts_only",
+  "annotations_cleared": 0,
+  "bundle_tier": "safe_to_bundle_offline",
+  "attribution_credit_line": "Game scores: Linares 1994 tournament file, PGN Mentor (pgnmentor.com), accessed December 26, 2026. Moves and factual headers only.",
+  "provenance": "PGN Mentor (pgnmentor.com); source archive events/Linares1994.pgn; retrieved 2026-12-26. Raw PGN preserved verbatim.",
+  "notes": [
+    "Catalog stub remains UNVERIFIED / INCOMPLETE.",
+    "Start day 12 vs 23 February 1994: UNVERIFIED / INCOMPLETE.",
+    "Exact playing hall: UNVERIFIED / INCOMPLETE."
+  ],
+  "stripped_elements_summary": {
+    "stripped_comment_count": 0,
+    "stripped_variation_count": 0,
+    "stripped_nag_count": 0,
+    "stripped_glyph_count": 0,
+    "stripped_tag_count": 0,
+    "replayable": 91,
+    "unreplayable": 0
+  },
+  "encoding": "utf-8",
+  "line_endings": "crlf"
+}

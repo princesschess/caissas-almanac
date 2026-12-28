@@ -1,0 +1,48 @@
+{
+  "id": "col.bundled.new-york-1924",
+  "import_id": "pgn-ny1924-pgnmentor",
+  "import_track": "bundled_vetted_archive",
+  "collection_kind": "tournament",
+  "filename": "NewYork1924.pgn",
+  "title": "New York 1924 International Chess Tournament",
+  "tournament_id": "event.new-york-1924",
+  "catalog_id": "catalog.new-york-1924-international-chess-tournament",
+  "catalog_slug": "new-york-1924-international-chess-tournament",
+  "article_slug": "new-york-1924",
+  "source_name": "PGN Mentor",
+  "source_url": "https://www.pgnmentor.com/events/NewYork1924.pgn",
+  "source_archive": "events/NewYork1924.pgn",
+  "access_verified_date": "2026-12-26",
+  "retrieved": "2026-12-26",
+  "source_license_or_terms": "No explicit license stated; files page says 'available for download, completely free' (checked 2026-12-26); footer 'Copyright © 2025 64 Squares.'",
+  "source_sha256": "e617d7d8793bfc35bf37b5a81231370f2643276973895d0ff0eea2ed6555b5dc",
+  "source_bytes": 81251,
+  "cleaned_archive_sha256": "79ad43d578855f45a672254578d52ef91bad40147611fb164b77db3dba796db0",
+  "cleaning_policy_applied": "clean_room_v1",
+  "game_count": 110,
+  "main_event_labels": [
+    "New York"
+  ],
+  "main_event_games": null,
+  "rights_note": "Moves and factual headers only; annotations removed.",
+  "rights_status": "facts_only",
+  "annotations_cleared": 0,
+  "bundle_tier": "safe_to_bundle_offline",
+  "attribution_credit_line": "Game scores: New York 1924 International Chess Tournament tournament file, PGN Mentor (pgnmentor.com), accessed December 26, 2026. Moves and factual headers only.",
+  "provenance": "PGN Mentor (pgnmentor.com); source archive events/NewYork1924.pgn; retrieved 2026-12-26. Raw PGN preserved verbatim.",
+  "notes": [
+    "Round is ? for all 110 games. File order is not round order.",
+    "Stage 1 games #21, #90, #100 and #106 keep their documented rounds."
+  ],
+  "stripped_elements_summary": {
+    "stripped_comment_count": 0,
+    "stripped_variation_count": 0,
+    "stripped_nag_count": 0,
+    "stripped_glyph_count": 0,
+    "stripped_tag_count": 0,
+    "replayable": 110,
+    "unreplayable": 0
+  },
+  "encoding": "utf-8",
+  "line_endings": "crlf"
+}

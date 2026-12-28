@@ -1,0 +1,939 @@
+{
+  "label": "Chessopedia books",
+  "books": [
+    {
+      "id": "book.libro-de-los-juegos-1283",
+      "title": "Book of Games",
+      "original_title": "Libro de los juegos (Libro de axedrez, dados e tablas)",
+      "author_name": "Scriptorium of King Alfonso X of Castile (commissioner)",
+      "author_slug": null,
+      "first_year": "1283",
+      "edition_history": "Illuminated manuscript completed in Seville in 1283 (held at El Escorial); modern scholarly facsimiles and translations carry separate editorial copyrights.",
+      "language": "Old Spanish",
+      "category": "manuscript",
+      "rights_status": "HOLD_non_us_pre_1931_pending_scan",
+      "archive_url": null,
+      "related_subjects": [],
+      "original_summary": "A landmark medieval illuminated manuscript commissioned by King Alfonso X of Castile containing early rules, diagrams, and problems for chess (axedrez), dice, and tables games.",
+      "access_date": null,
+      "verification_notes": "Underlying 1283 manuscript text is public domain worldwide by age; verify specific digitizing library/museum scan terms, EU CDSM Art. 14 / national heritage rules, and exclude modern copyrighted translations, introductions, and facsimiles. Direct-fetch pending.",
+      "entity_id": "book.libro-de-los-juegos-1283",
+      "slug": "bk-libro-de-los-juegos-1283",
+      "author": "Scriptorium of King Alfonso X of Castile (commissioner)",
+      "summary": "A landmark medieval illuminated manuscript commissioned by King Alfonso X of Castile containing early rules, diagrams, and problems for chess (axedrez), dice, and tables games.",
+      "citations": [],
+      "publisher": "Illuminated manuscript completed in Seville in 1283 (held at El Escorial); modern scholarly facsimiles and translations carry separate editorial copyrights.",
+      "completeness": "unverified",
+      "linked_entities": []
+    },
+    {
+      "id": "book.caxton-game-and-playe-of-the-chesse-1474",
+      "title": "The Game and Playe of the Chesse",
+      "original_title": "The Game and Playe of the Chesse",
+      "author_name": "William Caxton (after Jacobus de Cessolis & French intermediaries)",
+      "author_slug": null,
+      "first_year": "1474",
+      "edition_history": "First printed in Bruges (1474, possibly 1475) and later in Westminster (c. 1483); one of the earliest books printed in the English language.",
+      "language": "Middle English",
+      "category": "manuscript",
+      "rights_status": "HOLD_non_us_pre_1931_pending_scan",
+      "archive_url": "https://www.gutenberg.org/ebooks/10672",
+      "related_subjects": [],
+      "original_summary": "William Caxton's moralized chess allegory adapting Jacobus de Cessolis's Latin sermon text into English, famous as the second book printed in English.",
+      "access_date": "2026-12-28",
+      "verification_notes": "15th-century original text is public domain worldwide by age; verify exact incunabulum digital scan source/terms and exclude modern annotated editions or copyrighted editorial notes. Direct-fetch pending. URL verified 2026-12-28 (Project Gutenberg #10672, W. E. A. Axon 1883 verbatim reprint; worldwide PD).",
+      "entity_id": "book.caxton-game-and-playe-of-the-chesse-1474",
+      "slug": "bk-caxton-game-and-playe-of-the-chesse-1474",
+      "author": "William Caxton (after Jacobus de Cessolis & French intermediaries)",
+      "summary": "William Caxton's moralized chess allegory adapting Jacobus de Cessolis's Latin sermon text into English, famous as the second book printed in English.",
+      "citations": [],
+      "publisher": "First printed in Bruges (1474, possibly 1475) and later in Westminster (c. 1483); one of the earliest books printed in the English language.",
+      "completeness": "unverified",
+      "linked_entities": []
+    },
+    {
+      "id": "book.lucena-repeticion-1497",
+      "title": "Repetition of Love and the Art of Playing Chess",
+      "original_title": "Repetición de amores e arte de axedrez",
+      "author_name": "Luis Ramírez de Lucena",
+      "author_slug": null,
+      "first_year": "1497",
+      "edition_history": "First printed in Salamanca, Spain (c. 1497); the oldest surviving printed book featuring modern chess rules.",
+      "language": "Spanish",
+      "category": "rules",
+      "rights_status": "HOLD_non_us_pre_1931_pending_scan",
+      "archive_url": null,
+      "related_subjects": [],
+      "original_summary": "Early Renaissance Spanish treatise presenting both old and newly emerging modern chess rules, 150 chess problems, and pioneering opening analysis.",
+      "access_date": null,
+      "verification_notes": "Original c. 1497 printed work is public domain worldwide by age; confirm specific library scan provenance and exclude modern copyrighted English translations or commentary. Direct-fetch pending.",
+      "entity_id": "book.lucena-repeticion-1497",
+      "slug": "bk-lucena-repeticion-1497",
+      "author": "Luis Ramírez de Lucena",
+      "summary": "Early Renaissance Spanish treatise presenting both old and newly emerging modern chess rules, 150 chess problems, and pioneering opening analysis.",
+      "citations": [],
+      "publisher": "First printed in Salamanca, Spain (c. 1497); the oldest surviving printed book featuring modern chess rules.",
+      "completeness": "unverified",
+      "linked_entities": []
+    },
+    {
+      "id": "book.damiano-questo-libro-1512",
+      "title": "This Book Teaches to Play Chess",
+      "original_title": "Questo libro e da imparare giocare a scachi et de li partiti",
+      "author_name": "Pedro Damiano",
+      "author_slug": null,
+      "first_year": "1512",
+      "edition_history": "First published in Rome in 1512; went through numerous 16th-century editions and translations across Europe.",
+      "language": "Italian / Spanish",
+      "category": "treatise",
+      "rights_status": "HOLD_non_us_pre_1931_pending_scan",
+      "archive_url": null,
+      "related_subjects": [],
+      "original_summary": "Influential early 16th-century chess manual by Portuguese apothecary Pedro Damiano collecting openings, tactics, and endgame studies under the modern queen and bishop rules.",
+      "access_date": null,
+      "verification_notes": "1512 original work is public domain worldwide by age; verify specific holding scan terms and exclude modern translations/reprints. Direct-fetch pending.",
+      "entity_id": "book.damiano-questo-libro-1512",
+      "slug": "bk-damiano-questo-libro-1512",
+      "author": "Pedro Damiano",
+      "summary": "Influential early 16th-century chess manual by Portuguese apothecary Pedro Damiano collecting openings, tactics, and endgame studies under the modern queen and bishop rules.",
+      "citations": [],
+      "publisher": "First published in Rome in 1512; went through numerous 16th-century editions and translations across Europe.",
+      "completeness": "unverified",
+      "linked_entities": []
+    },
+    {
+      "id": "book.ruy-lopez-libro-de-la-invencion-1561",
+      "title": "Book of the Liberal Invention and Art of the Game of Chess",
+      "original_title": "Libro de la invención liberal y arte del juego del axedrez",
+      "author_name": "Ruy López de Segura",
+      "author_slug": null,
+      "first_year": "1561",
+      "edition_history": "First published in Alcalá de Henares, Spain (1561); later Italian, French, and German translations circulated widely.",
+      "language": "Spanish",
+      "category": "treatise",
+      "rights_status": "HOLD_non_us_pre_1931_pending_scan",
+      "archive_url": null,
+      "related_subjects": [],
+      "original_summary": "Foundational Spanish Renaissance treatise codifying opening principles, the King's Gambit, and the opening still known today as the Ruy Lopez (Spanish Opening).",
+      "access_date": null,
+      "verification_notes": "1561 original is public domain worldwide by age; verify exact scan source and exclude modern scholarly translations/editions. Direct-fetch pending.",
+      "entity_id": "book.ruy-lopez-libro-de-la-invencion-1561",
+      "slug": "bk-ruy-lopez-libro-de-la-invencion-1561",
+      "author": "Ruy López de Segura",
+      "summary": "Foundational Spanish Renaissance treatise codifying opening principles, the King's Gambit, and the opening still known today as the Ruy Lopez (Spanish Opening).",
+      "citations": [],
+      "publisher": "First published in Alcalá de Henares, Spain (1561); later Italian, French, and German translations circulated widely.",
+      "completeness": "unverified",
+      "linked_entities": []
+    },
+    {
+      "id": "book.greco-manuscripts-1620s",
+      "title": "The Games and Treatises of Gioachino Greco",
+      "original_title": "Trattato del nobilissimo et militare essercitio de scacchi (manuscripts)",
+      "author_name": "Gioachino Greco",
+      "author_slug": null,
+      "first_year": "1620s",
+      "edition_history": "Circulated in handwritten manuscript copies across Rome, Paris, and London during the 1620s; first printed posthumously in English (1656) and French (1669).",
+      "language": "Italian",
+      "category": "anthology",
+      "rights_status": "HOLD_non_us_pre_1931_pending_scan",
+      "archive_url": null,
+      "related_subjects": [],
+      "original_summary": "Sparkling early Baroque collection of tactical traps, sacrifices, and complete illustrative games compiled by Calabrian master Gioachino Greco.",
+      "access_date": null,
+      "verification_notes": "17th-century original manuscripts and early printed editions are public domain worldwide by age; verify specific manuscript/print scan provenance and exclude modern edited collections. Direct-fetch pending.",
+      "entity_id": "book.greco-manuscripts-1620s",
+      "slug": "bk-greco-manuscripts-1620s",
+      "author": "Gioachino Greco",
+      "summary": "Sparkling early Baroque collection of tactical traps, sacrifices, and complete illustrative games compiled by Calabrian master Gioachino Greco.",
+      "citations": [],
+      "publisher": "Circulated in handwritten manuscript copies across Rome, Paris, and London during the 1620s; first printed posthumously in English (1656) and French (1669).",
+      "completeness": "unverified",
+      "linked_entities": []
+    },
+    {
+      "id": "book.philidor-analyse-1749",
+      "title": "Analysis of the Game of Chess",
+      "original_title": "L'Analyse du jeu des Échecs",
+      "author_name": "François-André Danican Philidor",
+      "author_slug": "francois-andre-danican-philidor",
+      "first_year": "1749",
+      "edition_history": "First published in London (1749, in French); substantially expanded and revised edition published in 1777, followed by numerous English and European printings.",
+      "language": "French",
+      "category": "treatise",
+      "rights_status": "HOLD_non_us_pre_1931_pending_scan",
+      "archive_url": null,
+      "related_subjects": [
+        {
+          "slug": "francois-andre-danican-philidor",
+          "name": "François-André Danican Philidor"
+        }
+      ],
+      "original_summary": "Revolutionary 18th-century treatise articulating the strategic principle that pawns are the soul of chess and analyzing foundational rook-and-pawn endgames.",
+      "access_date": null,
+      "verification_notes": "Author died 1795; original 1749 and 1777 editions are public domain worldwide by age. Verify specific Archive.org/BnF/Gutenberg scan edition and exclude modern copyrighted translations/introductions. Direct-fetch pending.",
+      "entity_id": "book.philidor-analyse-1749",
+      "slug": "bk-philidor-analyse-1749",
+      "author": "François-André Danican Philidor",
+      "summary": "Revolutionary 18th-century treatise articulating the strategic principle that pawns are the soul of chess and analyzing foundational rook-and-pawn endgames.",
+      "citations": [],
+      "publisher": "First published in London (1749, in French); substantially expanded and revised edition published in 1777, followed by numerous English and European printings.",
+      "completeness": "unverified",
+      "linked_entities": [
+        "francois-andre-danican-philidor"
+      ]
+    },
+    {
+      "id": "book.handbuch-des-schachspiels-1843",
+      "title": "Handbook of the Game of Chess",
+      "original_title": "Handbuch des Schachspiels",
+      "author_name": "Paul Rudolf von Bilguer & Tassilo von Heydebrand und der Lasa",
+      "author_slug": null,
+      "first_year": "1843",
+      "edition_history": "First edition published in Berlin in 1843 (completed by von der Lasa after Bilguer's death in 1840); went through eight major editions through 1916–1922.",
+      "language": "German",
+      "category": "treatise",
+      "rights_status": "HOLD_non_us_pre_1931_pending_scan",
+      "archive_url": null,
+      "related_subjects": [],
+      "original_summary": "Monumental 19th-century German encyclopedia of chess openings and endgame theory that served as the standard reference manual for generations of European masters.",
+      "access_date": null,
+      "verification_notes": "Early editions (1843–1922) predate US 1931 cutoff; check contributor/editor death dates for later 20th-century revisions (e.g., Schlechter, 1916/1922) before treating non-US editions as cleared. Direct-fetch pending.",
+      "entity_id": "book.handbuch-des-schachspiels-1843",
+      "slug": "bk-handbuch-des-schachspiels-1843",
+      "author": "Paul Rudolf von Bilguer & Tassilo von Heydebrand und der Lasa",
+      "summary": "Monumental 19th-century German encyclopedia of chess openings and endgame theory that served as the standard reference manual for generations of European masters.",
+      "citations": [],
+      "publisher": "First edition published in Berlin in 1843 (completed by von der Lasa after Bilguer's death in 1840); went through eight major editions through 1916–1922.",
+      "completeness": "unverified",
+      "linked_entities": []
+    },
+    {
+      "id": "book.staunton-handbook-1847",
+      "title": "The Chess-Player's Handbook",
+      "original_title": "The Chess-Player's Handbook",
+      "author_name": "Howard Staunton",
+      "author_slug": "howard-staunton",
+      "first_year": "1847",
+      "edition_history": "First published by Henry G. Bohn in London (1847); widely reprinted throughout the 19th and early 20th centuries.",
+      "language": "English",
+      "category": "treatise",
+      "rights_status": "public_domain_us_candidate",
+      "archive_url": "https://archive.org/details/chessplayershan00staugoog",
+      "related_subjects": [
+        {
+          "slug": "howard-staunton",
+          "name": "Howard Staunton"
+        }
+      ],
+      "original_summary": "Highly influential Victorian instructional manual offering comprehensive English-language opening tables, illustrative games, and elementary endgame instruction.",
+      "access_date": "2026-12-28",
+      "verification_notes": "Author died 1874; 1847 original edition is a strong worldwide PD candidate. Verify exact scan source (Archive.org/Gutenberg) and exclude modern forewords/reprints. Direct-fetch pending. URL verified 2026-12-28 (Archive.org scan; worldwide PD).",
+      "entity_id": "book.staunton-handbook-1847",
+      "slug": "bk-staunton-handbook-1847",
+      "author": "Howard Staunton",
+      "summary": "Highly influential Victorian instructional manual offering comprehensive English-language opening tables, illustrative games, and elementary endgame instruction.",
+      "citations": [],
+      "publisher": "First published by Henry G. Bohn in London (1847); widely reprinted throughout the 19th and early 20th centuries.",
+      "completeness": "unverified",
+      "linked_entities": [
+        "howard-staunton"
+      ]
+    },
+    {
+      "id": "book.staunton-london-1851-book-1852",
+      "title": "The Chess Tournament (London 1851)",
+      "original_title": "The Chess Tournament",
+      "author_name": "Howard Staunton",
+      "author_slug": "howard-staunton",
+      "first_year": "1852",
+      "edition_history": "First published in London by Henry G. Bohn (1852) collecting the games and commentary of the 1851 London international tournament.",
+      "language": "English",
+      "category": "tournament_book",
+      "rights_status": "public_domain_us_candidate",
+      "archive_url": "https://archive.org/details/chesstournament00staugoog",
+      "related_subjects": [
+        {
+          "slug": "howard-staunton",
+          "name": "Howard Staunton"
+        },
+        {
+          "slug": "adolf-anderssen",
+          "name": "Adolf Anderssen"
+        },
+        {
+          "slug": "london-1851-international-chess-tournament",
+          "name": "London 1851 International Chess Tournament"
+        }
+      ],
+      "original_summary": "Official tournament chronicle compiled by organizer Howard Staunton recording the landmark 1851 London knockout won by Adolf Anderssen.",
+      "access_date": "2026-12-28",
+      "verification_notes": "Author died 1874; 1852 original edition is a strong worldwide PD candidate. Verify exact scan provenance before any text reuse; exclude modern reprint introductions. Direct-fetch pending. URL verified 2026-12-28 (Archive.org NYPL/Google scan; worldwide PD; alt: https://archive.org/details/bub_gb_OvQIAAAAQAAJ).",
+      "entity_id": "book.staunton-london-1851-book-1852",
+      "slug": "bk-staunton-london-1851-book-1852",
+      "author": "Howard Staunton",
+      "summary": "Official tournament chronicle compiled by organizer Howard Staunton recording the landmark 1851 London knockout won by Adolf Anderssen.",
+      "citations": [],
+      "publisher": "First published in London by Henry G. Bohn (1852) collecting the games and commentary of the 1851 London international tournament.",
+      "completeness": "unverified",
+      "linked_entities": [
+        "howard-staunton",
+        "adolf-anderssen",
+        "london-1851-international-chess-tournament"
+      ]
+    },
+    {
+      "id": "book.edge-exploits-morphy-1859",
+      "title": "The Exploits and Triumphs, in Europe, of Paul Morphy",
+      "original_title": "The Exploits and Triumphs, in Europe, of Paul Morphy, the Chess Champion",
+      "author_name": "Frederick Milnes Edge",
+      "author_slug": null,
+      "first_year": "1859",
+      "edition_history": "First published in 1859 (D. Appleton & Co., New York; contemporary London edition as Paul Morphy, the Chess Champion); later reprints carry separate editorial matter.",
+      "language": "English",
+      "category": "history",
+      "rights_status": "public_domain_us_candidate",
+      "archive_url": "https://www.gutenberg.org/ebooks/34180",
+      "related_subjects": [
+        {
+          "slug": "paul-morphy",
+          "name": "Paul Morphy"
+        }
+      ],
+      "original_summary": "An eyewitness chronicle by Paul Morphy's secretary Frederick Milnes Edge documenting Morphy's triumphant 1858–1859 European tour, including his matches in London and Paris.",
+      "access_date": "2026-12-28",
+      "verification_notes": "Frederick Milnes Edge (1830-1882), first published 1859 (d. 1882, >140 yrs p.m.a.). Public-domain candidate worldwide for original 1859 text; HOLD pending direct canonical Gutenberg / Archive.org / Library of Congress scan inspection. access_date: null. URL verified 2026-12-28 (Project Gutenberg #34180; strip PG wrapper/trademark boilerplate if ever quoting PD text).",
+      "entity_id": "book.edge-exploits-morphy-1859",
+      "slug": "bk-edge-exploits-morphy-1859",
+      "author": "Frederick Milnes Edge",
+      "summary": "An eyewitness chronicle by Paul Morphy's secretary Frederick Milnes Edge documenting Morphy's triumphant 1858–1859 European tour, including his matches in London and Paris.",
+      "citations": [],
+      "publisher": "D. Appleton & Co., New York, 1859",
+      "completeness": "unverified",
+      "linked_entities": [
+        "paul-morphy"
+      ]
+    },
+    {
+      "id": "book.steinitz-modern-chess-instructor-1889",
+      "title": "The Modern Chess Instructor",
+      "original_title": "The Modern Chess Instructor",
+      "author_name": "Wilhelm Steinitz",
+      "author_slug": "wilhelm-steinitz",
+      "first_year": "1889",
+      "edition_history": "Part I published in New York and London (1889); Part II, Section 1 published in New York (1895).",
+      "language": "English",
+      "category": "treatise",
+      "rights_status": "public_domain_us_candidate",
+      "archive_url": "https://archive.org/details/modernchessinstr00steirich",
+      "related_subjects": [
+        {
+          "slug": "wilhelm-steinitz",
+          "name": "Wilhelm Steinitz"
+        }
+      ],
+      "original_summary": "First World Champion Wilhelm Steinitz's systematic exposition of positional principles, pawn structure, and opening theory.",
+      "access_date": "2026-12-28",
+      "verification_notes": "Author died 1900; 1889 and 1895 original editions are strong worldwide PD candidates. Verify exact scan source and exclude modern edited reprints. Direct-fetch pending. URL verified 2026-12-28 (Archive.org Cornell scan; public domain).",
+      "entity_id": "book.steinitz-modern-chess-instructor-1889",
+      "slug": "bk-steinitz-modern-chess-instructor-1889",
+      "author": "Wilhelm Steinitz",
+      "summary": "First World Champion Wilhelm Steinitz's systematic exposition of positional principles, pawn structure, and opening theory.",
+      "citations": [],
+      "publisher": "Part I published in New York and London (1889); Part II, Section 1 published in New York (1895).",
+      "completeness": "unverified",
+      "linked_entities": [
+        "wilhelm-steinitz"
+      ]
+    },
+    {
+      "id": "book.bird-chess-history-1893",
+      "title": "Chess History and Reminiscences",
+      "original_title": "Chess History and Reminiscences",
+      "author_name": "H. E. Bird",
+      "author_slug": null,
+      "first_year": "1893",
+      "edition_history": "First published by Dean & Son, Ltd., London, 1893; later reprints/wrapper editions carry separate editorial rights.",
+      "language": "English",
+      "category": "history",
+      "rights_status": "public_domain_us_candidate",
+      "archive_url": "https://www.gutenberg.org/ebooks/4902",
+      "related_subjects": [],
+      "original_summary": "A lively late-Victorian chess history and first-hand memoir by master H. E. Bird covering Simpson's Divan, mid-19th-century London chess, and personal reminiscences of Staunton, Anderssen, Morphy, and Steinitz.",
+      "access_date": "2026-12-28",
+      "verification_notes": "H. E. Bird (1829–1908; born July 14, 1829, baptized August 7, 1829), Dean & Son, London, 1893 (d. 1908, >115 yrs p.m.a.). Canonical Project Gutenberg eBook #4902 verified live 2026-12-28 (https://www.gutenberg.org/ebooks/4902; strip PG headers/footers before any quoting). Note: PG header erroneously prints 1830–1906 instead of actual 1829–1908. Historical caveat: earliest-origins chapters predate Murray (1913) and should be cross-checked against modern scholarship.",
+      "entity_id": "book.bird-chess-history-1893",
+      "slug": "bk-bird-chess-history-1893",
+      "author": "H. E. Bird",
+      "summary": "A lively late-Victorian chess history and first-hand memoir by master H. E. Bird covering Simpson's Divan, mid-19th-century London chess, and personal reminiscences of Staunton, Anderssen, Morphy, and Steinitz.",
+      "citations": [],
+      "publisher": "Dean & Son, Ltd., London, 1893",
+      "completeness": "unverified",
+      "linked_entities": []
+    },
+    {
+      "id": "book.lasker-common-sense-in-chess-1896",
+      "title": "Common Sense in Chess",
+      "original_title": "Common Sense in Chess",
+      "author_name": "Emanuel Lasker",
+      "author_slug": "emanuel-lasker",
+      "first_year": "1896",
+      "edition_history": "Based on twelve lectures delivered in London in 1895; first published in 1896, later revised editions (e.g., 1917/1925) and modern algebraic reprints exist.",
+      "language": "English",
+      "category": "treatise",
+      "rights_status": "public_domain_us_candidate",
+      "archive_url": "https://archive.org/details/commonsenseinche00laskrich",
+      "related_subjects": [
+        {
+          "slug": "emanuel-lasker",
+          "name": "Emanuel Lasker"
+        }
+      ],
+      "original_summary": "Second World Champion Emanuel Lasker's celebrated distillation of practical opening, attacking, defensive, and endgame principles from his 1895 London lecture series.",
+      "access_date": "2026-12-28",
+      "verification_notes": "Author died 1941 (life+70 expired 2011 for sole original work); 1896 edition is a strong US/worldwide PD candidate. Flag later revised/edited editions (e.g., Reinfeld revisions, algebraic conversions) as separately copyrighted! Direct-fetch pending. URL verified 2026-12-28 (Archive.org scan; US PD; Lasker d. 1941, EU life+70 expired 2012).",
+      "entity_id": "book.lasker-common-sense-in-chess-1896",
+      "slug": "bk-lasker-common-sense-in-chess-1896",
+      "author": "Emanuel Lasker",
+      "summary": "Second World Champion Emanuel Lasker's celebrated distillation of practical opening, attacking, defensive, and endgame principles from his 1895 London lecture series.",
+      "citations": [],
+      "publisher": "Based on twelve lectures delivered in London in 1895; first published in 1896, later revised editions (e.g., 1917/1925) and modern algebraic reprints exist.",
+      "completeness": "unverified",
+      "linked_entities": [
+        "emanuel-lasker"
+      ]
+    },
+    {
+      "id": "book.cheshire-hastings-1895-book-1896",
+      "title": "The Hastings Chess Tournament 1895",
+      "original_title": "The Hastings Chess Tournament 1895",
+      "author_name": "Horace F. Cheshire (editor)",
+      "author_slug": null,
+      "first_year": "1896",
+      "edition_history": "First published in London by Chatto & Windus (1896) featuring annotations contributed by the participating masters.",
+      "language": "English",
+      "category": "tournament_book",
+      "rights_status": "public_domain_us_candidate",
+      "archive_url": null,
+      "related_subjects": [
+        {
+          "slug": "hastings-1895-international-chess-congress",
+          "name": "Hastings 1895 International Chess Congress"
+        },
+        {
+          "slug": "harry-nelson-pillsbury",
+          "name": "Harry Nelson Pillsbury"
+        },
+        {
+          "slug": "mikhail-chigorin",
+          "name": "Mikhail Chigorin"
+        }
+      ],
+      "original_summary": "Classic tournament book chronicling the 22-player Hastings 1895 Congress won by Harry Nelson Pillsbury, compiled with player biographies, group portrait, and master annotations.",
+      "access_date": null,
+      "verification_notes": "1896 original edition predates US 1931 cutoff (PD-US candidate); check individual contributor death dates (e.g., Lasker d. 1941, Pillsbury d. 1906, Tarrasch d. 1934) and editor Cheshire's death date for non-US/UK terms! Direct-fetch pending.",
+      "entity_id": "book.cheshire-hastings-1895-book-1896",
+      "slug": "bk-cheshire-hastings-1895-book-1896",
+      "author": "Horace F. Cheshire (editor)",
+      "summary": "Classic tournament book chronicling the 22-player Hastings 1895 Congress won by Harry Nelson Pillsbury, compiled with player biographies, group portrait, and master annotations.",
+      "citations": [],
+      "publisher": "First published in London by Chatto & Windus (1896) featuring annotations contributed by the participating masters.",
+      "completeness": "unverified",
+      "linked_entities": [
+        "hastings-1895-international-chess-congress",
+        "harry-nelson-pillsbury",
+        "mikhail-chigorin"
+      ]
+    },
+    {
+      "id": "book.chess-strategy",
+      "slug": "bk-04-chess-strategy",
+      "title": "Chess Strategy",
+      "author": "Edward Lasker (translated by J. [Jules] Du Mont)",
+      "publisher": "Digital edition by Project Gutenberg (eBook #5614); original English edition year pending direct edition inspection",
+      "citations": [
+        "BK-04"
+      ],
+      "completeness": "unverified",
+      "entity_id": "book.chess-strategy",
+      "summary": "Instructional work on chess strategy and positional judgment by master Edward Lasker (a participant in New York 1924), translated into English by Jules Du Mont.",
+      "rights_status": "public_domain_us_candidate",
+      "availability_label": "Public domain in the USA (Project Gutenberg external link; metadata only in this edition)",
+      "external_url": "https://www.gutenberg.org/ebooks/5614",
+      "linked_entities": [
+        "edward-lasker",
+        "new-york-1924"
+      ],
+      "original_title": "Schachstrategie",
+      "author_name": "Edward Lasker (translated by J. [Jules] Du Mont)",
+      "author_slug": null,
+      "first_year": "1911",
+      "edition_history": "Original German edition published c. 1911; English translation by Jules Du Mont (Project Gutenberg eBook #5614).",
+      "language": "German (trans. English)",
+      "category": "treatise",
+      "archive_url": null,
+      "related_subjects": [
+        {
+          "slug": "new-york-1924",
+          "name": "New York 1924 International Chess Tournament"
+        }
+      ],
+      "original_summary": "Instructional work on chess strategy and positional judgment by master Edward Lasker (a participant in New York 1924), translated into English by Jules Du Mont.",
+      "access_date": null,
+      "verification_notes": "Matches baseline books.json BK-04. Author is Edward Lasker (1885–1981), not World Champion Emanuel Lasker. Verify translator Jules Du Mont death date and territorial status before any non-US reuse. Direct-fetch pending."
+    },
+    {
+      "id": "book.murray-history-of-chess-1913",
+      "title": "A History of Chess",
+      "original_title": "A History of Chess",
+      "author_name": "H. J. R. Murray",
+      "author_slug": null,
+      "first_year": "1913",
+      "edition_history": "First published by Oxford University Press (Clarendon Press) in 1913; authoritative multi-era scholarly reference.",
+      "language": "English",
+      "category": "history",
+      "rights_status": "public_domain_us_candidate",
+      "archive_url": "https://archive.org/details/AHistoryOfChessHJRMurray",
+      "related_subjects": [],
+      "original_summary": "Monumental scholarly history tracing chess from Indian chaturanga and Persian shatranj through medieval Europe to the modern international game.",
+      "access_date": "2026-12-28",
+      "verification_notes": "H. J. R. Murray (1868-1955), Oxford University Press / Clarendon Press, 1913. US copyright: 1913 < 1931 cutoff (PD in US for original 1913 text). UK/EU life+70: Murray d. 1955 -> expired Jan 1, 2026 (original 1913 sole text only; exclude later reprints, forewords, or third-party plates). Canonical Archive.org lead: https://archive.org/details/AHistoryOfChessHJRMurray — HOLD pending direct scan inspection; access_date: null. URL verified 2026-12-28 (Archive.org PDF/EPUB/text/JP2; Murray d. 1955, EU life+70 expired Jan 1, 2026).",
+      "entity_id": "book.murray-history-of-chess-1913",
+      "slug": "bk-murray-history-of-chess-1913",
+      "author": "H. J. R. Murray",
+      "summary": "Monumental scholarly history tracing chess from Indian chaturanga and Persian shatranj through medieval Europe to the modern international game.",
+      "citations": [],
+      "publisher": "First published by Oxford University Press (Clarendon Press) in 1913; authoritative multi-era scholarly reference.",
+      "completeness": "unverified",
+      "linked_entities": []
+    },
+    {
+      "id": "book.fundamentals",
+      "slug": "bk-03-chess-fundamentals",
+      "title": "Chess Fundamentals",
+      "author": "José Raúl Capablanca",
+      "publisher": "Originally published 1921; digital edition by Project Gutenberg (eBook #33870)",
+      "citations": [
+        "BK-03"
+      ],
+      "completeness": "verified",
+      "entity_id": "book.fundamentals",
+      "summary": "Third World Champion José Raúl Capablanca's lucid instructional classic emphasizing endgame technique, simplicity, and strategic clarity illustrated through complete games.",
+      "rights_status": "public_domain_us_candidate",
+      "availability_label": "Public domain in the USA (Project Gutenberg external link; metadata only in this edition)",
+      "external_url": "https://www.gutenberg.org/ebooks/33870",
+      "linked_entities": [
+        "jose-raul-capablanca"
+      ],
+      "original_title": "Chess Fundamentals",
+      "author_name": "José Raúl Capablanca",
+      "author_slug": "jose-raul-capablanca",
+      "first_year": "1921",
+      "edition_history": "First published in 1921 (G. Bell & Sons / Harcourt, Brace); Project Gutenberg eBook #33870; later algebraic/annotated editions carry separate copyrights.",
+      "language": "English",
+      "category": "treatise",
+      "archive_url": "https://www.gutenberg.org/ebooks/33870",
+      "related_subjects": [
+        {
+          "slug": "jose-raul-capablanca",
+          "name": "José Raúl Capablanca"
+        }
+      ],
+      "original_summary": "Third World Champion José Raúl Capablanca's lucid instructional classic emphasizing endgame technique, simplicity, and strategic clarity illustrated through complete games.",
+      "access_date": "2026-12-28",
+      "verification_notes": "Matches baseline books.json BK-03. 1921 US publication predates 1931 (PD-US candidate); author died 1942 (life+70 expired 2012 for sole original work). Note Annotated Bibliography v1.4 flagged a later copyright notice in the Gutenberg text — inspect exact edition before any bundling! Direct-fetch pending. URL verified 2026-12-28 (Project Gutenberg #33870; strip PG boilerplate if ever quoting; Capablanca d. 1942, EU life+70 expired 2013)."
+    },
+    {
+      "id": "book.reti-modern-ideas-in-chess-1922",
+      "title": "Modern Ideas in Chess",
+      "original_title": "Die neuen Ideen im Schachspiel",
+      "author_name": "Richard Réti",
+      "author_slug": "richard-reti",
+      "first_year": "1922",
+      "edition_history": "German original published in 1922; first English translation by John Hart published in 1923 (G. Bell & Sons / Harcourt, Brace).",
+      "language": "German (trans. English 1923)",
+      "category": "history",
+      "rights_status": "public_domain_us_candidate",
+      "archive_url": null,
+      "related_subjects": [
+        {
+          "slug": "richard-reti",
+          "name": "Richard Réti"
+        }
+      ],
+      "original_summary": "Influential survey tracing chess thought from Morphy and Steinitz through Tarrasch to the Hypermodern revolution led by Réti, Nimzowitsch, and contemporaries.",
+      "access_date": null,
+      "verification_notes": "Author died 1929. 1922 German and 1923 English editions predate US 1931 cutoff (PD-US candidates); verify translator John Hart's death date for non-US/EU translation rights and exclude modern copyrighted introductions/reprints. Direct-fetch pending.",
+      "entity_id": "book.reti-modern-ideas-in-chess-1922",
+      "slug": "bk-reti-modern-ideas-in-chess-1922",
+      "author": "Richard Réti",
+      "summary": "Influential survey tracing chess thought from Morphy and Steinitz through Tarrasch to the Hypermodern revolution led by Réti, Nimzowitsch, and contemporaries.",
+      "citations": [],
+      "publisher": "German original published in 1922; first English translation by John Hart published in 1923 (G. Bell & Sons / Harcourt, Brace).",
+      "completeness": "unverified",
+      "linked_entities": [
+        "richard-reti"
+      ]
+    },
+    {
+      "id": "book.tartakower-hypermoderne-schachpartie-1924",
+      "title": "The Hypermodern Game of Chess",
+      "original_title": "Die Hypermoderne Schachpartie",
+      "author_name": "Savielly Tartakower",
+      "author_slug": "savielly-tartakower",
+      "first_year": "1924",
+      "edition_history": "First published in German in Vienna (1924); modern English translations and annotated editions carry independent copyrights.",
+      "language": "German",
+      "category": "treatise",
+      "rights_status": "HOLD_non_us_pre_1931_pending_scan",
+      "archive_url": null,
+      "related_subjects": [
+        {
+          "slug": "savielly-tartakower",
+          "name": "Savielly Tartakower"
+        }
+      ],
+      "original_summary": "Witty, encyclopedic manifesto of the Hypermodern school surveying openings, strategy, and master games from the early 1920s.",
+      "access_date": null,
+      "verification_notes": "1924 German original predates US 1931 cutoff (PD-US candidate); **EU life+70 for author's sole writings (d. 1956-02-04) expires 2027-01-01!** Still verify any co-authors, editors, wartime extensions, or URAA status — modern English translations remain copyrighted! Direct-fetch pending.",
+      "entity_id": "book.tartakower-hypermoderne-schachpartie-1924",
+      "slug": "bk-tartakower-hypermoderne-schachpartie-1924",
+      "author": "Savielly Tartakower",
+      "summary": "Witty, encyclopedic manifesto of the Hypermodern school surveying openings, strategy, and master games from the early 1920s.",
+      "citations": [],
+      "publisher": "First published in German in Vienna (1924); modern English translations and annotated editions carry independent copyrights.",
+      "completeness": "unverified",
+      "linked_entities": [
+        "savielly-tartakower"
+      ]
+    },
+    {
+      "id": "book.nimzowitsch-my-system-1925",
+      "title": "My System",
+      "original_title": "Mein System",
+      "author_name": "Aron Nimzowitsch",
+      "author_slug": "aron-nimzowitsch",
+      "first_year": "1925",
+      "edition_history": "Published in German installments (1925–1927); first English translation by Philip Hereford (1929/1930); later revised/algebraic editions remain copyrighted.",
+      "language": "German (trans. English 1929/1930)",
+      "category": "treatise",
+      "rights_status": "HOLD_non_us_pre_1931_pending_scan",
+      "archive_url": null,
+      "related_subjects": [
+        {
+          "slug": "aron-nimzowitsch",
+          "name": "Aron Nimzowitsch"
+        }
+      ],
+      "original_summary": "Seminal Hypermodern textbook codifying prophylaxis, blockade, overprotection, centralization, and pawn-chain strategy.",
+      "access_date": null,
+      "verification_notes": "Author died 1935 (life+70 expired 2005 for German original). Original 1925–27 German & 1929/30 English editions predate US 1931 cutoff, **but** translator Philip Hereford's death date and later revised/algebraic translations carry independent copyrights! Direct-fetch pending.",
+      "entity_id": "book.nimzowitsch-my-system-1925",
+      "slug": "bk-nimzowitsch-my-system-1925",
+      "author": "Aron Nimzowitsch",
+      "summary": "Seminal Hypermodern textbook codifying prophylaxis, blockade, overprotection, centralization, and pawn-chain strategy.",
+      "citations": [],
+      "publisher": "Published in German installments (1925–1927); first English translation by Philip Hereford (1929/1930); later revised/algebraic editions remain copyrighted.",
+      "completeness": "unverified",
+      "linked_entities": [
+        "aron-nimzowitsch"
+      ]
+    },
+    {
+      "id": "book.ny1924-alekhine",
+      "slug": "bk-02-ny1924",
+      "title": "The Book of the New York International Chess Tournament 1924",
+      "author": "Alexander Alekhine (annotations); Hermann Helms (editor)",
+      "publisher": "American Chess Bulletin (New York, 1925 original edition)",
+      "citations": [
+        "BK-02",
+        "CH-01",
+        "GM-02"
+      ],
+      "completeness": "verified",
+      "entity_id": "book.ny1924-alekhine",
+      "summary": "Authorized tournament book of the landmark 1924 New York double round-robin at the Hotel Alamac, containing all 110 games annotated by Alexander Alekhine and round reports edited by Hermann Helms.",
+      "rights_status": "public_domain_us_candidate",
+      "availability_label": "US Public Domain (1925 original) — catalog metadata & reference links only",
+      "external_url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112601549/html",
+      "linked_entities": [
+        "new-york-1924",
+        "alexander-alekhine",
+        "emanuel-lasker",
+        "jose-raul-capablanca",
+        "reti-opening"
+      ],
+      "original_title": "The Book of the New York International Chess Tournament 1924",
+      "author_name": "Alexander Alekhine (annotations); Hermann Helms (editor)",
+      "author_slug": "alexander-alekhine",
+      "first_year": "1925",
+      "edition_history": "First published by American Chess Bulletin (New York, 1925); later reprints (e.g., Dover/De Gruyter) carry separate notices for added introductions or typesetting.",
+      "language": "English",
+      "category": "tournament_book",
+      "archive_url": null,
+      "related_subjects": [
+        {
+          "slug": "new-york-1924",
+          "name": "New York 1924 International Chess Tournament"
+        },
+        {
+          "slug": "alexander-alekhine",
+          "name": "Alexander Alekhine"
+        },
+        {
+          "slug": "emanuel-lasker",
+          "name": "Emanuel Lasker"
+        },
+        {
+          "slug": "jose-raul-capablanca",
+          "name": "José Raúl Capablanca"
+        }
+      ],
+      "original_summary": "Authorized tournament book of the landmark 1924 New York double round-robin at the Hotel Alamac, containing all 110 games annotated by Alexander Alekhine and round reports edited by Hermann Helms.",
+      "access_date": null,
+      "verification_notes": "Matches baseline books.json BK-02. 1925 US edition predates 1931 (PD-US candidate); verify editor Hermann Helms (d. 1963 — EU life+70 until 2034!) before treating non-US rights as expired, and exclude modern introductions/typesetting. Direct-fetch pending."
+    },
+    {
+      "id": "book.tarrasch-game-of-chess-1931",
+      "title": "The Game of Chess",
+      "original_title": "Das Schachspiel",
+      "author_name": "Siegbert Tarrasch",
+      "author_slug": "siegbert-tarrasch",
+      "first_year": "1931",
+      "edition_history": "First published in German (1931); English translation by G. E. Smith and T. G. Bone published in 1935.",
+      "language": "German (trans. English 1935)",
+      "category": "treatise",
+      "rights_status": "metadata_and_summary_only",
+      "archive_url": null,
+      "related_subjects": [
+        {
+          "slug": "siegbert-tarrasch",
+          "name": "Siegbert Tarrasch"
+        }
+      ],
+      "original_summary": "Classic pedagogical textbook summarizing classical positional principles, endgames, tactics, and openings for aspiring players.",
+      "access_date": null,
+      "verification_notes": "1931 German original is NOT yet pre-1931 US PD as of 2026-12-27 (enters US PD 2027-01-01 — still verify URAA!). 1935 English translation and modern reprints carry separate active copyrights. Strictly metadata & summary only. Direct-fetch pending.",
+      "entity_id": "book.tarrasch-game-of-chess-1931",
+      "slug": "bk-tarrasch-game-of-chess-1931",
+      "author": "Siegbert Tarrasch",
+      "summary": "Classic pedagogical textbook summarizing classical positional principles, endgames, tactics, and openings for aspiring players.",
+      "citations": [],
+      "publisher": "First published in German (1931); English translation by G. E. Smith and T. G. Bone published in 1935.",
+      "completeness": "unverified",
+      "linked_entities": [
+        "siegbert-tarrasch"
+      ]
+    },
+    {
+      "id": "book.fine-basic-chess-endings-1941",
+      "title": "Basic Chess Endings",
+      "original_title": "Basic Chess Endings",
+      "author_name": "Reuben Fine",
+      "author_slug": "reuben-fine",
+      "first_year": "1941",
+      "edition_history": "First published in the United States in 1941 (David McKay); later revised edition edited by Pal Benko (2003).",
+      "language": "English",
+      "category": "endgame",
+      "rights_status": "metadata_and_summary_only",
+      "archive_url": null,
+      "related_subjects": [
+        {
+          "slug": "reuben-fine",
+          "name": "Reuben Fine"
+        }
+      ],
+      "original_summary": "Foundational 20th-century English-language endgame reference organizing theoretical and practical endgame knowledge by material balance.",
+      "access_date": null,
+      "verification_notes": "Post-1930 copyrighted work (author died 1993; revised 2003 edition by Pal Benko carries independent copyright). Strictly metadata & summary only — zero text, diagrams, or prose. Direct-fetch pending.",
+      "entity_id": "book.fine-basic-chess-endings-1941",
+      "slug": "bk-fine-basic-chess-endings-1941",
+      "author": "Reuben Fine",
+      "summary": "Foundational 20th-century English-language endgame reference organizing theoretical and practical endgame knowledge by material balance.",
+      "citations": [],
+      "publisher": "First published in the United States in 1941 (David McKay); later revised edition edited by Pal Benko (2003).",
+      "completeness": "unverified",
+      "linked_entities": [
+        "reuben-fine"
+      ]
+    },
+    {
+      "id": "book.najdorf-15-aspirantes-1954",
+      "title": "15 Aspirants for the World Championship",
+      "original_title": "15 Aspirantes al Campeonato Mundial",
+      "author_name": "Miguel Najdorf",
+      "author_slug": "miguel-najdorf",
+      "first_year": "1954",
+      "edition_history": "First published in Spanish in Buenos Aires (1954); later English translation published as Zurich 1953 (2012).",
+      "language": "Spanish",
+      "category": "tournament_book",
+      "rights_status": "metadata_and_summary_only",
+      "archive_url": null,
+      "related_subjects": [
+        {
+          "slug": "miguel-najdorf",
+          "name": "Miguel Najdorf"
+        },
+        {
+          "slug": "zurich-1953-candidates-tournament",
+          "name": "Zurich 1953 Candidates Tournament"
+        }
+      ],
+      "original_summary": "Participant's classic game-by-game chronicle of the 1953 Neuhausen–Zürich Candidates Tournament featuring deep practical insights from Miguel Najdorf.",
+      "access_date": null,
+      "verification_notes": "Post-1930 copyrighted work (author died 1997; modern English translations remain copyrighted). Strictly metadata & summary only. Direct-fetch pending.",
+      "entity_id": "book.najdorf-15-aspirantes-1954",
+      "slug": "bk-najdorf-15-aspirantes-1954",
+      "author": "Miguel Najdorf",
+      "summary": "Participant's classic game-by-game chronicle of the 1953 Neuhausen–Zürich Candidates Tournament featuring deep practical insights from Miguel Najdorf.",
+      "citations": [],
+      "publisher": "First published in Spanish in Buenos Aires (1954); later English translation published as Zurich 1953 (2012).",
+      "completeness": "unverified",
+      "linked_entities": [
+        "miguel-najdorf",
+        "zurich-1953-candidates-tournament"
+      ]
+    },
+    {
+      "id": "book.bronstein-zurich-1953-1956",
+      "title": "Zurich International Chess Tournament, 1953",
+      "original_title": "Mezhdunarodny turnir grossmeysterov",
+      "author_name": "David Bronstein",
+      "author_slug": "david-bronstein",
+      "first_year": "1956",
+      "edition_history": "Russian original published in Moscow (1956); acclaimed English translation by Jim Marfia published later (Dover, 1979).",
+      "language": "Russian",
+      "category": "tournament_book",
+      "rights_status": "metadata_and_summary_only",
+      "archive_url": null,
+      "related_subjects": [
+        {
+          "slug": "david-bronstein",
+          "name": "David Bronstein"
+        },
+        {
+          "slug": "zurich-1953-candidates-tournament",
+          "name": "Zurich 1953 Candidates Tournament"
+        }
+      ],
+      "original_summary": "Widely acclaimed tournament book documenting the 1953 Candidates Tournament in Neuhausen and Zürich, renowned for lucid verbal explanations of strategic plans.",
+      "access_date": null,
+      "verification_notes": "Post-1930 copyrighted work (author died 2006; English translation carries independent copyright). Strictly metadata & summary only — zero annotations, diagrams, or prose. Direct-fetch pending.",
+      "entity_id": "book.bronstein-zurich-1953-1956",
+      "slug": "bk-bronstein-zurich-1953-1956",
+      "author": "David Bronstein",
+      "summary": "Widely acclaimed tournament book documenting the 1953 Candidates Tournament in Neuhausen and Zürich, renowned for lucid verbal explanations of strategic plans.",
+      "citations": [],
+      "publisher": "Russian original published in Moscow (1956); acclaimed English translation by Jim Marfia published later (Dover, 1979).",
+      "completeness": "unverified",
+      "linked_entities": [
+        "david-bronstein",
+        "zurich-1953-candidates-tournament"
+      ]
+    },
+    {
+      "id": "book.fischer-my-60-memorable-games-1969",
+      "title": "My 60 Memorable Games",
+      "original_title": "My 60 Memorable Games",
+      "author_name": "Bobby Fischer (with Larry Evans)",
+      "author_slug": "bobby-fischer",
+      "first_year": "1969",
+      "edition_history": "First published by Simon & Schuster (1969); later algebraic reprint editions (e.g., Batsford, 1995/2008) carry separate notices.",
+      "language": "English",
+      "category": "anthology",
+      "rights_status": "metadata_and_summary_only",
+      "archive_url": null,
+      "related_subjects": [
+        {
+          "slug": "bobby-fischer",
+          "name": "Bobby Fischer"
+        }
+      ],
+      "original_summary": "Bobby Fischer's acclaimed autobiographical collection of sixty selected games (including notable losses and draws) with game introductions by Larry Evans.",
+      "access_date": null,
+      "verification_notes": "Copyrighted modern work (Fischer d. 2008; co-contributor Larry Evans d. 2010). Strictly metadata & summary only — zero annotations, prose, diagrams, or cover images. Direct-fetch pending.",
+      "entity_id": "book.fischer-my-60-memorable-games-1969",
+      "slug": "bk-fischer-my-60-memorable-games-1969",
+      "author": "Bobby Fischer (with Larry Evans)",
+      "summary": "Bobby Fischer's acclaimed autobiographical collection of sixty selected games (including notable losses and draws) with game introductions by Larry Evans.",
+      "citations": [],
+      "publisher": "First published by Simon & Schuster (1969); later algebraic reprint editions (e.g., Batsford, 1995/2008) carry separate notices.",
+      "completeness": "unverified",
+      "linked_entities": [
+        "bobby-fischer"
+      ]
+    },
+    {
+      "id": "book.kasparov-my-great-predecessors-2003",
+      "title": "My Great Predecessors (5 Volumes)",
+      "original_title": "Moi velikie predshestvenniki",
+      "author_name": "Garry Kasparov (with Dmitry Plisetsky)",
+      "author_slug": "garry-kasparov",
+      "first_year": "2003",
+      "edition_history": "Published in five volumes by Everyman Chess (2003–2006) alongside Russian editions, surveying World Champions from Steinitz to Karpov.",
+      "language": "English / Russian",
+      "category": "history",
+      "rights_status": "metadata_and_summary_only",
+      "archive_url": null,
+      "related_subjects": [
+        {
+          "slug": "garry-kasparov",
+          "name": "Garry Kasparov"
+        }
+      ],
+      "original_summary": "Five-volume historical and analytical survey examining the evolution of World Championship chess from Wilhelm Steinitz through Anatoly Karpov.",
+      "access_date": null,
+      "verification_notes": "Contemporary copyrighted work (both author and publisher active). Strictly metadata & summary only — zero annotations, prose, diagrams, or cover images. Direct-fetch pending.",
+      "entity_id": "book.kasparov-my-great-predecessors-2003",
+      "slug": "bk-kasparov-my-great-predecessors-2003",
+      "author": "Garry Kasparov (with Dmitry Plisetsky)",
+      "summary": "Five-volume historical and analytical survey examining the evolution of World Championship chess from Wilhelm Steinitz through Anatoly Karpov.",
+      "citations": [],
+      "publisher": "Published in five volumes by Everyman Chess (2003–2006) alongside Russian editions, surveying World Champions from Steinitz to Karpov.",
+      "completeness": "unverified",
+      "linked_entities": [
+        "garry-kasparov"
+      ]
+    },
+    {
+      "id": "book.polgar-trilogy",
+      "slug": "bk-01-polgar-trilogy",
+      "title": "Judit Polgar Teaches Chess (Trilogy)",
+      "author": "Judit Polgár",
+      "publisher": "Quality Chess UK Ltd (distributed by Simon & Schuster)",
+      "citations": [
+        "BK-01",
+        "BK-06",
+        "BK-07",
+        "BK-08"
+      ],
+      "completeness": "verified",
+      "entity_id": "book.polgar-trilogy",
+      "summary": "Three-volume autobiographical and instructional series by Judit Polgár published by Quality Chess UK Ltd between 2012 and 2014, tracing her path from youth prodigy and record-breaking grandmaster to top-ten contender.",
+      "rights_status": "metadata_and_summary_only",
+      "availability_label": "Copyrighted — catalog metadata & external publisher links only",
+      "external_url": "https://webshop.juditpolgar.com/judit-polgar-trilogy-610",
+      "linked_entities": [
+        "judit-polgar"
+      ],
+      "original_title": "Judit Polgar Teaches Chess (Trilogy)",
+      "author_name": "Judit Polgár",
+      "author_slug": "judit-polgar",
+      "first_year": "2012",
+      "edition_history": "Three-volume series published by Quality Chess UK Ltd (2012–2014).",
+      "language": "English",
+      "category": "anthology",
+      "archive_url": null,
+      "related_subjects": [
+        {
+          "slug": "judit-polgar",
+          "name": "Judit Polgár"
+        }
+      ],
+      "original_summary": "Three-volume autobiographical and instructional series by Judit Polgár published by Quality Chess UK Ltd between 2012 and 2014, tracing her path from youth prodigy and record-breaking grandmaster to top-ten contender.",
+      "access_date": null,
+      "verification_notes": "Contemporary copyrighted series (Quality Chess UK Ltd, 2012–2014). Strictly metadata & summary only — zero text, diagrams, covers, or annotations."
+    }
+  ],
+  "total_books": 29
+}
